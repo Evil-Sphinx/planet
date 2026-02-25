@@ -27,9 +27,9 @@ import './index.less';
 const { Title, Text } = Typography;
 
 const GOALS = [
-  { score: 180, label: '一档', color: '#1890ff', icon: <ThunderboltOutlined /> },
-  { score: 270, label: '二档', color: '#52c41a', icon: <FireOutlined /> },
-  { score: 350, label: '三档', color: '#fa8c16', icon: <TrophyOutlined /> }
+  { score: 180, label: '一档', color: '#00d2ff', icon: <ThunderboltOutlined /> }, // 电流蓝
+  { score: 270, label: '二档', color: '#f7971e', icon: <FireOutlined /> }, // 熔岩橙
+  { score: 350, label: '三档', color: '#ed1e79', icon: <TrophyOutlined /> } // 霓虹紫
 ];
 
 const Activity = () => {
@@ -41,16 +41,32 @@ const Activity = () => {
 
   const dayOfWeek = new Date().getDay();
 
-  // 过滤今日活动
-  const todayActivities = useMemo(() => {
-    return activityData
+  // 1. 核心逻辑优化：计算带有“预计累计分值”的活动列表
+  const activitiesWithExpectation = useMemo(() => {
+    let runningScore = 0;
+    const today = activityData
       .filter((item) => !item.period || item.period.includes(dayOfWeek))
       .sort((a, b) => a.difficulty - b.difficulty);
-  }, [dayOfWeek]);
 
-  // 计算当前总分
+    return today.map((item) => {
+      const isDouble = doubleActivities.has(item.activityName);
+      const basePoint = item.point[playerLevel] || 0;
+      const potential = basePoint * (isDouble ? 2 : 1);
+      runningScore += potential;
+
+      // 确定该任务所属的梯度颜色：
+      // 0-180: 一档蓝 | 181-270: 二档橙 | 271以上: 三档紫
+      let tierColor = GOALS[2].color; // 默认为三档颜色（涵盖所有 270 分以上的任务）
+      if (runningScore < GOALS[0].score) tierColor = '#bfbfbf';
+      else if (runningScore < GOALS[1].score) tierColor = GOALS[0].color;
+      else if (runningScore < GOALS[2].score) tierColor = GOALS[1].color;
+
+      return { ...item, expectedCumulative: runningScore, tierColor };
+    });
+  }, [dayOfWeek, doubleActivities, playerLevel]);
+  // 计算当前实际总分
   const currentScore = useMemo(() => {
-    return todayActivities.reduce((acc, item) => {
+    return activitiesWithExpectation.reduce((acc, item) => {
       const count = completedActivities[item.activityName] || 0;
       if (count === 0) return acc;
 
@@ -61,7 +77,7 @@ const Activity = () => {
 
       return acc + (basePoint * multiplier * count) / totalTimes;
     }, 0);
-  }, [todayActivities, completedActivities, doubleActivities, playerLevel]);
+  }, [activitiesWithExpectation, completedActivities, doubleActivities, playerLevel]);
 
   const handleToggleDouble = (name) => {
     const next = new Set(doubleActivities);
@@ -151,7 +167,7 @@ const Activity = () => {
         </Title>
         <List
           grid={{ gutter: 16, xs: 1, sm: 2, md: 3, lg: 3, xl: 4, xxl: 4 }}
-          dataSource={todayActivities}
+          dataSource={activitiesWithExpectation}
           renderItem={(item) => {
             const isCompleted = !!completedActivities[item.activityName];
             const isDouble = doubleActivities.has(item.activityName);
@@ -166,6 +182,7 @@ const Activity = () => {
                     onClick={() => handleToggleComplete(item)}>
                     {/* 正面：活动详情 */}
                     <div className="card-front">
+                      <div className="tier-indicator" style={{ backgroundColor: item.tierColor }} />
                       <Card
                         hoverable
                         className="activity-item-card"
@@ -197,8 +214,17 @@ const Activity = () => {
                             )}
                           </div>
                           <div className="points-info">
-                            <Text type="secondary">
+                            <Text type="secondary" style={{ fontSize: '12px' }}>
                               {item.times ? `${points}分 / ${item.times}次` : `${points}分`}
+                            </Text>
+                            <Text
+                              type="secondary"
+                              style={{
+                                color: item.tierColor,
+                                fontSize: '12px',
+                                fontWeight: 'bold'
+                              }}>
+                              累积: {Math.floor(item.expectedCumulative)}
                             </Text>
                           </div>
                         </div>

@@ -111,6 +111,20 @@
       overflow: hidden;
     }
 
+    .card-front {
+      .tier-indicator {
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 6px;
+        z-index: 10;
+        border-top-left-radius: 8px;
+        border-bottom-left-radius: 8px;
+        transition: background-color 0.3s ease;
+      }
+    }
+
     .card-back {
       transform: rotateY(180deg);
       background-color: #f6ffed;

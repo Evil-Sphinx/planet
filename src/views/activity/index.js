@@ -1,18 +1,15 @@
 import React, { useEffect, useState, useMemo } from 'react';
 import {
-  Checkbox,
   Col,
   Row,
   Card,
   Modal,
   InputNumber,
-  Button,
   Progress,
   Tag,
   Space,
   Typography,
   List,
-  Switch,
   Tooltip
 } from 'antd';
 import {
@@ -20,7 +17,8 @@ import {
   CheckCircleFilled,
   FireOutlined,
   ThunderboltOutlined,
-  TrophyOutlined
+  TrophyOutlined,
+  CheckOutlined
 } from '@ant-design/icons';
 import classNames from 'classnames';
 import activityData from '@/constants/activity.json';
@@ -99,7 +97,6 @@ const Activity = () => {
     setModalVisible(false);
   };
 
-  // 获取当前进度状态
   const getStatusInfo = () => {
     if (currentScore >= 350) return GOALS[2];
     if (currentScore >= 270) return GOALS[1];
@@ -163,48 +160,64 @@ const Activity = () => {
 
             return (
               <List.Item>
-                <Card
-                  hoverable
-                  className={classNames('activity-item-card', { 'is-completed': isCompleted })}
-                  actions={[
-                    <Tooltip title="设为双倍活动" key="double">
-                      <div onClick={() => handleToggleDouble(item.activityName)}>
-                        <StarFilled style={{ color: isDouble ? '#fadb14' : '#d9d9d9' }} />
-                        <span className="action-text">双倍</span>
-                      </div>
-                    </Tooltip>,
-                    <div onClick={() => handleToggleComplete(item)} key="complete">
-                      {isCompleted ? (
-                        <CheckCircleFilled style={{ color: '#52c41a' }} />
-                      ) : (
-                        <div className="uncheck-circle" />
-                      )}
-                      <span className="action-text">{isCompleted ? '已完成' : '去完成'}</span>
+                <div className="flip-card-container">
+                  <div
+                    className={classNames('flip-card-inner', { 'is-flipped': isCompleted })}
+                    onClick={() => handleToggleComplete(item)}>
+                    {/* 正面：活动详情 */}
+                    <div className="card-front">
+                      <Card
+                        hoverable
+                        className="activity-item-card"
+                        actions={[
+                          <Tooltip title="设为双倍活动" key="double">
+                            <div
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                handleToggleDouble(item.activityName);
+                              }}>
+                              <StarFilled style={{ color: isDouble ? '#fadb14' : '#d9d9d9' }} />
+                              <span className="action-text">双倍</span>
+                            </div>
+                          </Tooltip>,
+                          <div key="complete">
+                            <div className="uncheck-circle" />
+                            <span className="action-text">去完成</span>
+                          </div>
+                        ]}>
+                        <div className="card-content">
+                          <div className="card-title-row">
+                            <Text strong className="activity-name">
+                              {item.activityName}
+                            </Text>
+                            {isDouble && (
+                              <Tag color="gold" size="small">
+                                2x
+                              </Tag>
+                            )}
+                          </div>
+                          <div className="points-info">
+                            <Text type="secondary">
+                              {item.times ? `${points}分 / ${item.times}次` : `${points}分`}
+                            </Text>
+                          </div>
+                        </div>
+                      </Card>
                     </div>
-                  ]}>
-                  <div className="card-content">
-                    <div className="card-title-row">
-                      <Text strong className="activity-name">
+
+                    {/* 背面：已完成状态 */}
+                    <div className="card-back">
+                      <CheckOutlined className="done-icon" />
+                      <Text strong style={{ color: '#52c41a', fontSize: '16px' }}>
+                        已获得 {Math.floor((points * count) / (item.times || 1))} 分
+                      </Text>
+                      <Text type="secondary" style={{ marginTop: '2px', fontSize: '12px' }}>
                         {item.activityName}
+                        {item.times > 1 ? ` (${count}/${item.times})` : ''}
                       </Text>
-                      {isDouble && (
-                        <Tag color="gold" size="small">
-                          2x
-                        </Tag>
-                      )}
-                    </div>
-                    <div className="points-info">
-                      <Text type="secondary">
-                        {item.times ? `${points}分 / ${item.times}次` : `${points}分`}
-                      </Text>
-                      {isCompleted && item.times > 1 && (
-                        <Tag color="green" className="count-tag">
-                          {count}/{item.times}
-                        </Tag>
-                      )}
                     </div>
                   </div>
-                </Card>
+                </div>
               </List.Item>
             );
           }}

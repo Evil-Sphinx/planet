@@ -1,46 +1,169 @@
-.activityWrap {
-  .pointWrap {
-    text-align: center;
-    font-size: 100px;
-    color: black;
-    font-weight: bold;
+.activity-container {
+  padding: 24px;
+  background-color: #f0f2f5;
+  min-height: 100%;
+
+  .score-card {
+    margin-bottom: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+    .score-display {
+      text-align: center;
+      border-right: 1px solid #f0f0f0;
+
+      @media (max-width: 576px) {
+        border-right: none;
+        border-bottom: 1px solid #f0f0f0;
+        padding-bottom: 16px;
+        margin-bottom: 16px;
+      }
+
+      .score-number {
+        font-size: 48px;
+        font-weight: 800;
+        line-height: 1.2;
+        margin: 8px 0;
+        transition: color 0.3s ease;
+      }
+
+      .status-tag {
+        font-weight: 600;
+        padding: 4px 12px;
+        border-radius: 20px;
+      }
+    }
+
+    .progress-wrapper {
+      padding: 0 20px;
+      position: relative;
+
+      .goal-markers {
+        position: relative;
+        height: 30px;
+        margin-top: 8px;
+
+        .marker {
+          position: absolute;
+          transform: translateX(-50%);
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+
+          .marker-line {
+            width: 2px;
+            height: 8px;
+            background-color: #d9d9d9;
+            margin-bottom: 4px;
+          }
+
+          .marker-label {
+            font-size: 12px;
+            color: #8c8c8c;
+            font-weight: 500;
+          }
+        }
+      }
+    }
   }
-  .checkBoxWrap {
-    font-size: large;
-    .cold {
-      color: deepskyblue;
-    }
 
-    .ordinary {
-      color: forestgreen;
-    }
+  .section-title {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
 
-    .hot {
-      color: coral;
-    }
-
-    .excellent {
-      color: blueviolet;
-    }
-
-    .pointDes {
-      color: crimson;
-      margin-left: 5px;
-    }
-
-    .scoreDes {
-      margin-left: 5px;
-      color: #00bbff;
+    &::before {
+      content: '';
+      width: 4px;
+      height: 18px;
+      background: #1890ff;
+      margin-right: 8px;
+      border-radius: 2px;
     }
   }
-}
 
-.completeModal {
-  h1 {
-    text-align: center;
+  .activity-item-card {
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s;
+
+    &:hover {
+      transform: translateY(-4px);
+    }
+
+    &.is-completed {
+      background-color: #f6ffed;
+      border-color: #b7eb8f;
+
+      .activity-name {
+        color: #52c41a;
+      }
+    }
+
+    .ant-card-body {
+      padding: 16px;
+    }
+
+    .card-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 8px;
+
+      .activity-name {
+        font-size: 16px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        max-width: 80%;
+      }
+    }
+
+    .points-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .count-tag {
+        margin-right: 0;
+      }
+    }
+
+    .ant-card-actions {
+      background: #fafafa;
+      border-top: 1px solid #f0f0f0;
+
+      li {
+        margin: 8px 0;
+        
+        &:not(:last-child) {
+          border-right: 1px solid #f0f0f0;
+        }
+
+        & > span {
+          cursor: pointer;
+          display: block;
+          width: 100%;
+
+          &:hover {
+            color: #1890ff;
+          }
+        }
+      }
+
+      .action-text {
+        margin-left: 6px;
+        font-size: 13px;
+      }
+
+      .uncheck-circle {
+        display: inline-block;
+        width: 14px;
+        height: 14px;
+        border: 2px solid #d9d9d9;
+        border-radius: 50%;
+        vertical-align: middle;
+      }
+    }
   }
-  flex-direction: column;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }

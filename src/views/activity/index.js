@@ -1,194 +1,254 @@
-import React, { useEffect, useState } from 'react';
-import { Checkbox, Col, Row, Card, Modal, Input, InputNumber, Button } from 'antd';
-import { activity } from '@/constants/activity';
-
+import React, { useEffect, useState, useMemo } from 'react';
+import {
+  Checkbox,
+  Col,
+  Row,
+  Card,
+  Modal,
+  InputNumber,
+  Button,
+  Progress,
+  Tag,
+  Space,
+  Typography,
+  List,
+  Switch,
+  Tooltip
+} from 'antd';
+import {
+  StarFilled,
+  CheckCircleFilled,
+  FireOutlined,
+  ThunderboltOutlined,
+  TrophyOutlined
+} from '@ant-design/icons';
 import classNames from 'classnames';
+import activityData from '@/constants/activity.json';
 import './index.less';
 
-const { Group } = Checkbox;
+const { Title, Text } = Typography;
 
-const LEVEL_1 = 180;
-const LEVEL_2 = 270;
-const LEVEL_3 = 350;
-
-const CHECK_BOX_NUM_PER_LINE = 3;
+const GOALS = [
+  { score: 180, label: '一档', color: '#1890ff', icon: <ThunderboltOutlined /> },
+  { score: 270, label: '二档', color: '#52c41a', icon: <FireOutlined /> },
+  { score: 350, label: '三档', color: '#fa8c16', icon: <TrophyOutlined /> }
+];
 
 const Activity = () => {
   const [playerLevel] = useState(90);
-  const [doubleActivitys, setDoubleActivitys] = useState([]);
-  const [completeActivityModalVisible, setCompleteActivityModalVisible] = useState(false);
-  const [completeActivitys, setCompleteActivitys] = useState([]);
-  const [currentScore, setCurrentScore] = useState(0);
+  const [doubleActivities, setDoubleActivities] = useState(new Set());
+  const [completedActivities, setCompletedActivities] = useState({});
+  const [modalVisible, setModalVisible] = useState(false);
   const [curActivity, setCurActivity] = useState(null);
-
-  let score = 0;
 
   const dayOfWeek = new Date().getDay();
 
-  // activity.sort((a, b) => a.difficulty - b.difficulty);
-  // console.log('rank', JSON.stringify(activity));
-  const todayActivity = activity
-    .filter((item) => !item.period || item.period.includes(dayOfWeek))
-    .sort((a, b) => a.difficulty - b.difficulty);
+  // 过滤今日活动
+  const todayActivities = useMemo(() => {
+    return activityData
+      .filter((item) => !item.period || item.period.includes(dayOfWeek))
+      .sort((a, b) => a.difficulty - b.difficulty);
+  }, [dayOfWeek]);
 
-  const handleChooseDoubleActivity = (doubleActivitys) => {
-    setDoubleActivitys(doubleActivitys);
+  // 计算当前总分
+  const currentScore = useMemo(() => {
+    return todayActivities.reduce((acc, item) => {
+      const count = completedActivities[item.activityName] || 0;
+      if (count === 0) return acc;
+
+      const isDouble = doubleActivities.has(item.activityName);
+      const basePoint = item.point[playerLevel] || 0;
+      const totalTimes = item.times || 1;
+      const multiplier = isDouble ? 2 : 1;
+
+      return acc + (basePoint * multiplier * count) / totalTimes;
+    }, 0);
+  }, [todayActivities, completedActivities, doubleActivities, playerLevel]);
+
+  const handleToggleDouble = (name) => {
+    const next = new Set(doubleActivities);
+    if (next.has(name)) next.delete(name);
+    else next.add(name);
+    setDoubleActivities(next);
   };
 
-  useEffect(() => {
-    setCurrentScore(
-      completeActivitys.reduce((pre, cur) => {
-        return pre + (cur.point * cur.times) / cur.totalTimes;
-      }, 0)
-    );
-  }, [completeActivitys]);
-  const handleCompleteActivity = (item) => (e) => {
-    if (e.target.checked) {
-      if (item.times) {
-        setCompleteActivityModalVisible(true);
-        setCurActivity(item);
-        return;
-      }
-
-      setCompleteActivitys([
-        ...completeActivitys,
-        {
-          activityName: e.target.value,
-          times: e.target.checked ? 1 : 0,
-          totalTimes: item.times || 1,
-          point: item.point[playerLevel] * (doubleActivitys.includes(item.activityName) ? 2 : 1)
-        }
-      ]);
+  const handleToggleComplete = (item) => {
+    const isCompleted = !!completedActivities[item.activityName];
+    if (isCompleted) {
+      const next = { ...completedActivities };
+      delete next[item.activityName];
+      setCompletedActivities(next);
     } else {
-      setCompleteActivitys(
-        completeActivitys.filter((item) => item.activityName !== e.target.value)
-      );
+      if (item.times && item.times > 1) {
+        setCurActivity(item);
+        setModalVisible(true);
+      } else {
+        setCompletedActivities({
+          ...completedActivities,
+          [item.activityName]: 1
+        });
+      }
     }
   };
 
-  const handleCompleteActivityTimes = (times) => {
-    setCompleteActivitys([
-      ...completeActivitys,
-      {
-        activityName: `_${curActivity.activityName}`,
-        times: times,
-        totalTimes: curActivity.times || 1,
-        point:
-          curActivity.point[playerLevel] *
-          (doubleActivitys.includes(curActivity.activityName) ? 2 : 1)
-      }
-    ]);
-    setCompleteActivityModalVisible(false);
+  const handleModalOk = (count) => {
+    setCompletedActivities({
+      ...completedActivities,
+      [curActivity.activityName]: count
+    });
+    setModalVisible(false);
   };
+
+  // 获取当前进度状态
+  const getStatusInfo = () => {
+    if (currentScore >= 350) return GOALS[2];
+    if (currentScore >= 270) return GOALS[1];
+    if (currentScore >= 180) return GOALS[0];
+    return { label: '待达成', color: '#bfbfbf', icon: null };
+  };
+
+  const status = getStatusInfo();
+
   return (
-    <div className="activityWrap">
-      <div className="pointWrap">{currentScore}</div>
-      <div className="checkBoxWrap">
-        <Card>
-          <Group onChange={handleChooseDoubleActivity}>
-            <Row>
-              {Array.from(
-                { length: Math.ceil(todayActivity.length / CHECK_BOX_NUM_PER_LINE) },
-                (_, index) =>
-                  todayActivity.slice(
-                    index * CHECK_BOX_NUM_PER_LINE,
-                    (index + 1) * CHECK_BOX_NUM_PER_LINE
-                  )
-              ).map((activitys) =>
-                activitys.map((item, index) => {
-                  const currentScore = (score += doubleActivitys.includes(item.activityName)
-                    ? item.point[playerLevel] * 2
-                    : item.point[playerLevel]);
-                  return (
-                    <Col key={index} span={24 / CHECK_BOX_NUM_PER_LINE}>
-                      <Checkbox value={item.activityName} style={{ fontSize: 'large' }}>
-                        <span
-                          className={classNames({
-                            cold: currentScore < LEVEL_1,
-                            ordinary: currentScore >= LEVEL_1 && currentScore < LEVEL_2,
-                            hot: currentScore >= LEVEL_2 && currentScore < LEVEL_3,
-                            excellent: currentScore >= LEVEL_3
-                          })}>
-                          {item.activityName}
-                        </span>
+    <div className="activity-container">
+      {/* 顶部状态栏 */}
+      <Card className="score-card" bordered={false}>
+        <Row align="middle" gutter={24}>
+          <Col xs={24} sm={8} className="score-display">
+            <Text type="secondary">当前活跃度</Text>
+            <div className="score-number" style={{ color: status.color }}>
+              {Math.floor(currentScore)}
+            </div>
+            <Tag color={status.color} icon={status.icon} className="status-tag">
+              {status.label}
+            </Tag>
+          </Col>
+          <Col xs={24} sm={16}>
+            <div className="progress-wrapper">
+              <Progress
+                percent={(currentScore / 350) * 100}
+                strokeColor={{ '0%': '#1890ff', '100%': status.color }}
+                showInfo={false}
+                strokeWidth={12}
+              />
+              <div className="goal-markers">
+                {GOALS.map((g) => (
+                  <div
+                    key={g.score}
+                    className="marker"
+                    style={{ left: `${(g.score / 350) * 100}%` }}>
+                    <span className="marker-line" />
+                    <span className="marker-label">{g.score}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </Col>
+        </Row>
+      </Card>
 
-                        {item.times && (
-                          <span className="pointDes">{`(${
-                            (item.point[playerLevel] / item.times) *
-                            (doubleActivitys.includes(item.activityName) ? 2 : 1)
-                          } 分 / ${item.times}次)`}</span>
-                        )}
+      {/* 活动列表 */}
+      <div className="list-section">
+        <Title level={4} className="section-title">
+          今日活动清单
+        </Title>
+        <List
+          grid={{ gutter: 16, xs: 1, sm: 2, md: 3, lg: 3, xl: 4, xxl: 4 }}
+          dataSource={todayActivities}
+          renderItem={(item) => {
+            const isCompleted = !!completedActivities[item.activityName];
+            const isDouble = doubleActivities.has(item.activityName);
+            const count = completedActivities[item.activityName] || 0;
+            const points = item.point[playerLevel] * (isDouble ? 2 : 1);
 
-                        {!item.times && (
-                          <span className="pointDes">{`(${
-                            item.point[playerLevel] *
-                            (doubleActivitys.includes(item.activityName) ? 2 : 1)
-                          } 分)`}</span>
-                        )}
-
-                        <span className="scoreDes">{currentScore}</span>
-                      </Checkbox>
-
-                      <Checkbox
-                        value={`_${item.activityName}`}
-                        onClick={handleCompleteActivity(item)}
-                      />
-                    </Col>
-                  );
-                })
-              )}
-            </Row>
-          </Group>
-        </Card>
-
-        {completeActivityModalVisible && (
-          <CompleteActivityModal
-            visible={completeActivityModalVisible}
-            onOK={handleCompleteActivityTimes}
-            onCancel={() => {
-              setCompleteActivityModalVisible(false);
-            }}
-            maxTimes={curActivity.times}
-          />
-        )}
+            return (
+              <List.Item>
+                <Card
+                  hoverable
+                  className={classNames('activity-item-card', { 'is-completed': isCompleted })}
+                  actions={[
+                    <Tooltip title="设为双倍活动" key="double">
+                      <div onClick={() => handleToggleDouble(item.activityName)}>
+                        <StarFilled style={{ color: isDouble ? '#fadb14' : '#d9d9d9' }} />
+                        <span className="action-text">双倍</span>
+                      </div>
+                    </Tooltip>,
+                    <div onClick={() => handleToggleComplete(item)} key="complete">
+                      {isCompleted ? (
+                        <CheckCircleFilled style={{ color: '#52c41a' }} />
+                      ) : (
+                        <div className="uncheck-circle" />
+                      )}
+                      <span className="action-text">{isCompleted ? '已完成' : '去完成'}</span>
+                    </div>
+                  ]}>
+                  <div className="card-content">
+                    <div className="card-title-row">
+                      <Text strong className="activity-name">
+                        {item.activityName}
+                      </Text>
+                      {isDouble && (
+                        <Tag color="gold" size="small">
+                          2x
+                        </Tag>
+                      )}
+                    </div>
+                    <div className="points-info">
+                      <Text type="secondary">
+                        {item.times ? `${points}分 / ${item.times}次` : `${points}分`}
+                      </Text>
+                      {isCompleted && item.times > 1 && (
+                        <Tag color="green" className="count-tag">
+                          {count}/{item.times}
+                        </Tag>
+                      )}
+                    </div>
+                  </div>
+                </Card>
+              </List.Item>
+            );
+          }}
+        />
       </div>
+
+      {modalVisible && (
+        <CompleteModal
+          open={modalVisible}
+          onOk={handleModalOk}
+          onCancel={() => setModalVisible(false)}
+          maxTimes={curActivity?.times}
+          initialValue={completedActivities[curActivity?.activityName] || curActivity?.times}
+        />
+      )}
     </div>
   );
 };
 
-const CompleteActivityModal = (props) => {
-  const { visible, onOK, onCancel, maxTimes } = props;
-
-  const [times, setTimes] = useState(maxTimes);
-
-  const onChange = (value) => {
-    setTimes(Math.min(value, maxTimes));
-  };
-
-  const onOk = () => {
-    onOK(times);
-  };
-
+const CompleteModal = ({ open, onOk, onCancel, maxTimes, initialValue }) => {
+  const [val, setVal] = useState(initialValue);
   return (
     <Modal
-      centered
-      open={visible}
+      title="记录完成次数"
+      open={open}
+      onOk={() => onOk(val)}
       onCancel={onCancel}
-      width={200}
-      footer={null}
-      closable={false}
+      okText="确定"
+      cancelText="取消"
+      width={300}
+      centered
       destroyOnClose>
-      <div className="completeModal">
-        <h1>完成次数</h1>
-        <InputNumber onChange={onChange} max={maxTimes} min={1} value={times} />
-        <Button
-          onClick={onOk}
-          type="primary"
-          style={{
-            marginTop: '10px'
-          }}>
-          完成
-        </Button>
+      <div style={{ textAlign: 'center', padding: '20px 0' }}>
+        <Space direction="vertical" size="middle">
+          <Text>请选择已完成的次数（最高 {maxTimes} 次）</Text>
+          <InputNumber
+            min={1}
+            max={maxTimes}
+            value={val}
+            onChange={setVal}
+            size="large"
+            style={{ width: '120px' }}
+          />
+        </Space>
       </div>
     </Modal>
   );

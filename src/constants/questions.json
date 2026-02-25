@@ -11532,12 +11532,6 @@
     "id": 19079
   },
   {
-    "answer": "造房",
-    "indexes": "zqrljtdjbynzsygxzmq",
-    "question": "早期人类家庭的进步，与哪种事业关系最密切？",
-    "id": 19080
-  },
-  {
     "answer": "1986年",
     "indexes": "qenblhwrfsz",
     "question": "切尔诺贝利核污染发生在：",
@@ -12274,12 +12268,6 @@
     "indexes": "ppqsy19sjdnggj",
     "question": "乒乓球始于19世纪的哪个国家？",
     "id": 19203
-  },
-  {
-    "answer": "9月3日",
-    "indexes": "zgkrzzsljnrs",
-    "question": "中国抗日战争胜利纪念日是：",
-    "id": 19204
   },
   {
     "answer": "地道战",
@@ -13818,12 +13806,6 @@
     "id": 19460
   },
   {
-    "answer": "三打祝家庄",
-    "indexes": "xlgszbssgyyzdyxs",
-    "question": "下列故事中不是三国演义中的一项是:",
-    "id": 19461
-  },
-  {
     "answer": "中华鲟",
     "indexes": "yxngdwycx",
     "question": "以下哪个动物有触须",
@@ -13864,12 +13846,6 @@
     "indexes": "yxbszgctjrds",
     "question": "以下不是中国传统节日的是",
     "id": 19468
-  },
-  {
-    "answer": "刘备",
-    "indexes": "ydxxkhraqxrkzdss",
-    "question": "＂一代枭雄，宽厚仁爱，求贤若渴＂指的是谁",
-    "id": 19469
   },
   {
     "answer": "玻璃翠",
@@ -14076,12 +14052,6 @@
     "id": 19503
   },
   {
-    "answer": "口",
-    "indexes": "ngsxxzrtwgzy",
-    "question": "哪个是相学中人体五官之一？",
-    "id": 19504
-  },
-  {
     "answer": "英国",
     "indexes": "lhgcrlsgsng",
     "question": "联合国常任理事国是哪个？",
@@ -14242,66 +14212,6 @@
     "indexes": "xlngsbjsddm",
     "question": "下列哪个是北京市的地名?",
     "id": 19531
-  },
-  {
-    "answer": "床下",
-    "indexes": "nlssnbzjaqddf",
-    "question": "哪里是室内避震较安全的地方？",
-    "id": 19532
-  },
-  {
-    "answer": "四季不分明",
-    "indexes": "rdjfhyxqhyngtz",
-    "question": "热带季风海洋性气候有哪个特征？",
-    "id": 19533
-  },
-  {
-    "answer": "又叫社风",
-    "indexes": "nxsdhlfdzqjs",
-    "question": "哪项是对寒露风的正确解释？",
-    "id": 19534
-  },
-  {
-    "answer": "原意为圣婴",
-    "indexes": "ngdeenndjszq",
-    "question": "哪个对厄尔尼诺的解释正确？",
-    "id": 19535
-  },
-  {
-    "answer": "干冰",
-    "indexes": "rgjyszlyzbshzwz",
-    "question": "人工降雨是在冷云中播撒何种物质？",
-    "id": 19536
-  },
-  {
-    "answer": "白色",
-    "indexes": "sdssmys",
-    "question": "闪电是什么颜色？",
-    "id": 19537
-  },
-  {
-    "answer": "阿尔卑斯山",
-    "indexes": "ffhcxzsmdf",
-    "question": "焚风会出现在什么地方？",
-    "id": 19538
-  },
-  {
-    "answer": "金字塔",
-    "indexes": "xlnygjgbsybj",
-    "question": "下列哪一个景观不属于北京？",
-    "id": 19539
-  },
-  {
-    "answer": "雨水",
-    "indexes": "xlngjqsy24jq",
-    "question": "下列哪个节气属于24节气？",
-    "id": 19540
-  },
-  {
-    "answer": "赤",
-    "indexes": "ngsrlrykykddqcg",
-    "question": "哪个是人类肉眼可以看到的七彩光？",
-    "id": 19541
   },
   {
     "answer": "1",
@@ -14970,28 +14880,10 @@
     "id": 19652
   },
   {
-    "answer": "苍蝇",
-    "indexes": "nzczsykc",
-    "question": "哪种虫子属于昆虫？",
-    "id": 19653
-  },
-  {
     "answer": "带鱼",
     "indexes": "nzdwyl",
     "question": "哪种动物鱼类？",
     "id": 19654
-  },
-  {
-    "answer": "蜻蜓",
-    "indexes": "xlnzsgldkczy",
-    "question": "下列哪种是古老的昆虫之一?",
-    "id": 19655
-  },
-  {
-    "answer": "空中生活",
-    "indexes": "xlnygskcshcszy",
-    "question": "下列哪一个是昆虫生活场所之一?",
-    "id": 19656
   },
   {
     "answer": "中秋",
@@ -16344,40 +16236,10 @@
     "id": 19881
   },
   {
-    "answer": "黄莺",
-    "indexes": "xlnygsykyfdn",
-    "question": "下列哪一个属于可以飞的鸟？",
-    "id": 19882
-  },
-  {
-    "answer": "羊",
-    "indexes": "xlnygsyscdw",
-    "question": "下列哪一个属于食草动物？",
-    "id": 19883
-  },
-  {
-    "answer": "霸王龙",
-    "indexes": "xlnygsysrkl",
-    "question": "下列哪一个属于食肉恐龙？",
-    "id": 19884
-  },
-  {
-    "answer": "鸡",
-    "indexes": "nzdwrydqlg",
-    "question": "哪种动物容易得禽流感?",
-    "id": 19885
-  },
-  {
     "answer": "夏力曼黑寡妇",
     "indexes": "nzzzyd",
     "question": "哪种蜘蛛有毒?",
     "id": 19886
-  },
-  {
-    "answer": "马",
-    "indexes": "nzdwzzsj",
-    "question": "哪种动物站着睡觉?",
-    "id": 19887
   },
   {
     "answer": "狼",
@@ -16386,40 +16248,10 @@
     "id": 19888
   },
   {
-    "answer": "珊瑚鱼",
-    "indexes": "nzyshzhl",
-    "question": "哪种鱼生活在海里?",
-    "id": 19889
-  },
-  {
-    "answer": "中华鲟",
-    "indexes": "nzyshzdsl",
-    "question": "哪种鱼生活在淡水里?",
-    "id": 19890
-  },
-  {
     "answer": "海葵",
     "indexes": "nzsyqcdw",
     "question": "哪种属于腔肠动物?",
     "id": 19891
-  },
-  {
-    "answer": "鸵鸟",
-    "indexes": "nznbhf",
-    "question": "哪种鸟不会飞?",
-    "id": 19892
-  },
-  {
-    "answer": "海星",
-    "indexes": "nzsyjpdw",
-    "question": "哪种属于棘皮动物?",
-    "id": 19893
-  },
-  {
-    "answer": "牡蛎",
-    "indexes": "nzsyrtdw",
-    "question": "哪种属于软体动物?",
-    "id": 19894
   },
   {
     "answer": "大雁",
@@ -16438,18 +16270,6 @@
     "indexes": "nzsyzxnl",
     "question": "哪种属于珍稀鸟类？",
     "id": 19897
-  },
-  {
-    "answer": "海鸥",
-    "indexes": "nzsyhn",
-    "question": "哪种属于海鸟？",
-    "id": 19898
-  },
-  {
-    "answer": "灰喜鹊",
-    "indexes": "nznsyyn",
-    "question": "哪种鸟属于益鸟？",
-    "id": 19899
   },
   {
     "answer": "蝴蝶",
@@ -16758,12 +16578,6 @@
     "id": 19950
   },
   {
-    "answer": "欧阳修",
-    "indexes": "qzcnywsscdsr",
-    "question": "请指出哪一位是宋朝的诗人?",
-    "id": 19951
-  },
-  {
     "answer": "两岸猿声啼不住",
     "indexes": "qzcnyssjbsczlbds",
     "question": "请指出哪一首诗句不是出自李白的诗？",
@@ -16794,22 +16608,10 @@
     "id": 19956
   },
   {
-    "answer": "孔子",
-    "indexes": "nygsrjxpdrw",
-    "question": "哪一个是儒家学派的人物?",
-    "id": 19957
-  },
-  {
     "answer": "白发四老人",
     "indexes": "czssshdsjsnyj",
     "question": "出自<<商山四皓>>的诗句是哪一句?",
     "id": 19958
-  },
-  {
-    "answer": "欧阳修",
-    "indexes": "qzcnywsscdsr",
-    "question": "请指出哪一位是宋朝的诗人?",
-    "id": 19959
   },
   {
     "answer": "访古登岘首",
@@ -16932,18 +16734,6 @@
     "id": 19979
   },
   {
-    "answer": "顺治",
-    "indexes": "nywsqcdhd",
-    "question": "哪一位是清朝的皇帝?",
-    "id": 19980
-  },
-  {
-    "answer": "赢政",
-    "indexes": "nywskghd",
-    "question": "哪一位是开国皇帝?",
-    "id": 19981
-  },
-  {
     "answer": "劝君莫拒杯",
     "indexes": "czdjdsjsnyj",
     "question": "出自<<对酒>>的诗句是哪一句?",
@@ -16966,36 +16756,6 @@
     "indexes": "czysxjzmfdsjsnyj",
     "question": "出自<<游水西简郑明府>>的诗句是哪一句?",
     "id": 19985
-  },
-  {
-    "answer": "武则天",
-    "indexes": "qzcnywstcdhd",
-    "question": "请指出哪一位是唐朝的皇帝？",
-    "id": 19986
-  },
-  {
-    "answer": "欧阳修",
-    "indexes": "qzcnywsscdsr",
-    "question": "请指出哪一位是宋朝的诗人?",
-    "id": 19987
-  },
-  {
-    "answer": "两岸猿声啼不住",
-    "indexes": "qzcnyssjbsczlbds",
-    "question": "请指出哪一首诗句不是出自李白的诗？",
-    "id": 19988
-  },
-  {
-    "answer": "孔子",
-    "indexes": "nygsrjxpdrw",
-    "question": "哪一个是儒家学派的人物?",
-    "id": 19989
-  },
-  {
-    "answer": "儒",
-    "indexes": "nygsxqsddxslp",
-    "question": "哪一个是先秦时代的学术流派?",
-    "id": 19990
   },
   {
     "answer": "歌鼓燕赵儿",
@@ -17692,18 +17452,6 @@
     "indexes": "czxkxdsjsnyj",
     "question": "出自<<侠客行>>的诗句是哪一句?",
     "id": 20106
-  },
-  {
-    "answer": "李白",
-    "indexes": "qzcnywstcdsr",
-    "question": "请指出哪一位是唐朝的诗人?",
-    "id": 20107
-  },
-  {
-    "answer": "武则天",
-    "indexes": "qzcnywstcdhd",
-    "question": "请指出哪一位是唐朝的皇帝？",
-    "id": 20108
   },
   {
     "answer": "高阁横秀气",
@@ -19366,36 +19114,6 @@
     "indexes": "xlnjbsczlbdcs",
     "question": "下列哪句不是出自李白的《春思》？",
     "id": 20385
-  },
-  {
-    "answer": "1级",
-    "indexes": "ngsyrddytfdjb",
-    "question": "哪个属于热带低压台风的级别？",
-    "id": 20386
-  },
-  {
-    "answer": "中国",
-    "indexes": "ngscyd31jtfwyhtfmmhddgjhdq",
-    "question": "哪个是参与第31届台风委员会台风命名活动的国家和地区？",
-    "id": 20387
-  },
-  {
-    "answer": "玉兔",
-    "indexes": "ngsd31jtfwyhzsmmdtfmz",
-    "question": "哪个是第31届台风委员会中所命名的台风名字？",
-    "id": 20388
-  },
-  {
-    "answer": "悟空",
-    "indexes": "ngsd31jtfwyhzzgsmmdtfmzy",
-    "question": "哪个是第31届台风委员会中中国所命名的台风名字有？",
-    "id": 20389
-  },
-  {
-    "answer": "热带雨林气候",
-    "indexes": "zlyjwz15ysdsynzqh",
-    "question": "最冷月均温在15℃以上的属于哪种气候？",
-    "id": 20390
   },
   {
     "answer": "120度角",
@@ -21804,12 +21522,6 @@
     "id": 20791
   },
   {
-    "answer": "波似洞庭秋",
-    "indexes": "xlnjsczlhynbcsykjdyz",
-    "question": "下列哪句是出自李怀远《凝碧池侍宴看竞渡应制》？",
-    "id": 20792
-  },
-  {
     "answer": "苍生欲问天",
     "indexes": "xlnjsczyjfhsypyyz",
     "question": "下列哪句是出自杨炯《奉和上元酺宴应诏》？",
@@ -22410,12 +22122,6 @@
     "id": 20892
   },
   {
-    "answer": "武术",
-    "indexes": "xlngxmbsayhbsxm",
-    "question": "下列哪个项目不是奥运会比赛项目？",
-    "id": 20893
-  },
-  {
     "answer": "三分割据纡筹策",
     "indexes": "xlnjbsclzqjzzbxllbeyw",
     "question": "下列哪句不是出刘长卿《江州重别薛六柳八二员外》？",
@@ -22950,12 +22656,6 @@
     "id": 20982
   },
   {
-    "answer": "金缕晨鸡未学鸣",
-    "indexes": "xlnjsczcryfhlcyyycyz",
-    "question": "下列哪句是出自崔日用《奉和立春游苑迎春应制》？",
-    "id": 20983
-  },
-  {
     "answer": "节旄零落尽",
     "indexes": "xlnjsczlzlyxq",
     "question": "下列哪句是出自卢照邻《雨雪曲》？",
@@ -23110,12 +22810,6 @@
     "indexes": "xlnggjzljozbjsjddcjzh",
     "question": "下列那个国家在历届欧洲杯决赛阶段的成绩最好？",
     "id": 21009
-  },
-  {
-    "answer": "德国",
-    "indexes": "xlnggjzljozbjsjddcjzh",
-    "question": "下列那个国家在历届欧洲杯决赛阶段的成绩最好？",
-    "id": 21010
   },
   {
     "answer": "负剑许良图",
@@ -23362,12 +23056,6 @@
     "indexes": "xlnjbsczyjdztsglbx",
     "question": "下列哪句不是出自元结的《贼退示官吏并序》？",
     "id": 21051
-  },
-  {
-    "answer": "杯接近臣欢",
-    "indexes": "xlnjsczcssyzngzdzyz",
-    "question": "下列哪句是出自崔湜《侍宴长宁公主东庄应制》？",
-    "id": 21052
   },
   {
     "answer": "上林繁花照眼新",
@@ -23658,12 +23346,6 @@
     "id": 21101
   },
   {
-    "answer": "鹤语记春秋",
-    "indexes": "xlnjsczcsxblgyz",
-    "question": "下列哪句是出自崔湜《幸白鹿观应制》？",
-    "id": 21102
-  },
-  {
     "answer": "鸣笳出望苑",
     "indexes": "xlnjsczlbyfhcccyyl",
     "question": "下列哪句是出自李百药《奉和初春出游应令》？",
@@ -23902,12 +23584,6 @@
     "indexes": "xlnggjmyhdgozbgj",
     "question": "下列哪个国家没有获得过欧洲杯冠军？",
     "id": 21142
-  },
-  {
-    "answer": "葡萄牙",
-    "indexes": "xlnggjmyhdgozbgj",
-    "question": "下列哪个国家没有获得过欧洲杯冠军？",
-    "id": 21143
   },
   {
     "answer": "云疑作赋客",
@@ -24546,12 +24222,6 @@
     "id": 21249
   },
   {
-    "answer": "基冈",
-    "indexes": "xlnwmyhdgozbjsjdzjssdch",
-    "question": "下列哪位没有获得过欧洲杯决赛阶段最佳射手的称号？",
-    "id": 21250
-  },
-  {
     "answer": "藏霸",
     "indexes": "hgwdfesbwjjwytesbjxlnwbsytesbj",
     "question": "汉光武帝封二十八位将军为云台二十八将，下列哪位不是云台二十八将？",
@@ -24600,12 +24270,6 @@
     "id": 21258
   },
   {
-    "answer": "八尺龙须方锦褥",
-    "indexes": "xlnjsczhhyl",
-    "question": "下列哪句是出自韩翃《已凉》？",
-    "id": 21259
-  },
-  {
     "answer": "罗纳尔多",
     "indexes": "sjbjqzdqyss",
     "question": "世界杯进球最多球员是谁？",
@@ -24622,12 +24286,6 @@
     "indexes": "xlnxjsbsysqydybbdzxjs",
     "question": "下列哪项技术不属于水球运动员必备的专项技术？",
     "id": 21262
-  },
-  {
-    "answer": "方远御慈留",
-    "indexes": "xlnjsczcsfhsjcgzsxfyz",
-    "question": "下列哪句是出自崔湜《奉和送金城公主适西蕃应制》？",
-    "id": 21263
   },
   {
     "answer": "孙毓筠",
@@ -25182,196 +24840,10 @@
     "id": 21355
   },
   {
-    "answer": "三元更废兴",
-    "indexes": "xlnjsczczagysssbs",
-    "question": "下列哪句是出自陈子昂《感遇诗三十八首》？",
-    "id": 21356
-  },
-  {
-    "answer": "天回百川澍",
-    "indexes": "xlnjsczszwjlsncch",
-    "question": "下列哪句是出自宋之问《景龙四年春祠海》？",
-    "id": 21357
-  },
-  {
-    "answer": "晨飙断曙声",
-    "indexes": "xlnjsczlyzxjhdwg",
-    "question": "下列哪句是出自刘祎之《孝敬皇帝挽歌》？",
-    "id": 21358
-  },
-  {
-    "answer": "猗欤此推择",
-    "indexes": "xlnjsczlljczzcsytzy",
-    "question": "下列哪句是出自李隆基《赐诸州刺史以题座右》？",
-    "id": 21359
-  },
-  {
-    "answer": "怀君属秋夜",
-    "indexes": "xlnjsczwywqyjqyw",
-    "question": "下列哪句是出自韦应物《秋夜寄邱员外》？",
-    "id": 21360
-  },
-  {
-    "answer": "樵人归欲尽",
-    "indexes": "xlnjbsczlbzyssgcg",
-    "question": "下列哪句不是出自李白《子夜四时歌：春歌》？",
-    "id": 21361
-  },
-  {
-    "answer": "夏早摘芙蕖",
-    "indexes": "xlnjsczlxsyzngzdz",
-    "question": "下列哪句是出自刘宪《侍宴长宁公主东庄》？",
-    "id": 21362
-  },
-  {
-    "answer": "十年一觉扬州梦",
-    "indexes": "xlnjsczdmqh",
-    "question": "下列哪句是出自杜牧《遣怀》？",
-    "id": 21363
-  },
-  {
-    "answer": "阳和不散穷途恨",
-    "indexes": "xlnjbscwywjldyx",
-    "question": "下列哪句不是出韦应物《寄李儋元锡》？",
-    "id": 21364
-  },
-  {
-    "answer": "沾裳即此地",
-    "indexes": "xlnjsczlzlwsg",
-    "question": "下列哪句是出自卢照邻《巫山高》？",
-    "id": 21365
-  },
-  {
-    "answer": "安期始遗舄",
-    "indexes": "xlnjbsczczadbdchg",
-    "question": "下列哪句不是出自陈子昂的《白帝城怀古》？",
-    "id": 21366
-  },
-  {
-    "answer": "归望逐春来",
-    "indexes": "xlnjsczzwzssssfyz",
-    "question": "下列哪句是出自郑惟忠《送苏尚书赴益州》？",
-    "id": 21367
-  },
-  {
-    "answer": "闻香暗识莲",
-    "indexes": "xlnjsczycydj",
-    "question": "下列哪句是出自姚崇《夜渡江》？",
-    "id": 21368
-  },
-  {
-    "answer": "飞水千寻瀑",
-    "indexes": "xlnjsczyjgxx",
-    "question": "下列哪句是出自杨炯《广溪峡》？",
-    "id": 21369
-  },
-  {
-    "answer": "明朝有封事",
-    "indexes": "xlnjbsczlbdjmsb",
-    "question": "下列哪句不是出自李白《渡荆门送别》？",
-    "id": 21370
-  },
-  {
-    "answer": "浮盖下奔涛",
-    "indexes": "xlnjsczlbydhj",
-    "question": "下列哪句是出自李百药《渡汉江》？",
-    "id": 21371
-  },
-  {
-    "answer": "金缕晨鸡未学鸣",
-    "indexes": "xlnjsczcryfhlcyyycyz",
-    "question": "下列哪句是出自崔日用《奉和立春游苑迎春应制》？",
-    "id": 21372
-  },
-  {
-    "answer": "才子能歌夜未央",
-    "indexes": "xlnjsczcryyyalgzz",
-    "question": "下列哪句是出自崔日用《夜宴安乐公主宅》？",
-    "id": 21373
-  },
-  {
-    "answer": "杯接近臣欢",
-    "indexes": "xlnjsczcssyzngzdzyz",
-    "question": "下列哪句是出自崔湜《侍宴长宁公主东庄应制》？",
-    "id": 21374
-  },
-  {
-    "answer": "奇毛自偶麟",
-    "indexes": "xlnjsczxysynyz",
-    "question": "下列哪句是出自许圉师《咏牛应制》？",
-    "id": 21375
-  },
-  {
-    "answer": "孤独异乡春",
-    "indexes": "xlnjbsczlyxsxzm",
-    "question": "下列哪句不是出自刘禹锡《蜀先主庙》？",
-    "id": 21376
-  },
-  {
-    "answer": "昨夜上皇新授□",
-    "indexes": "xlnjsczzhjlteszy",
-    "question": "下列哪句是出自张祜《集灵台二首之一》？",
-    "id": 21377
-  },
-  {
-    "answer": "赤丸夜语飞电光",
-    "indexes": "xlnjbsczmhrdsyssfdddbz",
-    "question": "下列哪句不是出自孟浩然的《宿业师山房待丁大不至》？",
-    "id": 21378
-  },
-  {
-    "answer": "数丛沙草群鸥散",
-    "indexes": "xlnjbscwtyswm",
-    "question": "下列哪句不是出温庭筠《苏武庙》？",
-    "id": 21379
-  },
-  {
-    "answer": "征战二庭深",
-    "indexes": "xlnjsczqzzngzcza",
-    "question": "下列哪句是出自乔知之《拟古赠陈子昂》？",
-    "id": 21380
-  },
-  {
-    "answer": "闺中少妇不知愁",
-    "indexes": "xlnjsczwclgy",
-    "question": "下列哪句是出自王昌龄《闺怨》？",
-    "id": 21381
-  },
-  {
-    "answer": "再顾给事中",
-    "indexes": "xlnjsczycysctzkhyz",
-    "question": "下列哪句是出自阎朝隐《侍从途中口号应制》？",
-    "id": 21382
-  },
-  {
-    "answer": "李白",
-    "indexes": "mhqglxhcdjwdxkzjscznwsrzp",
-    "question": "“名花倾国两相欢，常得君王带笑看。”这句诗出自哪位诗人作品？",
-    "id": 21383
-  },
-  {
     "answer": "近种篱边菊",
     "indexes": "mdcjhgmyxlnyj",
     "question": "马戴《楚江怀古》没有下列哪一句？",
     "id": 21384
-  },
-  {
-    "answer": "韩愈",
-    "indexes": "xlnwsrbsywtwdsq",
-    "question": "下列哪位诗人不属于晚唐五代时期？",
-    "id": 21385
-  },
-  {
-    "answer": "韩愈",
-    "indexes": "xlnwbsyhjcr",
-    "question": "下列哪位不属于花间词人？",
-    "id": 21386
-  },
-  {
-    "answer": "初闻涕泪满衣裳",
-    "indexes": "xlnjbscdfdg",
-    "question": "下列哪句不是出杜甫《登高》？",
-    "id": 21387
   },
   {
     "answer": "武帝纪",
@@ -25380,64 +24852,10 @@
     "id": 21388
   },
   {
-    "answer": "丹绮双鸳鸯",
-    "indexes": "xlnjsczwbqyz",
-    "question": "下列哪句是出自王勃《秋夜长》？",
-    "id": 21389
-  },
-  {
-    "answer": "风烟望五津",
-    "indexes": "xlnjbsczlbwzyycbx",
-    "question": "下列哪句不是出自骆宾王《在狱咏蝉并序》？",
-    "id": 21390
-  },
-  {
-    "answer": "邀人傅粉粉",
-    "indexes": "xlnjsbsczwwdwctj",
-    "question": "下列哪句诗不是出自王维的《渭川田家》？",
-    "id": 21391
-  },
-  {
-    "answer": "春风十里扬州路",
-    "indexes": "xlnjsczdmzbeszy",
-    "question": "下列哪句是出自杜牧《赠别二首之一》？",
-    "id": 21392
-  },
-  {
-    "answer": "时雨侔昔贤",
-    "indexes": "xlnjsczlljszztskzyd",
-    "question": "下列哪句是出自李隆基《送忠州太守康昭远等》？",
-    "id": 21393
-  },
-  {
-    "answer": "王事宁怠遑",
-    "indexes": "xlnjsczljfszsflzcleez",
-    "question": "下列哪句是出自李峤《奉使筑朔方六州城率尔而作》？",
-    "id": 21394
-  },
-  {
-    "answer": "感时心绪杳难平",
-    "indexes": "xlnjsczlyjysros",
-    "question": "下列哪句是出自李煜《九月十日偶书》？",
-    "id": 21395
-  },
-  {
     "answer": "野蔬充膳甘长藿",
     "indexes": "yzqbhsszemyxlnyj",
     "question": "元稹《遣悲怀三首之二》没有下列哪一句？",
     "id": 21396
-  },
-  {
-    "answer": "垂条拂髻鬟",
-    "indexes": "xlnjsczcszyl",
-    "question": "下列哪句是出自崔湜《折杨柳》？",
-    "id": 21397
-  },
-  {
-    "answer": "明珠在钓矶",
-    "indexes": "xlnjsczstkmcyzdwbbxsyjs",
-    "question": "下列哪句是出自苏颋《昆明池晏坐答王兵部珣三韵见示》？",
-    "id": 21398
   },
   {
     "answer": "风物凄凄宿雨收",
@@ -25446,34 +24864,10 @@
     "id": 21399
   },
   {
-    "answer": "天门阵",
-    "indexes": "xlnxbsscdcpm",
-    "question": "下列哪项不是宋词的词牌名？",
-    "id": 21400
-  },
-  {
-    "answer": "环佩空归月下魂",
-    "indexes": "xlnjbscdfyhgjwszs",
-    "question": "下列哪句不是出杜甫《咏怀古迹五首之四》？",
-    "id": 21401
-  },
-  {
     "answer": "月斜楼上五更钟",
     "indexes": "lsywteszemyxlnj",
     "question": "李商隐《无题二首之二》没有下列哪句？",
     "id": 21402
-  },
-  {
-    "answer": "君家何处住",
-    "indexes": "xlnjsczchzgxeszy",
-    "question": "下列哪句是出自崔颢《长干行二首之一》？",
-    "id": 21403
-  },
-  {
-    "answer": "马毛带雪汗气蒸",
-    "indexes": "xlnjbsczdfjhjy",
-    "question": "下列哪句不是出自杜甫《寄韩谏议》？",
-    "id": 21404
   },
   {
     "answer": "两岸猿声啼不住",
@@ -25482,166 +24876,10 @@
     "id": 21405
   },
   {
-    "answer": "晚憩王少府东阁",
-    "indexes": "xlnbbsyzqdzp",
-    "question": "下列哪部不是颜真卿的作品？",
-    "id": 21406
-  },
-  {
-    "answer": "功疑复夏初",
-    "indexes": "xlnjsczjcxhhdwg",
-    "question": "下列哪句是出自贾曾《孝和皇帝挽歌》？",
-    "id": 21407
-  },
-  {
-    "answer": "送和西蕃使",
-    "indexes": "xlnjsczdsyshxfs",
-    "question": "下列哪句是出自杜审言《送和西蕃使》？",
-    "id": 21408
-  },
-  {
-    "answer": "惭非熏风唱",
-    "indexes": "xlnjsczlszhjryblcs",
-    "question": "下列哪句是出自李适《中和节日宴百僚赐诗》？",
-    "id": 21409
-  },
-  {
-    "answer": "胡庭沙正飞",
-    "indexes": "xlnjsczlzlzjy",
-    "question": "下列哪句是出自卢照邻《昭君怨》？",
-    "id": 21410
-  },
-  {
-    "answer": "春生积石河",
-    "indexes": "xlnjsczcryfhsjcgzsxf",
-    "question": "下列哪句是出自崔日用《奉和送金城公主适西蕃》？",
-    "id": 21411
-  },
-  {
-    "answer": "万里相驰逐",
-    "indexes": "xlnjsczcsdmx",
-    "question": "下列哪句是出自崔湜《大漠行》？",
-    "id": 21412
-  },
-  {
-    "answer": "周屏辞金殿",
-    "indexes": "xlnjsczlyzfhbyw",
-    "question": "下列哪句是出自刘祎之《奉和别越王》？",
-    "id": 21413
-  },
-  {
-    "answer": "丹陵幸旧宫",
-    "indexes": "xlnjsczlsmzxwg",
-    "question": "下列哪句是出自李世民《重幸武功》？",
-    "id": 21414
-  },
-  {
-    "answer": "《水调歌头》",
-    "indexes": "xlngbsyqzdqp",
-    "question": "下列哪个不是元曲中的曲牌？",
-    "id": 21415
-  },
-  {
-    "answer": "《石壕吏》",
-    "indexes": "dfpbzhnhbjnszlhdsydzpxlnbbszyqjdzp",
-    "question": "杜甫漂泊在湖南湖北境内时，作了很多失意的作品，下列哪部不是这一期间的作品？",
-    "id": 21416
-  },
-  {
-    "answer": "《登楼赋》",
-    "indexes": "smxrshcddwrbcwfsxlnbzpbsfsdbz",
-    "question": "司马相如是汉朝的大文人，被称为“赋圣”，下列那部作品不是“赋圣”代表作？",
-    "id": 21417
-  },
-  {
-    "answer": "《书王知载朐山杂咏后》",
-    "indexes": "xlnssbsytyspsrdzp",
-    "question": "下列哪首诗不属于田园诗派诗人的作品？",
-    "id": 21418
-  },
-  {
-    "answer": "《逍遥子》",
-    "indexes": "xlnbzpbsxqzzsw",
-    "question": "下列哪部作品不是先秦诸子散文？",
-    "id": 21419
-  },
-  {
-    "answer": "《咏怀五百字》",
-    "indexes": "xlnxbsywyls",
-    "question": "下列哪项不属于五言律诗？",
-    "id": 21420
-  },
-  {
-    "answer": "莫待无花空折枝",
-    "indexes": "xlnjsczdqnjly",
-    "question": "下列哪句是出自杜秋娘《金缕衣》？",
-    "id": 21421
-  },
-  {
-    "answer": "《小石潭记》",
-    "indexes": "xlspbjytwyytsdsnx",
-    "question": "下列诗篇不具有托物寓意特色的是哪项？",
-    "id": 21422
-  },
-  {
-    "answer": "夜久侵罗袜",
-    "indexes": "xlnjsczlbyjy",
-    "question": "下列哪句是出自李白《玉阶怨》？",
-    "id": 21423
-  },
-  {
-    "answer": "独往岂殊调",
-    "indexes": "xlnjbsczlbwdyh",
-    "question": "下列哪句不是出自骆宾王的《咏怀》？",
-    "id": 21424
-  },
-  {
-    "answer": "讵回道林辙",
-    "indexes": "xlnjsczszwjnsxyzjsbz",
-    "question": "下列哪句是出自宋之问《见南山夕阳召监师不至》？",
-    "id": 21425
-  },
-  {
     "answer": "吴山高渐出",
     "indexes": "lbydyxgcyszlmmyxlnyj",
     "question": "李百药《登叶县故城谒沈诸梁庙》没有下列哪一句？",
     "id": 21426
-  },
-  {
-    "answer": "忧从望里宽",
-    "indexes": "xlnjsczlbwwxxf",
-    "question": "下列哪句是出自骆宾王《望乡夕泛》？",
-    "id": 21427
-  },
-  {
-    "answer": "孟浩然《夏日南亭怀辛大》",
-    "indexes": "hfsxqzldqxcznss",
-    "question": "“荷风送香气，竹露滴清响。”出自哪首诗？",
-    "id": 21428
-  },
-  {
-    "answer": "庶敦朝野意",
-    "indexes": "xlnjsczlsjysbcblzsyssh",
-    "question": "下列哪句是出自李适《九月十八赐百僚追赏因书所怀》？",
-    "id": 21429
-  },
-  {
-    "answer": "千秋乐未央",
-    "indexes": "xlnjsczlslddybl",
-    "question": "下列哪句是出自李适《麟德殿宴百僚》？",
-    "id": 21430
-  },
-  {
-    "answer": "王粲",
-    "indexes": "jaqzzwxcjzgdss",
-    "question": "建安七子中文学成就最高的是谁？",
-    "id": 21431
-  },
-  {
-    "answer": "风多杂鼓声",
-    "indexes": "xlnjsczyjcjx",
-    "question": "下列哪句是出自杨炯《从军行》？",
-    "id": 21432
   },
   {
     "answer": "松声晚窗里",
@@ -25650,400 +24888,10 @@
     "id": 21433
   },
   {
-    "answer": "万户声明发",
-    "indexes": "xlnjsczlyzfhtznftpgzcj",
-    "question": "下列哪句是出自刘祎之《奉和太子纳妃太平公主出降》？",
-    "id": 21434
-  },
-  {
-    "answer": "庶洽朝野意",
-    "indexes": "xlnjsczlszhjcbgyjyssh",
-    "question": "下列哪句是出自李适《中和节赐百官燕集因示所怀》？",
-    "id": 21435
-  },
-  {
-    "answer": "南浦清江万里桥",
-    "indexes": "xlnjbscdfwgjshnhb",
-    "question": "下列哪句不是出杜甫《闻官军收河南河北》？",
-    "id": 21436
-  },
-  {
-    "answer": "课成应第一",
-    "indexes": "xlnjsczlljslyzrht",
-    "question": "下列哪句是出自李隆基《送李邕之任滑台》？",
-    "id": 21437
-  },
-  {
-    "answer": "表瑞良在兹",
-    "indexes": "xlnjsczlljwtdx",
-    "question": "下列哪句是出自李隆基《温汤对雪》？",
-    "id": 21438
-  },
-  {
-    "answer": "心驰明月关",
-    "indexes": "xlnjsczyjzyl",
-    "question": "下列哪句是出自杨炯《折杨柳》？",
-    "id": 21439
-  },
-  {
-    "answer": "烟销日出不见人",
-    "indexes": "xlnjbsczgsygxbx",
-    "question": "下列哪句不是出自高适《燕歌行并序》？",
-    "id": 21440
-  },
-  {
-    "answer": "举头望明月",
-    "indexes": "xlnjsczlbys",
-    "question": "下列哪句是出自李白《夜思》？",
-    "id": 21441
-  },
-  {
-    "answer": "忽见陌头杨柳色",
-    "indexes": "xlnjsczwclyjy",
-    "question": "下列哪句是出自王昌龄《玉阶怨》？",
-    "id": 21442
-  },
-  {
     "answer": "曳葛似攀樛",
     "indexes": "lbwzfsyxlnj",
     "question": "骆宾王《至分陕》有下列哪句？",
     "id": 21443
-  },
-  {
-    "answer": "波似洞庭秋",
-    "indexes": "xlnjsczlhynbcsykjdyz",
-    "question": "下列哪句是出自李怀远《凝碧池侍宴看竞渡应制》？",
-    "id": 21444
-  },
-  {
-    "answer": "烟鸟栖初定",
-    "indexes": "xlnjbsczccdygsxjdcesft",
-    "question": "下列哪句不是出自岑参的《与高适薛据登慈恩寺浮图》？",
-    "id": 21445
-  },
-  {
-    "answer": "愿君多采撷",
-    "indexes": "xlnjsczwwxs",
-    "question": "下列哪句是出自王维《相思》？",
-    "id": 21446
-  },
-  {
-    "answer": "故国三千里",
-    "indexes": "xlnjsczzhhmz",
-    "question": "下列哪句是出自张祜《何满子》？",
-    "id": 21447
-  },
-  {
-    "answer": "巫山连楚梦",
-    "indexes": "xlnjsczwbjnn",
-    "question": "下列哪句是出自王勃《江南弄》？",
-    "id": 21448
-  },
-  {
-    "answer": "李白《赠孟浩然》",
-    "indexes": "zypzsmhbsjcznss",
-    "question": "“醉月频中圣，迷花不事君”出自哪首诗？",
-    "id": 21449
-  },
-  {
-    "answer": "死生长别离",
-    "indexes": "xlnjbsczmdcjhg",
-    "question": "下列哪句不是出自马戴《楚江怀古》？",
-    "id": 21450
-  },
-  {
-    "answer": "戏凫分断岸",
-    "indexes": "xlnjsczlzlhjzb",
-    "question": "下列哪句是出自卢照邻《还京赠别》？",
-    "id": 21451
-  },
-  {
-    "answer": "衔泥力尚微",
-    "indexes": "xlnjsczzzyy",
-    "question": "下列哪句是出自张鷟《咏燕》？",
-    "id": 21452
-  },
-  {
-    "answer": "左丘失明",
-    "indexes": "xmngqjbsxybjdzyqj",
-    "question": "下面哪个情节不是《项羽本纪》的主要情节？",
-    "id": 21453
-  },
-  {
-    "answer": "清史",
-    "indexes": "xlnxbsyesssdfc",
-    "question": "下列哪项不属于“二十四史”的范畴？",
-    "id": 21454
-  },
-  {
-    "answer": "晓月怜筝柱",
-    "indexes": "xlnjsczxybfs",
-    "question": "下列哪句是出自徐彦伯《芳树》？",
-    "id": 21455
-  },
-  {
-    "answer": "持此谢高鸟",
-    "indexes": "xlnjbsczlbgsy",
-    "question": "下列哪句不是出自李白《关山月》？",
-    "id": 21456
-  },
-  {
-    "answer": "光光草露团",
-    "indexes": "xlnjsczycqywy",
-    "question": "下列哪句是出自姚崇《秋夜望月》？",
-    "id": 21457
-  },
-  {
-    "answer": "九日送人",
-    "indexes": "xmnbzpbsrhd",
-    "question": "下面哪部作品不是任华的？",
-    "id": 21458
-  },
-  {
-    "answer": "萧条异代不同时",
-    "indexes": "xlnjbscdfyhgjwszs",
-    "question": "下列哪句不是出杜甫《咏怀古迹五首之三》？",
-    "id": 21459
-  },
-  {
-    "answer": "前旌阙塞通",
-    "indexes": "xlnjsczzjlfhsztcszz",
-    "question": "下列哪句是出自张九龄《奉和圣制途次陕州作》？",
-    "id": 21460
-  },
-  {
-    "answer": "金门披玉馆",
-    "indexes": "xlnjsczlxdlsgdym",
-    "question": "下列哪句是出自李显《登骊山高顶寓目》？",
-    "id": 21461
-  },
-  {
-    "answer": "指麾八荒定",
-    "indexes": "xlnjsczlsmxwgqsg",
-    "question": "下列哪句是出自李世民《幸武功庆善宫》？",
-    "id": 21462
-  },
-  {
-    "answer": "转战入皋兰",
-    "indexes": "xlnjsczlzlzlm",
-    "question": "下列哪句是出自卢照邻《紫骝马》？",
-    "id": 21463
-  },
-  {
-    "answer": "新妆曲未终",
-    "indexes": "xlnjsczdsydzsysmr",
-    "question": "下列哪句是出自杜审言《代张侍御伤美人》？",
-    "id": 21464
-  },
-  {
-    "answer": "滢荧心欲无",
-    "indexes": "xlnjsczszwdth",
-    "question": "下列哪句是出自宋之问《洞庭湖》？",
-    "id": 21465
-  },
-  {
-    "answer": "中峰绕瑞烟",
-    "indexes": "xlnjsczdsyplsdsyfcyznsyz",
-    "question": "下列哪句是出自杜审言《蓬莱三殿侍宴奉敕咏终南山应制》？",
-    "id": 21466
-  },
-  {
-    "answer": "生",
-    "indexes": "xlngbsyzjzdzyjs",
-    "question": "下列哪个不是元杂剧中的主要角色？",
-    "id": 21467
-  },
-  {
-    "answer": "东日华组练",
-    "indexes": "xlnjsczlljxlycxfdxltjyysqg",
-    "question": "下列哪句是出自李隆基《校猎义成喜逢大雪率题九韵以示群官》？",
-    "id": 21468
-  },
-  {
-    "answer": "东关望渐赊",
-    "indexes": "xlnjsczyjsfcwsf",
-    "question": "下列哪句是出自杨炯《送丰城王少府》？",
-    "id": 21469
-  },
-  {
-    "answer": "李商隐《韩碑》",
-    "indexes": "xlnssbsqylf",
-    "question": "下列哪首诗不是七言乐府？",
-    "id": 21470
-  },
-  {
-    "answer": "戴复古",
-    "indexes": "nscxlygspjhpxlnwdjhpdyxzd",
-    "question": "南宋出现了一个诗派“江湖派”，下列哪位对江湖派的影响最大？",
-    "id": 21471
-  },
-  {
-    "answer": "元宗道",
-    "indexes": "xlnwsrbsymdhqz",
-    "question": "下列哪位诗人不属于明代后七子？",
-    "id": 21472
-  },
-  {
-    "answer": "依然蹑云背",
-    "indexes": "xlnjsczwbhmyx",
-    "question": "下列哪句是出自王勃《忽梦游仙》？",
-    "id": 21473
-  },
-  {
-    "answer": "冰□已镂津",
-    "indexes": "xlnjsczlzss",
-    "question": "下列哪句是出自李治《守岁》？",
-    "id": 21474
-  },
-  {
-    "answer": "阁道遂成墟",
-    "indexes": "xlnjsczlxxqshl",
-    "question": "下列哪句是出自李显《幸秦始皇陵》？",
-    "id": 21475
-  },
-  {
-    "answer": "侍宴应诏赋韵得前字",
-    "indexes": "xlnbbslbdzp",
-    "question": "下列哪部不是李白的作品？",
-    "id": 21476
-  },
-  {
-    "answer": "李颀《燕歌行》",
-    "indexes": "xlgysrjqzpdjscwdsnx",
-    "question": "下列关于诗人及其作品的介绍错误的是哪项？",
-    "id": 21477
-  },
-  {
-    "answer": "寥廓烟云表",
-    "indexes": "xlnjsczlzydces",
-    "question": "下列哪句是出自李治《谒大慈恩寺》？",
-    "id": 21478
-  },
-  {
-    "answer": "平砧捣文练",
-    "indexes": "xlnjsczqzzcj",
-    "question": "下列哪句是出自乔知之《从军》？",
-    "id": 21479
-  },
-  {
-    "answer": "二十四桥明月夜",
-    "indexes": "xlnjsczdmjyzhcpg",
-    "question": "下列哪句是出自杜牧《寄扬州韩绰判官》？",
-    "id": 21480
-  },
-  {
-    "answer": "彭泽菊初收",
-    "indexes": "xlnjsczlxjyjrxlwtdgdqz",
-    "question": "下列哪句是出自李显《九月九日幸临渭亭登高得秋字》？",
-    "id": 21481
-  },
-  {
-    "answer": "勿以恶小而为之",
-    "indexes": "xlnjsbsczyxqsw",
-    "question": "下列哪句诗不是出自于先秦散文？",
-    "id": 21482
-  },
-  {
-    "answer": "复值接舆醉",
-    "indexes": "xlnjbsczlcqslzcghyby",
-    "question": "下列哪句不是出自刘常卿《送李中丞归汉阳别业》？",
-    "id": 21483
-  },
-  {
-    "answer": "公子黄金勒",
-    "indexes": "xlnjsczlzlsyqsydzz",
-    "question": "下列哪句是出自卢照邻《三月曲水宴得尊字》？",
-    "id": 21484
-  },
-  {
-    "answer": "韦庄",
-    "indexes": "xlnwsrbsyhmsp",
-    "question": "下列哪位诗人不属于韩孟诗派？",
-    "id": 21485
-  },
-  {
-    "answer": "那堪玄鬓影",
-    "indexes": "xlnjbsczszwtdylby",
-    "question": "下列哪句不是出自宋之问《题大庾岭北驿》？",
-    "id": 21486
-  },
-  {
-    "answer": "秋山落日寒",
-    "indexes": "xlnjsczlbwqrshsddz",
-    "question": "下列哪句是出自骆宾王《秋日送侯四得弹字》？",
-    "id": 21487
-  },
-  {
-    "answer": "屏欲除奢政返淳",
-    "indexes": "xlnjsczlzxhdyjczqblt",
-    "question": "下列哪句是出自李治《咸亨殿宴近臣诸亲柏梁体》？",
-    "id": 21488
-  },
-  {
-    "answer": "空歌思杀人",
-    "indexes": "xlnjsczlxygs",
-    "question": "下列哪句是出自刘希夷《归山》？",
-    "id": 21489
-  },
-  {
-    "answer": "飞花搅独愁",
-    "indexes": "xlnjsczdsyfdqbm",
-    "question": "下列哪句是出自杜审言《赋得妾薄命》？",
-    "id": 21490
-  },
-  {
-    "answer": "春来花鸟若为情",
-    "indexes": "xlnjsczcryjtyc",
-    "question": "下列哪句是出自崔日用《饯唐永昌》？",
-    "id": 21491
-  },
-  {
-    "answer": "是以陷邻境",
-    "indexes": "xlnjbsczmhrdsyssfdddbz",
-    "question": "下列哪句不是出自孟浩然的《宿业师山房待丁大不至》？",
-    "id": 21492
-  },
-  {
-    "answer": "风泉满清听",
-    "indexes": "xlnjbsczwwdwctj",
-    "question": "下列哪句不是出自王维的《渭川田家》？",
-    "id": 21493
-  },
-  {
-    "answer": "落花犹似坠楼人",
-    "indexes": "xlnjsczdmjgy",
-    "question": "下列哪句是出自杜牧《金谷园》？",
-    "id": 21494
-  },
-  {
-    "answer": "趋趋兮跄跄",
-    "indexes": "xlnjsczycyywmep",
-    "question": "下列哪句是出自阎朝隐《鹦鹉猫儿篇》？",
-    "id": 21495
-  },
-  {
-    "answer": "余得奉戎旃",
-    "indexes": "xlnjsczczaxhzsgdqbqzz",
-    "question": "下列哪句是出自陈子昂《西还至散关答乔补阙知之》？",
-    "id": 21496
-  },
-  {
-    "answer": "近种篱边菊",
-    "indexes": "xlnjbsczwzztys",
-    "question": "下列哪句不是出自韦庄《章台夜思》？",
-    "id": 21497
-  },
-  {
-    "answer": "马上相逢无纸笔",
-    "indexes": "xlnjsczccfrjs",
-    "question": "下列哪句是出自岑参《逢入京使》？",
-    "id": 21498
-  },
-  {
-    "answer": "潮落夜江斜月里",
-    "indexes": "xlnjsczzhtjld",
-    "question": "下列哪句是出自张祜《题金陵渡》？",
-    "id": 21499
   },
   {
     "answer": "高宴齿簪缨",
@@ -26052,310 +24900,16 @@
     "id": 21500
   },
   {
-    "answer": "不见有人还",
-    "indexes": "xlnjbsczlbzgx",
-    "question": "下列哪句不是出自李白《长干行》？",
-    "id": 21501
-  },
-  {
-    "answer": "门疑待佛开",
-    "indexes": "xlnjsczcscesjryz",
-    "question": "下列哪句是出自崔湜《慈恩寺九日应制》？",
-    "id": 21502
-  },
-  {
-    "answer": "遵渚未来鸿",
-    "indexes": "xlnjsczlbwyyyhjztb",
-    "question": "下列哪句是出自骆宾王《月夜有怀简诸同病》？",
-    "id": 21503
-  },
-  {
-    "answer": "珠箔飘灯独自归",
-    "indexes": "xlnjbscwtylznd",
-    "question": "下列哪句不是出温庭筠《利洲南渡》？",
-    "id": 21504
-  },
-  {
-    "answer": "万里黄河绕黑山",
-    "indexes": "xlnjsczlzyzry",
-    "question": "下列哪句是出自柳中庸《征人怨》？",
-    "id": 21505
-  },
-  {
-    "answer": "今夜偏知春气暖",
-    "indexes": "xlnjsczlfpyy",
-    "question": "下列哪句是出自刘方平《月夜》？",
-    "id": 21506
-  },
-  {
-    "answer": "不堪闲坐细思量",
-    "indexes": "xlnjsczlydzjwscqx",
-    "question": "下列哪句是出自李煜《渡中江望石城泣下》？",
-    "id": 21507
-  },
-  {
-    "answer": "前事不忘，后事之师",
-    "indexes": "xlnjbsczsj",
-    "question": "下列哪句不是出自《史记》？",
-    "id": 21508
-  },
-  {
-    "answer": "随意春芳歇",
-    "indexes": "xlnjbsczmhryzzdxs",
-    "question": "下列哪句不是出自孟浩然《与诸子登岘山》？",
-    "id": 21509
-  },
-  {
-    "answer": "长征马不肥",
-    "indexes": "xlnjsczgzss",
-    "question": "下列哪句是出自郭震《塞上》？",
-    "id": 21510
-  },
-  {
-    "answer": "业复五铢钱",
-    "indexes": "xlnjbsczmhrqmrymdsf",
-    "question": "下列哪句不是出自孟浩然《清明日宴梅道士房》？",
-    "id": 21511
-  },
-  {
-    "answer": "波似洞庭秋",
-    "indexes": "xlnjsczlhynbcsykjdyz",
-    "question": "下列哪句是出自李怀远《凝碧池侍宴看竞渡应制》？",
-    "id": 21512
-  },
-  {
-    "answer": "苍生欲问天",
-    "indexes": "xlnjsczyjfhsypyyz",
-    "question": "下列哪句是出自杨炯《奉和上元酺宴应诏》？",
-    "id": 21513
-  },
-  {
-    "answer": "枝从点缀新",
-    "indexes": "xlnjsczzjljc",
-    "question": "下列哪句是出自张九龄《剪彩》？",
-    "id": 21514
-  },
-  {
-    "answer": "和燕公岳州山城",
-    "indexes": "xlnbbshzzdzp",
-    "question": "下列哪部不是贺知章的作品？",
-    "id": 21515
-  },
-  {
-    "answer": "夕阳破东山",
-    "indexes": "xlnjsczszwcdlhsz",
-    "question": "下列哪句是出自宋之问《初到陆浑山庄》？",
-    "id": 21516
-  },
-  {
-    "answer": "春风拂槛露华浓",
-    "indexes": "xlnjsczlbqpdsszy",
-    "question": "下列哪句是出自李白《清平调三首之一》？",
-    "id": 21517
-  },
-  {
-    "answer": "灯前饶看人",
-    "indexes": "xlnjsczczxsyyxxyt",
-    "question": "下列哪句是出自崔知贤《上元夜效小庾体》？",
-    "id": 21518
-  },
-  {
-    "answer": "鸿雁不堪愁里听",
-    "indexes": "xlnjbscchxjhy",
-    "question": "下列哪句不是出崔颢《行经华阴》？",
-    "id": 21519
-  },
-  {
-    "answer": "别来沧海事",
-    "indexes": "xlnjbsczwywhsxhlcgr",
-    "question": "下列哪句不是出自韦应物《淮上喜会梁川故人》？",
-    "id": 21520
-  },
-  {
-    "answer": "容色朝朝落",
-    "indexes": "xlnjsczlzlfs",
-    "question": "下列哪句是出自卢照邻《芳树》？",
-    "id": 21521
-  },
-  {
-    "answer": "予卧南山阿",
-    "indexes": "xlnjsczszwbzwhdsltsz",
-    "question": "下列哪句是出自宋之问《别之望后独宿蓝田山庄》？",
-    "id": 21522
-  },
-  {
-    "answer": "哀命返穷愁",
-    "indexes": "xlnjsczlbwqrsb",
-    "question": "下列哪句是出自骆宾王《秋日送别》？",
-    "id": 21523
-  },
-  {
-    "answer": "零落从此始",
-    "indexes": "xlnjsczlxygsp",
-    "question": "下列哪句是出自刘希夷《孤松篇》？",
-    "id": 21524
-  },
-  {
-    "answer": "可怜夜半虚前席",
-    "indexes": "xlnjsczlsyjs",
-    "question": "下列哪句是出自李商隐《贾生》？",
-    "id": 21525
-  },
-  {
-    "answer": "故垒萧萧芦荻秋",
-    "indexes": "xlnjbscqqzqxpsr",
-    "question": "下列哪句不是出钱起《赠阙下裴舍人》？",
-    "id": 21526
-  },
-  {
-    "answer": "余氛向日镕",
-    "indexes": "xlnjsczxtzhcygpcks",
-    "question": "下列哪句是出自许天正《和陈元光平潮寇诗》？",
-    "id": 21527
-  },
-  {
-    "answer": "离魂暗马惊",
-    "indexes": "xlnjsczcscdltcs",
-    "question": "下列哪句是出自崔湜《酬杜麟台春思》？",
-    "id": 21528
-  },
-  {
     "answer": "贵戚权门得笔迹",
     "indexes": "hyssmyxlnyj",
     "question": "韩愈《山石》没有下列哪一句？",
     "id": 21529
   },
   {
-    "answer": "行到中庭数花朵",
-    "indexes": "xlnjsczlyxcc",
-    "question": "下列哪句是出自刘禹锡《春词》？",
-    "id": 21530
-  },
-  {
-    "answer": "日落征途远",
-    "indexes": "xlnjsczlbyqwdgc",
-    "question": "下列哪句是出自李百药《秋晚登古城》？",
-    "id": 21531
-  },
-  {
     "answer": "犹为离人照落花",
     "indexes": "zmjryxlnyj",
     "question": "张泌《寄人》有下列哪一句？",
     "id": 21532
-  },
-  {
-    "answer": "西山寇盗莫相侵",
-    "indexes": "xlnjbscdfsf",
-    "question": "下列哪句不是出杜甫《宿府》？",
-    "id": 21533
-  },
-  {
-    "answer": "茫茫江汉上",
-    "indexes": "xlnjbsczsksxwdlljs",
-    "question": "下列哪句不是出自司空曙《喜外弟卢纶见宿》？",
-    "id": 21534
-  },
-  {
-    "answer": "烟空绿野闲",
-    "indexes": "xlnjsczcsjbcw",
-    "question": "下列哪句是出自崔湜《冀北春望》？",
-    "id": 21535
-  },
-  {
-    "answer": "雷声峡外长",
-    "indexes": "xlnjsczwwjws",
-    "question": "下列哪句是出自王无竞《巫山》？",
-    "id": 21536
-  },
-  {
-    "answer": "方远御慈留",
-    "indexes": "xlnjsczcsfhsjcgzsxfyz",
-    "question": "下列哪句是出自崔湜《奉和送金城公主适西蕃应制》？",
-    "id": 21537
-  },
-  {
-    "answer": "钟鼓震岩廊",
-    "indexes": "xlnjsczlsmzrlc",
-    "question": "下列哪句是出自李世民《正日临朝》？",
-    "id": 21538
-  },
-  {
-    "answer": "向宠诗集",
-    "indexes": "xlngsjbssgsqdsj",
-    "question": "下列哪个诗集不是三国时期的诗集？",
-    "id": 21539
-  },
-  {
-    "answer": "鸣筝金粟柱",
-    "indexes": "xlnjsczldtz",
-    "question": "下列哪句是出自李端《听筝》？",
-    "id": 21540
-  },
-  {
-    "answer": "天行万乘出",
-    "indexes": "xlnjsczljhchlcscqg",
-    "question": "下列哪句是出自李峤《扈从还洛呈侍从群官》？",
-    "id": 21541
-  },
-  {
-    "answer": "沅有芷兮澧有兰",
-    "indexes": "xlnstdsrlbddbzxlnjsbsczxln",
-    "question": "《行路难》是唐代诗人李白的代表作，下列哪句诗不是出自《行路难》？",
-    "id": 21542
-  },
-  {
-    "answer": "樵人归欲尽",
-    "indexes": "xlnjbsczwywdjqjszds",
-    "question": "下列哪句不是出自韦应物的《寄全椒山中道士》？",
-    "id": 21543
-  },
-  {
-    "answer": "锦帆应是到天涯",
-    "indexes": "xlnjbsclsywteszy",
-    "question": "下列哪句不是出李商隐《无题二首之一》？",
-    "id": 21544
-  },
-  {
-    "answer": "白日落梁州",
-    "indexes": "xlnjbsczxhzq",
-    "question": "下列哪句不是出自许浑《早秋》？",
-    "id": 21545
-  },
-  {
-    "answer": "苍山望不穷",
-    "indexes": "xlnjsczlzlrqcj",
-    "question": "下列哪句是出自卢照邻《入秦川界》？",
-    "id": 21546
-  },
-  {
-    "answer": "云车未可攀",
-    "indexes": "xlnjsczlbwyzygzds",
-    "question": "下列哪句是出自骆宾王《于紫云观赠道士》？",
-    "id": 21547
-  },
-  {
-    "answer": "王业成艰难",
-    "indexes": "xlnjsczzjlfhszxjyg",
-    "question": "下列哪句是出自张九龄《奉和圣制幸晋阳宫》？",
-    "id": 21548
-  },
-  {
-    "answer": "山宫四序寒",
-    "indexes": "xlnjsczlyzjcgqcyz",
-    "question": "下列哪句是出自刘祎之《九成宫秋初应诏》？",
-    "id": 21549
-  },
-  {
-    "answer": "讵知南土热",
-    "indexes": "xlnjsczstyfsqjs",
-    "question": "下列哪句是出自苏颋《夜发三泉即事》？",
-    "id": 21550
-  },
-  {
-    "answer": "金轮法王",
-    "indexes": "mczxzffdsdfwhwddfzwtcxzbwxlnwbsybwzl",
-    "question": "明朝在西藏分封的三大法王和五大地方之王，统称西藏八王，下列哪位不属于八王之列？",
-    "id": 21551
   },
   {
     "answer": "20",
@@ -26370,28 +24924,10 @@
     "id": 21553
   },
   {
-    "answer": "佛香阁",
-    "indexes": "xlngftbszjcdzcft",
-    "question": "下列哪个佛堂不是紫禁城的藏传佛堂？",
-    "id": 21554
-  },
-  {
     "answer": "闻鸡起舞",
     "indexes": "xlngcsjdddg",
     "question": "下列哪个才是晋代的典故？",
     "id": 21555
-  },
-  {
-    "answer": "岳王剑",
-    "indexes": "xlnbjbsyzggdmj",
-    "question": "下列哪把剑不属于中国古代名剑？",
-    "id": 21556
-  },
-  {
-    "answer": "洪州窑",
-    "indexes": "xlngbswglssfjsnymdcqyk",
-    "question": "下列哪个不是我国历史上福建省内有名的瓷器窑口？",
-    "id": 21557
   },
   {
     "answer": "杨亿",
@@ -26400,34 +24936,10 @@
     "id": 21558
   },
   {
-    "answer": "刘政会",
-    "indexes": "xlnwbsytdymdsbxs",
-    "question": "下列哪位不属于唐代有名的十八学士？",
-    "id": 21559
-  },
-  {
     "answer": "刘禹锡",
     "indexes": "srcbjydjrwxsjlqwxlnwbsyjlzl",
     "question": "世人称白居易等九人为“香山九老”，请问下列哪位不属于九老之列？",
     "id": 21560
-  },
-  {
-    "answer": "请人吃饭",
-    "indexes": "cjszgzzydctjrznlxnzjtzgrdhyyxjhxlnxbszgrgndjh",
-    "question": "春节是中国最重要的传统节日，在农历新年这几天中国人都会有一些忌讳，下列哪项不是中国人过年的忌讳？",
-    "id": 21561
-  },
-  {
-    "answer": "祭祀",
-    "indexes": "xlnxbsydyljddzdhly",
-    "question": "下列哪项不属于大禹陵祭典的制度和礼仪？",
-    "id": 21562
-  },
-  {
-    "answer": "裴里匹底斯",
-    "indexes": "mlsspswjnsesld",
-    "question": "马拉松赛跑是为纪念谁而设立的？",
-    "id": 21563
   },
   {
     "answer": "熏制",
@@ -26442,70 +24954,16 @@
     "id": 21565
   },
   {
-    "answer": "高粱酒",
-    "indexes": "xlnzjbsgdjrqj",
-    "question": "下列哪种酒不是古代节日庆酒？",
-    "id": 21566
-  },
-  {
-    "answer": "王丽萍",
-    "indexes": "xlnwsjydymydpsjjl",
-    "question": "下列哪位射箭运动员没有打破世界纪录？",
-    "id": 21567
-  },
-  {
-    "answer": "王军霞",
-    "indexes": "dyghowsjdzgrss",
-    "question": "第一个获欧文斯奖的中国人是谁？",
-    "id": 21568
-  },
-  {
-    "answer": "罗宪",
-    "indexes": "sgmjmcdfqnhmxltsxlnwbsxlrw",
-    "question": "三国名将马超的父亲乃汉末西凉太守，下列哪位不是西凉人物？",
-    "id": 21569
-  },
-  {
     "answer": "关平",
     "indexes": "xlsswhjhy",
     "question": "下列谁是五虎将后裔？",
     "id": 21570
   },
   {
-    "answer": "蒙毅",
-    "indexes": "xlnwbsyqgdcz",
-    "question": "下列哪位不属于秦国的臣子？",
-    "id": 21571
-  },
-  {
-    "answer": "约翰.斯托克顿",
-    "indexes": "NBApjzgzddqyss",
-    "question": "NBA平均助攻最多的球员是谁？",
-    "id": 21572
-  },
-  {
-    "answer": "阿姆斯特朗",
-    "indexes": "hdzgjzddhfzxcxsss",
-    "question": "获得总冠军最多的环法自行车选手是谁?",
-    "id": 21573
-  },
-  {
     "answer": "太常监",
     "indexes": "xlnxbcsgzmc",
     "question": "下列哪项不才是官职名称？",
     "id": 21574
-  },
-  {
-    "answer": "潘岳",
-    "indexes": "xjdsfhsgwmysqzddbwessyxlnwbsyessy",
-    "question": "西晋的士风和诗歌闻名于世，其中的代表为“二十四友”，下列哪位不属于“二十四友”？",
-    "id": 21575
-  },
-  {
-    "answer": "凯尔特人",
-    "indexes": "NBAlsshdgjzddqds",
-    "question": "NBA历史上获得冠军最多的球队是？",
-    "id": 21576
   },
   {
     "answer": "梁鼎芬",
@@ -26518,36 +24976,6 @@
     "indexes": "xlnywbsybsycmzzdlz",
     "question": "下列哪一位不属于北宋有臭名昭著的“六贼”？",
     "id": 21578
-  },
-  {
-    "answer": "伊菲图斯",
-    "indexes": "gdayhcsrss",
-    "question": "古代奥运会创始人是谁？",
-    "id": 21579
-  },
-  {
-    "answer": "幽州",
-    "indexes": "zglscyjzzcxmnxbsjzzl",
-    "question": "中国历史曾有“九州”之称，下面哪项不是九州之列？",
-    "id": 21580
-  },
-  {
-    "answer": "密阵",
-    "indexes": "sbbfzybzzfxlnyxbsybzf",
-    "question": "《孙膑兵法》中有八种阵法，下列哪一项不属于八阵法？",
-    "id": 21581
-  },
-  {
-    "answer": "垫底",
-    "indexes": "xlngtyycbsqyygd",
-    "question": "下列那个体育用词不是起源于古代？",
-    "id": 21582
-  },
-  {
-    "answer": "李伯年",
-    "indexes": "lxqcjzlcsyzgmdsjzgmnymbbgszyqwxlnwbsbbgszy",
-    "question": "《列仙全传》记载了财神爷赵公明的事迹，赵公明乃元明八部鬼帅之一，请问下列哪位不是八部鬼帅之一？",
-    "id": 21583
   },
   {
     "answer": "李燮",
@@ -26568,100 +24996,10 @@
     "id": 21586
   },
   {
-    "answer": "恭亲王",
-    "indexes": "qcfjdfsfwjgfhefxlnwtmzwsyef",
-    "question": "清朝封爵的方式分为军功封和恩封，下列哪位铁帽子王属于恩封？",
-    "id": 21587
-  },
-  {
-    "answer": "北宋王安石封爵王国公",
-    "indexes": "xlgygrdjmbscwds",
-    "question": "下列关于古人的爵名表述错误的是？",
-    "id": 21588
-  },
-  {
     "answer": "镇抚使",
     "indexes": "xlngzwsnscqccxd",
     "question": "下列哪个职务是南宋初期才出现的？",
     "id": 21589
-  },
-  {
-    "answer": "知命是男子六十岁",
-    "indexes": "gwzgynldcwcwds",
-    "question": "古文中关于年龄的称谓错误的是？",
-    "id": 21590
-  },
-  {
-    "answer": "八王之乱",
-    "indexes": "xlngzsbsfszwjnbcsq",
-    "question": "下列哪个战事不是发生在魏晋南北朝时期？",
-    "id": 21591
-  },
-  {
-    "answer": "《移豫州檄》",
-    "indexes": "jaqzdyzdyscmdzpyjbzpdswjaqzzjxlnbbszpgyjaqzdzp",
-    "question": "建安七子的原著都已失传，明代张溥有几部作品都是为建安七子做集，下列哪部不是张溥关于建安七子的作品？",
-    "id": 21592
-  },
-  {
-    "answer": "《新书》",
-    "indexes": "xlnbzpbsjyddbz",
-    "question": "下列那部作品不是贾谊的代表作？",
-    "id": 21593
-  },
-  {
-    "answer": "《国风》",
-    "indexes": "twzszgzxlsjrjdsebjskxscsejxlnxbsysej",
-    "question": "唐文宗时在国子学立石将儒家的十二部经书刻下，史称“十二经”，下列哪项不属于“十二经”",
-    "id": 21594
-  },
-  {
-    "answer": "《春江花月夜》",
-    "indexes": "xlnxbsyzclfts",
-    "question": "下列哪项不属于自创乐府体诗？",
-    "id": 21595
-  },
-  {
-    "answer": "《韩非子》",
-    "indexes": "zggdwhzrjszwzldwhxlnxbsrjjd",
-    "question": "中国古代文化中，儒家是最为主流的文化，下列哪项不是儒家经典？",
-    "id": 21596
-  },
-  {
-    "answer": "《老子》",
-    "indexes": "qcdjstcjlwgrdmzpwlczsxlnxbslczs",
-    "question": "清朝的金圣叹曾将六位古人的名著评为“六才子书”，下列哪项不是“六才子书”？",
-    "id": 21597
-  },
-  {
-    "answer": "25届",
-    "indexes": "sjjyayhsnj",
-    "question": "首届禁烟奥运会是哪届？",
-    "id": 21598
-  },
-  {
-    "answer": "6",
-    "indexes": "qcjqmgbzxsnrmqtzdsqcgydsq",
-    "question": "清朝将全蒙古部众悉数纳入盟旗体制，当时清朝共有多少旗？",
-    "id": 21599
-  },
-  {
-    "answer": "苎萝更蒙遮",
-    "indexes": "xlnjsczszwhspzlsr",
-    "question": "下列哪句是出自宋之问《浣纱篇赠陆上人》？",
-    "id": 21600
-  },
-  {
-    "answer": "雁声远过潇湘去",
-    "indexes": "xlnjsczwtyysy",
-    "question": "下列哪句是出自温庭筠《瑶瑟怨》？",
-    "id": 21601
-  },
-  {
-    "answer": "且将团扇共徘徊",
-    "indexes": "xlnjsczwclzxy",
-    "question": "下列哪句是出自王昌龄《长信怨》？",
-    "id": 21602
   },
   {
     "answer": "依旧烟笼十里堤",
@@ -26670,46 +25008,10 @@
     "id": 21603
   },
   {
-    "answer": "苏黎世",
-    "indexes": "gjzlzbzn",
-    "question": "国际足联总部在哪？",
-    "id": 21604
-  },
-  {
     "answer": "锺繇",
     "indexes": "xlnwssgswsfj",
     "question": "下列哪位是三国时魏书法家？",
     "id": 21605
-  },
-  {
-    "answer": "象筵敷念诚",
-    "indexes": "xlnjsczszwyfhs",
-    "question": "下列哪句是出自宋之问《游法华寺》？",
-    "id": 21606
-  },
-  {
-    "answer": "高若讷",
-    "indexes": "ssmxxszdqzzmdnsmljzxlnwbssmljzzy",
-    "question": "苏轼门下学生众多，其中著名的乃“苏门六君子”，下列哪位不是“苏门六君子”之一？",
-    "id": 21607
-  },
-  {
-    "answer": "进对一言重",
-    "indexes": "xlnjsczlljdwsdyqctdsz",
-    "question": "下列哪句是出自李隆基《端午三殿宴群臣探得神字》？",
-    "id": 21608
-  },
-  {
-    "answer": "恤人予是资",
-    "indexes": "xlnjsczlssxzzjfhz",
-    "question": "下列哪句是出自李适《送徐州张建封还镇》？",
-    "id": 21609
-  },
-  {
-    "answer": "临风怅怀此",
-    "indexes": "xlnjsczlsjxzssmfr",
-    "question": "下列哪句是出自李適《饯许州宋司马赴任》？",
-    "id": 21610
   },
   {
     "answer": "筑鞠",
@@ -26718,100 +25020,10 @@
     "id": 21611
   },
   {
-    "answer": "韦庄《章台夜思》",
-    "indexes": "xlnssbsqyls",
-    "question": "下列哪首诗不是七言律诗？",
-    "id": 21612
-  },
-  {
-    "answer": "歌吹宛犹昨",
-    "indexes": "xlnjsczwwjtqt",
-    "question": "下列哪句是出自王无竞《铜雀台》？",
-    "id": 21613
-  },
-  {
-    "answer": "杨玉环",
-    "indexes": "xrmndczbyxhsszdjdzmlnmxhszs",
-    "question": "形容美女的词中，闭月羞花算是最顶级的赞美了，那么羞花是指谁？",
-    "id": 21614
-  },
-  {
-    "answer": "二十三",
-    "indexes": "hwdyyfwnjqgfwjgz",
-    "question": "汉武帝于元封五年将全国分为几个州？",
-    "id": 21615
-  },
-  {
-    "answer": "超喻",
-    "indexes": "yxnzbsybyxs",
-    "question": "以下哪种不属于比喻形式？",
-    "id": 21616
-  },
-  {
-    "answer": "深林人不知",
-    "indexes": "xlnjsczwwzlg",
-    "question": "下列哪句是出自王维《竹里馆》？",
-    "id": 21617
-  },
-  {
-    "answer": "桂馥青溪里",
-    "indexes": "xlnjsczwbssfjyydzz",
-    "question": "下列哪句是出自王勃《上巳浮江宴韵得址字》？",
-    "id": 21618
-  },
-  {
-    "answer": "明日河梁上",
-    "indexes": "xlnjsczlbysb",
-    "question": "下列哪句是出自李百药《送别》？",
-    "id": 21619
-  },
-  {
     "answer": "韩非",
     "indexes": "xlnywsfjddbrw",
     "question": "下列哪一位是法家的代表人物？",
     "id": 21620
-  },
-  {
-    "answer": "不须怀抱重凄凄",
-    "indexes": "xlnjsczlysdwesdcymxc",
-    "question": "下列哪句是出自李煜《送邓王二十弟从益牧宣城》？",
-    "id": 21621
-  },
-  {
-    "answer": "柳亚子",
-    "indexes": "nssqcmnstmhyxecldzmjbwxttxlnwsnsddbrw",
-    "question": "南社是清朝末年受同盟会影响而成立的著名进步文学团体，下列哪位是南社的代表人物？",
-    "id": 21622
-  },
-  {
-    "answer": "欲穷千里目",
-    "indexes": "xlnjsczwzhdgql",
-    "question": "下列哪句是出自王之涣《登鹳雀楼》？",
-    "id": 21623
-  },
-  {
-    "answer": "云阴带叶昏",
-    "indexes": "xlnjsczlbwsflhs",
-    "question": "下列哪句是出自骆宾王《送费六还蜀》？",
-    "id": 21624
-  },
-  {
-    "answer": "上有双竹林",
-    "indexes": "xlnjsczgzcjq",
-    "question": "下列哪句是出自郭震《春江曲》？",
-    "id": 21625
-  },
-  {
-    "answer": "秋深烟雾多",
-    "indexes": "xlnjsczyjszzzsk",
-    "question": "下列哪句是出自杨炯《送郑州周司空》？",
-    "id": 21626
-  },
-  {
-    "answer": "芳草已云暮",
-    "indexes": "xlnjbsczwtysrdy",
-    "question": "下列哪句不是出自温庭筠《送人东游》？",
-    "id": 21627
   },
   {
     "answer": "陇西",
@@ -26820,88 +25032,10 @@
     "id": 21628
   },
   {
-    "answer": "剑南五府经略使",
-    "indexes": "tczqcyfzgjdjmgysgfzmgfzsyjdsxlnwbsyfzjds",
-    "question": "唐朝长期处于藩镇割据的局面，共有十个藩镇，每个藩镇设有节度使，下列哪位不属于藩镇节度使？",
-    "id": 21629
-  },
-  {
-    "answer": "苏联",
-    "indexes": "zcclgjzldgjbbkxlnggj",
-    "question": "最初成立国际足联的国家不包括下列哪个国家？",
-    "id": 21630
-  },
-  {
-    "answer": "武术",
-    "indexes": "xlngxmbsayhbsxm",
-    "question": "下列哪个项目不是奥运会比赛项目？",
-    "id": 21631
-  },
-  {
-    "answer": "武术",
-    "indexes": "xlngxmbsayhbsxm",
-    "question": "下列哪个项目不是奥运会比赛项目？",
-    "id": 21632
-  },
-  {
-    "answer": "三分割据纡筹策",
-    "indexes": "xlnjbsclzqjzzbxllbeyw",
-    "question": "下列哪句不是出刘长卿《江州重别薛六柳八二员外》？",
-    "id": 21633
-  },
-  {
-    "answer": "平明送客楚山孤",
-    "indexes": "xlnjsczwclfrlsxj",
-    "question": "下列哪句是出自王昌龄《芙蓉楼送辛渐》？",
-    "id": 21634
-  },
-  {
     "answer": "伫俟明年桂",
     "indexes": "lzydgdmxmyxlnj",
     "question": "柳宗元的《古东门行》没有下列哪句？",
     "id": 21635
-  },
-  {
-    "answer": "摩托艇",
-    "indexes": "xlnxbsjxyd",
-    "question": "下列哪项不是极限运动？",
-    "id": 21636
-  },
-  {
-    "answer": "剑",
-    "indexes": "xlbshddqbzywqdsnx",
-    "question": "下列不是汉代的骑兵主要武器的是哪项？",
-    "id": 21637
-  },
-  {
-    "answer": "贵游行",
-    "indexes": "xlnbbsccdzp",
-    "question": "下列哪部不是岑参的作品？",
-    "id": 21638
-  },
-  {
-    "answer": "鹤语记春秋",
-    "indexes": "xlnjsczcsxblgyz",
-    "question": "下列哪句是出自崔湜《幸白鹿观应制》？",
-    "id": 21639
-  },
-  {
-    "answer": "报到山中去",
-    "indexes": "xlnjbsczwwhjlt",
-    "question": "下列哪句不是出自王维《汉江临眺》？",
-    "id": 21640
-  },
-  {
-    "answer": "陇西",
-    "indexes": "ttzbqgfwsdxlnxbsysd",
-    "question": "唐太宗把全国分为十道，下列哪项不属于十道？",
-    "id": 21641
-  },
-  {
-    "answer": "苔深不辨铭",
-    "indexes": "xlnjsczlzlwwjt",
-    "question": "下列哪句是出自卢照邻《文翁讲堂》？",
-    "id": 21642
   },
   {
     "answer": "钦天",
@@ -26910,106 +25044,10 @@
     "id": 21643
   },
   {
-    "answer": "苔分似列钱",
-    "indexes": "xlnjsczlbwcsm",
-    "question": "下列哪句是出自骆宾王《出石门》？",
-    "id": 21644
-  },
-  {
-    "answer": "心有灵犀一点通",
-    "indexes": "xlnjbsclsysg",
-    "question": "下列哪句不是出李商隐《隋宫》？",
-    "id": 21645
-  },
-  {
-    "answer": "夕奉天书拜琐闱",
-    "indexes": "xlnjbscdfsx",
-    "question": "下列哪句不是出杜甫《蜀相》？",
-    "id": 21646
-  },
-  {
-    "answer": "鹦鹉前头不敢言",
-    "indexes": "xlnjsczzqygc",
-    "question": "下列哪句是出自朱庆馀《宫词》？",
-    "id": 21647
-  },
-  {
-    "answer": "证圣",
-    "indexes": "xlngnhbstcdnh",
-    "question": "下列那个年号不是唐朝的年号？",
-    "id": 21648
-  },
-  {
-    "answer": "金釭焰青烟",
-    "indexes": "xlnjsczlxywshg",
-    "question": "下列哪句是出自刘希夷《巫山怀古》？",
-    "id": 21649
-  },
-  {
-    "answer": "青楼自管弦",
-    "indexes": "xlnjbsczsjrxlhjby",
-    "question": "下列哪句不是出自僧皎然《寻陆鸿渐不遇》？",
-    "id": 21650
-  },
-  {
-    "answer": "三春景物滋",
-    "indexes": "xlnjsczdsywctsyyz",
-    "question": "下列哪句是出自杜审言《望春亭侍游应诏》？",
-    "id": 21651
-  },
-  {
-    "answer": "烟笼寒水月笼沙",
-    "indexes": "xlnjsczdmbqh",
-    "question": "下列哪句是出自杜牧《泊秦淮》？",
-    "id": 21652
-  },
-  {
-    "answer": "庶黎",
-    "indexes": "gwzgybxdchcwds",
-    "question": "古文中关于百姓的称呼错误的是？",
-    "id": 21653
-  },
-  {
-    "answer": "河临饮马间",
-    "indexes": "xlnjsczzjlfhszccgxsqjdzs",
-    "question": "下列哪句是出自张九龄《奉和圣制次成皋先圣擒建德之所》？",
-    "id": 21654
-  },
-  {
-    "answer": "春眠不觉晓",
-    "indexes": "xlnjsczmhrcx",
-    "question": "下列哪句是出自孟浩然《春晓》？",
-    "id": 21655
-  },
-  {
     "answer": "李顺起义",
     "indexes": "xlncqysscsqdrmqy",
     "question": "下列哪次起义是宋朝时期的人民起义？",
     "id": 21656
-  },
-  {
-    "answer": "吁嗟陵谷迁",
-    "indexes": "xlnjsczlbwxjybq",
-    "question": "下列哪句是出自骆宾王《叙寄员半千》？",
-    "id": 21657
-  },
-  {
-    "answer": "胡窥青海湾",
-    "indexes": "xlnjbsczmjyzy",
-    "question": "下列哪句不是出自孟郊《游子吟》？",
-    "id": 21658
-  },
-  {
-    "answer": "王昌龄《芙蓉楼送辛渐》",
-    "indexes": "hyljyrwpmskcsgcznss",
-    "question": "“寒雨连江夜入吴，平明送客楚山孤。”出自哪首诗？",
-    "id": 21659
-  },
-  {
-    "answer": "韩",
-    "indexes": "xlnggjbscqsqdgj",
-    "question": "下列哪个国家不是春秋时期的国家？",
-    "id": 21660
   },
   {
     "answer": "文天祥号文山居士",
@@ -27018,118 +25056,10 @@
     "id": 21661
   },
   {
-    "answer": "悬弧将相儿",
-    "indexes": "xlnjsczcygtmwsbjts",
-    "question": "下列哪句是出自陈元光《太母魏氏半径题石》？",
-    "id": 21662
-  },
-  {
-    "answer": "《陈情表》",
-    "indexes": "xlnxbsypw",
-    "question": "下列哪项不属于骈文？",
-    "id": 21663
-  },
-  {
-    "answer": "人在木兰舟",
-    "indexes": "xlnjbsczlsybql",
-    "question": "下列哪句不是出自李商隐《北青萝》？",
-    "id": 21664
-  },
-  {
-    "answer": "商鞅",
-    "indexes": "xlnwbsyqcdcz",
-    "question": "下列哪位不属于秦朝的臣子？",
-    "id": 21665
-  },
-  {
     "answer": "文丑",
     "indexes": "xlnwbsgygwgzsdwj",
     "question": "下列哪位不是关羽过五关斩杀的武将？",
     "id": 21666
-  },
-  {
-    "answer": "仙管杂风流",
-    "indexes": "xlnjsczcsxlytgdqyz",
-    "question": "下列哪句是出自崔湜《幸梨园亭观打球应制》？",
-    "id": 21667
-  },
-  {
-    "answer": "眇然登云车",
-    "indexes": "xlnjsczwbhx",
-    "question": "下列哪句是出自王勃《怀仙》？",
-    "id": 21668
-  },
-  {
-    "answer": "羌",
-    "indexes": "xlngmzbstcsqdyz",
-    "question": "下列哪个民族不是唐朝时期的异族？",
-    "id": 21669
-  },
-  {
-    "answer": "千官捧日车",
-    "indexes": "xlnjsczzjlfhszcclc",
-    "question": "下列哪句是出自张九龄《奉和圣制初出洛城》？",
-    "id": 21670
-  },
-  {
-    "answer": "张伯伦",
-    "indexes": "NBAqlbzddqyss",
-    "question": "NBA抢篮板最多的球员是谁？",
-    "id": 21671
-  },
-  {
-    "answer": "女于网高2.4米",
-    "indexes": "xlnxgypqydsjmscwds",
-    "question": "下列哪项关于排球运动数据描述错误的是？",
-    "id": 21672
-  },
-  {
-    "answer": "单马岂邀功",
-    "indexes": "xlnjsczczadzdccxs",
-    "question": "下列哪句是出自陈子昂《东征答朝臣相送》？",
-    "id": 21673
-  },
-  {
-    "answer": "磬",
-    "indexes": "xszdqtlqbbkxlnx",
-    "question": "夏商周的青铜乐器不包括下列哪项？",
-    "id": 21674
-  },
-  {
-    "answer": "恬蒙",
-    "indexes": "zgsqmjbcxlnywbszgmj",
-    "question": "战国时期名将辈出，下列哪一位不是战国名将？",
-    "id": 21675
-  },
-  {
-    "answer": "登楼已半曛",
-    "indexes": "xlnjsczwcqjl",
-    "question": "下列哪句是出自韦承庆《江楼》？",
-    "id": 21676
-  },
-  {
-    "answer": "辛弃疾",
-    "indexes": "xlnwsrbsytsbdj",
-    "question": "下列哪位诗人不属于唐宋八大家？",
-    "id": 21677
-  },
-  {
-    "answer": "八",
-    "indexes": "zgdgtdcsbknsxlnx",
-    "question": "中国的古塔的层数不可能是下列哪项？",
-    "id": 21678
-  },
-  {
-    "answer": "长平之战",
-    "indexes": "xlnygzybsfszhc",
-    "question": "下列那一个战役不是发生在汉朝？",
-    "id": 21679
-  },
-  {
-    "answer": "淑气依迟柳色青",
-    "indexes": "xlnjsczcryfhszcrxwcgyz",
-    "question": "下列哪句是出自崔日用《奉和圣制春日幸望春宫应制》？",
-    "id": 21680
   },
   {
     "answer": "汝阳王",
@@ -27138,184 +25068,16 @@
     "id": 21681
   },
   {
-    "answer": "率性夷荣辱",
-    "indexes": "xlnjsczljhtfljjxmtj",
-    "question": "下列哪句是出自李峤《和同府李祭酒休沐田居》？",
-    "id": 21682
-  },
-  {
-    "answer": "幽都无多阳",
-    "indexes": "xlnjsczqzzkhx",
-    "question": "下列哪句是出自乔知之《苦寒行》？",
-    "id": 21683
-  },
-  {
-    "answer": "千山鸟飞绝",
-    "indexes": "xlnjsczlzyjx",
-    "question": "下列哪句是出自柳宗元《江雪》？",
-    "id": 21684
-  },
-  {
-    "answer": "伯喈迁塞北",
-    "indexes": "xlnjsczlbytzsh",
-    "question": "下列哪句是出自李百药《途中述怀》？",
-    "id": 21685
-  },
-  {
-    "answer": "梅间雪似花",
-    "indexes": "xlnjsczhzxhrygslt",
-    "question": "下列哪句是出自韩仲宣《晦日宴高氏林亭》？",
-    "id": 21686
-  },
-  {
-    "answer": "阶秋苔藓黄",
-    "indexes": "xlnjsczxybjy",
-    "question": "下列哪句是出自徐彦伯《婕妤》？",
-    "id": 21687
-  },
-  {
     "answer": "落叶满空山",
     "indexes": "lbdcsmyxlnyj",
     "question": "李白的《春思》没有下列哪一句？",
     "id": 21688
   },
   {
-    "answer": "岩扉松径长寂寥",
-    "indexes": "xlnjbsczdfwflszgcjjhmt",
-    "question": "下列哪句不是出自杜甫《韦讽录事宅观曹将军画马图》？",
-    "id": 21689
-  },
-  {
-    "answer": "汉朝",
-    "indexes": "lsszmdtdzcttzscszngcd",
-    "question": "历史上著名的土地政策屯田制是产生在哪个朝代？",
-    "id": 21690
-  },
-  {
-    "answer": "空令岁月易蹉跎",
-    "indexes": "xlnjbsczchhhl",
-    "question": "下列哪句不是出自崔颢《黄鹤楼》？",
-    "id": 21691
-  },
-  {
-    "answer": "披衣觉露滋",
-    "indexes": "xlnjbsczdsyhjllczcyw",
-    "question": "下列哪句不是出自杜审言《和晋陵路丞早春游望》？",
-    "id": 21692
-  },
-  {
-    "answer": "团扇秋风起",
-    "indexes": "xlnjsczlbyqbm",
-    "question": "下列哪句是出自李百药《妾薄命》？",
-    "id": 21693
-  },
-  {
-    "answer": "山深云景鲜",
-    "indexes": "xlnjsczszwrykwdjls",
-    "question": "下列哪句是出自宋之问《入崖口五渡寄李適》？",
-    "id": 21694
-  },
-  {
     "answer": "郭子仪",
     "indexes": "xlnwbshcmj",
     "question": "下列哪位不是汉朝名将？",
     "id": 21695
-  },
-  {
-    "answer": "风和绿野烟",
-    "indexes": "xlnjsczdsycrhg",
-    "question": "下列哪句是出自杜审言《春日怀归》？",
-    "id": 21696
-  },
-  {
-    "answer": "夜半钟声到客船",
-    "indexes": "xlnjsczzjfqyb",
-    "question": "下列哪句是出自张继《枫桥夜泊》？",
-    "id": 21697
-  },
-  {
-    "answer": "舜乐下前溪",
-    "indexes": "xlnjsczyccrlycsy",
-    "question": "下列哪句是出自姚崇《春日洛阳城侍宴》？",
-    "id": 21698
-  },
-  {
-    "answer": "五别徐庶",
-    "indexes": "xlnxbsfszsgsq",
-    "question": "下列哪项不是发生在三国时期？",
-    "id": 21699
-  },
-  {
-    "answer": "日夕怀空意",
-    "indexes": "xlnjbsczwwqx",
-    "question": "下列哪句不是出自王维《青溪》？",
-    "id": 21700
-  },
-  {
-    "answer": "莲花宝盖新",
-    "indexes": "xlnjsczycysrqssyyz",
-    "question": "下列哪句是出自阎朝隐《三日曲水侍宴应制》？",
-    "id": 21701
-  },
-  {
-    "answer": "轻烟散入五侯家",
-    "indexes": "xlnjsczhhhs",
-    "question": "下列哪句是出自韩翃《寒食》？",
-    "id": 21702
-  },
-  {
-    "answer": "内大臣",
-    "indexes": "xlnxbsqcdcypwzjg",
-    "question": "下列哪项不是清朝的从一品文职京官？",
-    "id": 21703
-  },
-  {
-    "answer": "骑",
-    "indexes": "xlnzjybsyzhcszdly",
-    "question": "下列哪种技艺不属于《张衡传》所指的六艺？",
-    "id": 21704
-  },
-  {
-    "answer": "晓月过残垒",
-    "indexes": "xlnjbsczljxqt",
-    "question": "下列哪句不是出自刘脊虚《阙题》？",
-    "id": 21705
-  },
-  {
-    "answer": "凉景向秋澄",
-    "indexes": "xlnjsczlbwbljdsz",
-    "question": "下列哪句是出自骆宾王《别李峤得胜字》？",
-    "id": 21706
-  },
-  {
-    "answer": "壮志逐年衰",
-    "indexes": "xlnjbsczwwznby",
-    "question": "下列哪句不是出自王维《终南别业》？",
-    "id": 21707
-  },
-  {
-    "answer": "班鬓向长安",
-    "indexes": "xlnjsczlzlzdfsl",
-    "question": "下列哪句是出自卢照邻《早度分水岭》？",
-    "id": 21708
-  },
-  {
-    "answer": "国际大奖赛",
-    "indexes": "ATPzynzwqxhdbszlbbkyxnx",
-    "question": "ATP(职业男子网球协会)的比赛种类不包括以下哪项？",
-    "id": 21709
-  },
-  {
-    "answer": "红颜未老恩先断",
-    "indexes": "xlnjsczbjyhgc",
-    "question": "下列哪句是出自白居易《后宫词》？",
-    "id": 21710
-  },
-  {
-    "answer": "马足起红尘",
-    "indexes": "xlnjsczyjls",
-    "question": "下列哪句是出自杨炯《刘生》？",
-    "id": 21711
   },
   {
     "answer": "落花时节又逢君",
@@ -27330,76 +25092,10 @@
     "id": 21713
   },
   {
-    "answer": "三人",
-    "indexes": "xlnxbsyhcdxm",
-    "question": "下列哪项不属于划船的项目？",
-    "id": 21714
-  },
-  {
-    "answer": "青弋江",
-    "indexes": "xmnbzpbslld",
-    "question": "下面哪部作品不是卢纶的？",
-    "id": 21715
-  },
-  {
-    "answer": "唐朝",
-    "indexes": "lsszmdtdzcjtzscszngcd",
-    "question": "历史上著名的土地政策均田制是产生在哪个朝代？",
-    "id": 21716
-  },
-  {
-    "answer": "宋朝",
-    "indexes": "gjcthzxcthldjxbcwjdkxdfzdxswglssdyccxgjcthzxcthldjxszngcd",
-    "question": "工匠传统和哲学传统合流的迹象被称为近代科学大发展的先声，我国历史上第一次出现工匠传统和哲学传统合流的迹象是在哪个朝代？",
-    "id": 21717
-  },
-  {
-    "answer": "雪处疑花满",
-    "indexes": "xlnjsczlzlmhl",
-    "question": "下列哪句是出自卢照邻《梅花落》？",
-    "id": 21718
-  },
-  {
-    "answer": "陇上羊归塞草烟",
-    "indexes": "xlnjbscxfgc",
-    "question": "下列哪句不是出薛逢《宫词》？",
-    "id": 21719
-  },
-  {
-    "answer": "黎昌楼",
-    "indexes": "xlngbsbjbdlzy",
-    "question": "下列哪个不是北京八大楼之一？",
-    "id": 21720
-  },
-  {
-    "answer": "金缕晨鸡未学鸣",
-    "indexes": "xlnjsczcryfhlcyyycyz",
-    "question": "下列哪句是出自崔日用《奉和立春游苑迎春应制》？",
-    "id": 21721
-  },
-  {
-    "answer": "节旄零落尽",
-    "indexes": "xlnjsczlzlyxq",
-    "question": "下列哪句是出自卢照邻《雨雪曲》？",
-    "id": 21722
-  },
-  {
     "answer": "鲜卑",
     "indexes": "clcysxtsqllgsytccymmfccdjnymsdxlngmzdcj",
     "question": "“敕勒川，阴山下，天似穹庐，笼盖四野。天苍苍，野茫茫，风吹草低见牛羊。”描述的下列哪个民族的场景？",
     "id": 21723
-  },
-  {
-    "answer": "羌",
-    "indexes": "wjsqdhryybfsjfbyxlngmzbsyzl",
-    "question": "魏晋时期的胡人有一部分是金发碧眼，下列那个民族不属于这类？",
-    "id": 21724
-  },
-  {
-    "answer": "罄",
-    "indexes": "sdyyczdlqxlnxbssddlq",
-    "question": "商代已有成组的乐器，下列哪项不是商代的乐器？",
-    "id": 21725
   },
   {
     "answer": "跑垒",
@@ -27408,190 +25104,10 @@
     "id": 21726
   },
   {
-    "answer": "横拍直打",
-    "indexes": "xlnxbsyppqdtgzs",
-    "question": "下列哪项不属于乒乓球的推攻战术?",
-    "id": 21727
-  },
-  {
-    "answer": "马足践胡尘",
-    "indexes": "xlnjsczlbwcjx",
-    "question": "下列哪句是出自骆宾王《从军行》？",
-    "id": 21728
-  },
-  {
-    "answer": "愁看玉镜台",
-    "indexes": "xlnjsczyjmhl",
-    "question": "下列哪句是出自杨炯《梅花落》？",
-    "id": 21729
-  },
-  {
-    "answer": "左光斗为左毅公",
-    "indexes": "xlgygrdshbscwds",
-    "question": "下列关于古人的谥号表述错误的是？",
-    "id": 21730
-  },
-  {
-    "answer": "曹操",
-    "indexes": "ssjawxxjmdkcz",
-    "question": "谁是建安文学新局面的开创者？",
-    "id": 21731
-  },
-  {
-    "answer": "杨修",
-    "indexes": "sgsqsrzsfldwrbcqzzzmdsjaqzxlnwbsyjaqz",
-    "question": "三国时期虽然战事纷乱，但文人辈出，其中最著名的是“建安七子”，下列哪位不属于“建安七子”？",
-    "id": 21732
-  },
-  {
-    "answer": "祥符夜告丰",
-    "indexes": "xlnjsczlbyyhgm",
-    "question": "下列哪句是出自李百药《谒汉高庙》？",
-    "id": 21733
-  },
-  {
-    "answer": "沉钩摇兔影",
-    "indexes": "xlnjsczlzljzwy",
-    "question": "下列哪句是出自卢照邻《江中望月》？",
-    "id": 21734
-  },
-  {
-    "answer": "六言律诗",
-    "indexes": "xlnyxbstsdjbxs",
-    "question": "下列哪一项不是唐诗的基本形式？",
-    "id": 21735
-  },
-  {
-    "answer": "秋原被花实",
-    "indexes": "xlnjsczstxjjcnrmj",
-    "question": "下列哪句是出自苏颋《晓济胶川南入密界》？",
-    "id": 21736
-  },
-  {
-    "answer": "百年多病独登台",
-    "indexes": "xlnjbscdfdl",
-    "question": "下列哪句不是出杜甫《登楼》？",
-    "id": 21737
-  },
-  {
-    "answer": "久客临海有怀",
-    "indexes": "xlnjsczlbwjklhyh",
-    "question": "下列哪句是出自骆宾王《久客临海有怀》？",
-    "id": 21738
-  },
-  {
-    "answer": "闻风坐相悦",
-    "indexes": "xlnjsbsczmhrdqdlsjzw",
-    "question": "下列哪句诗不是出自孟浩然的《秋登兰山寄张五》？",
-    "id": 21739
-  },
-  {
-    "answer": "金钱赠下人",
-    "indexes": "xlnjsczdsydp",
-    "question": "下列哪句是出自杜审言《大酺》？",
-    "id": 21740
-  },
-  {
-    "answer": "水月通禅寂",
-    "indexes": "xlnjbsczhhccyqyjsjz",
-    "question": "下列哪句不是出自韩翃《酬程延秋夜即事见赠》？",
-    "id": 21741
-  },
-  {
-    "answer": "银筝夜久殷勤弄",
-    "indexes": "xlnjsczwwqyq",
-    "question": "下列哪句是出自王维《秋夜曲》？",
-    "id": 21742
-  },
-  {
-    "answer": "何当共剪西窗烛",
-    "indexes": "xlnjsczlsyyyjb",
-    "question": "下列哪句是出自李商隐《夜雨寄北》？",
-    "id": 21743
-  },
-  {
-    "answer": "唐顺之",
-    "indexes": "xlnwsrbsymdscz",
-    "question": "下列哪位诗人不属于明代十才子？",
-    "id": 21744
-  },
-  {
-    "answer": "潞国公侯君集",
-    "indexes": "xlnwbsxhkggc",
-    "question": "下列哪位不是西汉开国功臣？",
-    "id": 21745
-  },
-  {
-    "answer": "管乐有才原不忝",
-    "indexes": "xlnjbsclsywt",
-    "question": "下列哪句不是出李商隐《无题》？",
-    "id": 21746
-  },
-  {
-    "answer": "戏罢曾无理曲时",
-    "indexes": "xlnjbsczdfajt",
-    "question": "下列哪句不是出自杜甫《哀江头》？",
-    "id": 21747
-  },
-  {
-    "answer": "德国",
-    "indexes": "xlnggjzljozbjsjddcjzh",
-    "question": "下列那个国家在历届欧洲杯决赛阶段的成绩最好？",
-    "id": 21748
-  },
-  {
-    "answer": "德国",
-    "indexes": "xlnggjzljozbjsjddcjzh",
-    "question": "下列那个国家在历届欧洲杯决赛阶段的成绩最好？",
-    "id": 21749
-  },
-  {
-    "answer": "负剑许良图",
-    "indexes": "xlnjsczczadhstzb",
-    "question": "下列哪句是出自陈子昂《答韩使同在边》？",
-    "id": 21750
-  },
-  {
-    "answer": "仍攀琪树荣",
-    "indexes": "xlnjsczcsjttsmxs",
-    "question": "下列哪句是出自崔湜《寄天台司马先生》？",
-    "id": 21751
-  },
-  {
-    "answer": "天威军",
-    "indexes": "tzdjjzbyljyfwlbxlnxbsybyljzl",
-    "question": "太宗的禁军中，北衙六军又分为六部，下列哪项不属于北衙六军之列？",
-    "id": 21752
-  },
-  {
     "answer": "赵公明",
     "indexes": "zggdshzxlnwsxscs",
     "question": "中国古代神话中下列哪位神仙是财神？",
     "id": 21753
-  },
-  {
-    "answer": "宿昔梦见之",
-    "indexes": "xlnjsczcsjtzgsjfr",
-    "question": "下列哪句是出自崔湜《饯唐州高使君赴任》？",
-    "id": 21754
-  },
-  {
-    "answer": "薄暮空潭曲",
-    "indexes": "xlnjbsczdfcszs",
-    "question": "下列哪句不是出自杜甫《春宿左省》？",
-    "id": 21755
-  },
-  {
-    "answer": "独夜草虫鸣",
-    "indexes": "xlnjsczlxysyws",
-    "question": "下列哪句是出自刘希夷《嵩岳闻笙》？",
-    "id": 21756
-  },
-  {
-    "answer": "斯科特",
-    "indexes": "NBAdsfqjlsyngqybcd",
-    "question": "NBA的三分球纪录是由哪个球员保持的？",
-    "id": 21757
   },
   {
     "answer": "王昭君",
@@ -27600,178 +25116,10 @@
     "id": 21758
   },
   {
-    "answer": "岭外音书绝",
-    "indexes": "xlnjsczlpdhj",
-    "question": "下列哪句是出自李频《渡汉江》？",
-    "id": 21759
-  },
-  {
-    "answer": "息君情更亲",
-    "indexes": "xlnjsczszwxfr",
-    "question": "下列哪句是出自宋之问《息夫人》？",
-    "id": 21760
-  },
-  {
-    "answer": "家住层城邻汉苑",
-    "indexes": "xlnjbscllwcez",
-    "question": "下列哪句不是出卢纶《晚次鄂州》？",
-    "id": 21761
-  },
-  {
-    "answer": "江柳共风烟",
-    "indexes": "xlnjbsczctbsdzcyyh",
-    "question": "下列哪句不是出自崔涂《巴山道中除夜有怀》？",
-    "id": 21762
-  },
-  {
-    "answer": "恩荣变苦辛",
-    "indexes": "xlnjsczdsysglzbs",
-    "question": "下列哪句是出自杜审言《送高郎中北使》？",
-    "id": 21763
-  },
-  {
-    "answer": "钻鉧潭东小丘记",
-    "indexes": "xlnpyjbsylzydyzbj",
-    "question": "下列哪篇游记不属于柳宗元的永州八记？",
-    "id": 21764
-  },
-  {
-    "answer": "声静夜相宜",
-    "indexes": "xlnjsczzjlhchmyzytczz",
-    "question": "下列哪句是出自张九龄《和崔黄门寓直夜听蝉之作》？",
-    "id": 21765
-  },
-  {
-    "answer": "继昌",
-    "indexes": "hcdhnwlaybgymdmkxlnwbsybmkzy",
-    "question": "汉朝的淮南王刘安有八个有名的门客，下列哪位不属于八门客之一？",
-    "id": 21766
-  },
-  {
-    "answer": "曹植《蒿里行》",
-    "indexes": "xlgyjasrjqzpdcwmssnx",
-    "question": "下列关于建安诗人及其作品的错误描述是哪项？",
-    "id": 21767
-  },
-  {
     "answer": "张耒",
     "indexes": "xlnwssmsxszy",
     "question": "下列哪位是苏门四学士之一？",
     "id": 21768
-  },
-  {
-    "answer": "佳气满旌门",
-    "indexes": "xlnjsczwyzxsyxsfcylwz",
-    "question": "下列哪句是出自魏元忠《修书院学士奉敕宴梁王宅》？",
-    "id": 21769
-  },
-  {
-    "answer": "《揽辔录》",
-    "indexes": "xlnbzpbsnssqsrdsj",
-    "question": "下列哪部作品不是南宋时期诗人的诗集？",
-    "id": 21770
-  },
-  {
-    "answer": "《国风》",
-    "indexes": "xlnbjdbssszdly",
-    "question": "下列哪部经典不是《师说》中的六艺？",
-    "id": 21771
-  },
-  {
-    "answer": "《史记》",
-    "indexes": "xlnxbsxqsqdjdzp",
-    "question": "下列哪项不是先秦时期的经典作品？",
-    "id": 21772
-  },
-  {
-    "answer": "匈奴",
-    "indexes": "tcwlyxglyzslllddhfxlngbsdhf",
-    "question": "唐朝为了有效管理异族，设立了六大都护府。下列哪个不是都护府？",
-    "id": 21773
-  },
-  {
-    "answer": "动息如有情",
-    "indexes": "xlnjsczwbyf",
-    "question": "下列哪句是出自王勃《咏风》？",
-    "id": 21774
-  },
-  {
-    "answer": "德泽委昭宣",
-    "indexes": "xlnjsczzjlfhszslssrs",
-    "question": "下列哪句是出自张九龄《奉和圣制送李尚书入蜀》？",
-    "id": 21775
-  },
-  {
-    "answer": "比尔·拉赛尔",
-    "indexes": "NBAlssnwqxhddzgjjzzd",
-    "question": "NBA历史上那位球星获得的总冠军戒指最多？",
-    "id": 21776
-  },
-  {
-    "answer": "连星入剑端",
-    "indexes": "xlnjsczlbwszsfrlgfxkycr",
-    "question": "下列哪句是出自骆宾王《送郑少府入辽共赋侠客远从戎》？",
-    "id": 21777
-  },
-  {
-    "answer": "新叶虫书遍",
-    "indexes": "xlnjsczqzzzxgzs",
-    "question": "下列哪句是出自乔知之《长信宫中树》？",
-    "id": 21778
-  },
-  {
-    "answer": "外务部",
-    "indexes": "qcsylbxlbsylbds",
-    "question": "清朝设有“六部”，下列不属于六部的是？",
-    "id": 21779
-  },
-  {
-    "answer": "江春入旧年",
-    "indexes": "xlnjbsczdfcszs",
-    "question": "下列哪句不是出自杜甫《春宿左省》？",
-    "id": 21780
-  },
-  {
-    "answer": "高会多欢声",
-    "indexes": "xlnjsczlszyrcyqjtflysyqz",
-    "question": "下列哪句是出自李适《重阳日赐宴曲江亭，赋六韵诗用清字》？",
-    "id": 21781
-  },
-  {
-    "answer": "可怜无定河边骨",
-    "indexes": "xlnjsczctlxx",
-    "question": "下列哪句是出自陈陶《陇西行》？",
-    "id": 21782
-  },
-  {
-    "answer": "顾拜旦",
-    "indexes": "xdalpkcsrss",
-    "question": "现代奥林匹克创始人是谁？",
-    "id": 21783
-  },
-  {
-    "answer": "顾拜旦",
-    "indexes": "alpkhqwhqdsjzs",
-    "question": "奥林匹克会旗-五环旗的设计者是？",
-    "id": 21784
-  },
-  {
-    "answer": "曹操《燕歌行》",
-    "indexes": "xlzphzzdyzqdxxs",
-    "question": "下列作品和作者对应正确的选项是？",
-    "id": 21785
-  },
-  {
-    "answer": "悠悠远客情",
-    "indexes": "xlnjsczwcqnxbd",
-    "question": "下列哪句是出自韦承庆《南行别弟》？",
-    "id": 21786
-  },
-  {
-    "answer": "破涕暂为欢",
-    "indexes": "xlnjsczyjszzzsg",
-    "question": "下列哪句是出自杨炯《送梓州周司功》？",
-    "id": 21787
   },
   {
     "answer": "动工",
@@ -27780,64 +25128,10 @@
     "id": 21788
   },
   {
-    "answer": "秋金铸马鞭",
-    "indexes": "xlnjsczyjcm",
-    "question": "下列哪句是出自杨炯《骢马》？",
-    "id": 21789
-  },
-  {
-    "answer": "千里其如何",
-    "indexes": "xlnjbsczyjdztsglbx",
-    "question": "下列哪句不是出自元结的《贼退示官吏并序》？",
-    "id": 21790
-  },
-  {
-    "answer": "杯接近臣欢",
-    "indexes": "xlnjsczcssyzngzdzyz",
-    "question": "下列哪句是出自崔湜《侍宴长宁公主东庄应制》？",
-    "id": 21791
-  },
-  {
-    "answer": "上林繁花照眼新",
-    "indexes": "xlnjbsczlsyhb",
-    "question": "下列哪句不是出自李商隐《韩碑》？",
-    "id": 21792
-  },
-  {
-    "answer": "折戟沈沙铁未销",
-    "indexes": "xlnjsczdmcb",
-    "question": "下列哪句是出自杜牧《赤壁》？",
-    "id": 21793
-  },
-  {
-    "answer": "秋来未著花",
-    "indexes": "xlnjbsczzqsbs",
-    "question": "下列哪句不是出自张乔《书边事》？",
-    "id": 21794
-  },
-  {
-    "answer": "河旷鹊停飞",
-    "indexes": "xlnjsczdsyfhqxsylydyz",
-    "question": "下列哪句是出自杜审言《奉和七夕侍宴两仪殿应制》？",
-    "id": 21795
-  },
-  {
     "answer": "变调如闻杨柳春",
     "indexes": "cczmcxfsfdfcsxmyxlnj",
     "question": "岑参《走马川行奉送封大夫出师西》没有下列哪句？",
     "id": 21796
-  },
-  {
-    "answer": "道合赤符先",
-    "indexes": "xlnjsczlxyyhszm",
-    "question": "下列哪句是出自刘希夷《谒汉世祖庙》？",
-    "id": 21797
-  },
-  {
-    "answer": "双鲤迢迢一纸笔",
-    "indexes": "xlnjsczlsyjlhlz",
-    "question": "下列哪句是出自李商隐《寄令狐郎中》？",
-    "id": 21798
   },
   {
     "answer": "府户",
@@ -27846,40 +25140,10 @@
     "id": 21799
   },
   {
-    "answer": "幸蒙真僧顾",
-    "indexes": "xlnjsczszwycjsl",
-    "question": "下列哪句是出自宋之问《雨从箕山来》？",
-    "id": 21800
-  },
-  {
-    "answer": "春心莫共花争发",
-    "indexes": "xlnjbsclsycby",
-    "question": "下列哪句不是出李商隐《筹笔驿》？",
-    "id": 21801
-  },
-  {
-    "answer": "不怪玉山颓",
-    "indexes": "xlnjsczlzlxfszgj",
-    "question": "下列哪句是出自卢照邻《辛法司宅观妓》？",
-    "id": 21802
-  },
-  {
     "answer": "雷震春",
     "indexes": "jjssxyysstbxlnwbsjjssstb",
     "question": "蒋介石手下也有“十三太保”，下列哪位不是蒋介石“十三太保”？",
     "id": 21803
-  },
-  {
-    "answer": "梅柳渡江春",
-    "indexes": "xlnjbsczwwcbgsx",
-    "question": "下列哪句不是出自王湾《次北固山下》？",
-    "id": 21804
-  },
-  {
-    "answer": "擒俘帝道亨",
-    "indexes": "xlnjsczlljxccgtjxsqjdzsmsgygef",
-    "question": "下列哪句是出自李隆基《行次成皋途经先圣擒建德之所缅思功业感而赋》？",
-    "id": 21805
   },
   {
     "answer": "倒汤",
@@ -27888,52 +25152,10 @@
     "id": 21806
   },
   {
-    "answer": "隔叶黄鹂空好音",
-    "indexes": "xlnjbscdfkz",
-    "question": "下列哪句不是出杜甫《客至》？",
-    "id": 21807
-  },
-  {
     "answer": "书圣：东晋王献之",
     "indexes": "wglssdlsbbkxls",
     "question": "我国历史上的六圣不包括下列谁？",
     "id": 21808
-  },
-  {
-    "answer": "我持长瓢坐巴丘",
-    "indexes": "xlnjbsczbjyzhg",
-    "question": "下列哪句不是出自白居易《长恨歌》？",
-    "id": 21809
-  },
-  {
-    "answer": "帝得圣相相曰度",
-    "indexes": "xlnjbsczdfbcx",
-    "question": "下列哪句不是出自杜甫《兵车行》？",
-    "id": 21810
-  },
-  {
-    "answer": "轻生一剑知",
-    "indexes": "xlnjbsczmdbsqj",
-    "question": "下列哪句不是出自马戴《灞上秋居》？",
-    "id": 21811
-  },
-  {
-    "answer": "架海波澄镜",
-    "indexes": "xlnjsczlsmgjzes",
-    "question": "下列哪句是出自李世民《过旧宅二首》？",
-    "id": 21812
-  },
-  {
-    "answer": "青山绕吹台",
-    "indexes": "xlnjsczdsysytsyyz",
-    "question": "下列哪句是出自杜审言《宿羽亭侍宴应制》？",
-    "id": 21813
-  },
-  {
-    "answer": "枝亚果新肥",
-    "indexes": "xlnjsczdsydwst",
-    "question": "下列哪句是出自杜审言《都尉山亭》？",
-    "id": 21814
   },
   {
     "answer": "井田",
@@ -27942,46 +25164,10 @@
     "id": 21815
   },
   {
-    "answer": "贝利",
-    "indexes": "ssnlzxdsjbgj",
-    "question": "谁是年龄最小的世界杯冠军？",
-    "id": 21816
-  },
-  {
     "answer": "摘芳共珍荐",
     "indexes": "qzzwsgyxlnyj",
     "question": "乔知之《巫山高》有下列哪一句？",
     "id": 21817
-  },
-  {
-    "answer": "关月冷相随",
-    "indexes": "xlnjbsczsjrxlhjby",
-    "question": "下列哪句不是出自僧皎然《寻陆鸿渐不遇》？",
-    "id": 21818
-  },
-  {
-    "answer": "旅客非悠悠",
-    "indexes": "xlnjsczczadlyzr",
-    "question": "下列哪句是出自陈子昂《答洛阳主人》？",
-    "id": 21819
-  },
-  {
-    "answer": "朱熹",
-    "indexes": "xlnwbsymcrw",
-    "question": "下列哪位不属于明朝人物？",
-    "id": 21820
-  },
-  {
-    "answer": "李商隐",
-    "indexes": "xlngsrcswtsqddb",
-    "question": "下列那个诗人才是晚唐时期的代表？",
-    "id": 21821
-  },
-  {
-    "answer": "无论数绿钱",
-    "indexes": "xlnjsczyjyss",
-    "question": "下列哪句是出自杨炯《有所思》？",
-    "id": 21822
   },
   {
     "answer": "偶然值林叟",
@@ -27990,118 +25176,10 @@
     "id": 21823
   },
   {
-    "answer": "日暮客愁新",
-    "indexes": "xlnjsczmhrsjdj",
-    "question": "下列哪句是出自孟浩然《宿建德江》？",
-    "id": 21824
-  },
-  {
-    "answer": "风吹何历历",
-    "indexes": "xlnjsczlxyqrtrytb",
-    "question": "下列哪句是出自刘希夷《秋日题汝阳潭壁》？",
-    "id": 21825
-  },
-  {
-    "answer": "称名忆旧容",
-    "indexes": "xlnjbsczlzqxnz",
-    "question": "下列哪句不是出自刘长卿《新年作》？",
-    "id": 21826
-  },
-  {
     "answer": "轻霜下震雷",
     "indexes": "dsylyanyxlnj",
     "question": "杜审言《旅寓安南》有下列哪句？",
     "id": 21827
-  },
-  {
-    "answer": "喜鹊",
-    "indexes": "qcwgcfsdbzdsydwwtaxlnzdwbscfbzsdta",
-    "question": "清朝文官朝服上的补子都是以动物为图案，下列那种动物不是朝服补子上的图案？",
-    "id": 21828
-  },
-  {
-    "answer": "珠房折海榴",
-    "indexes": "xlnjsczcstdwsc",
-    "question": "下列哪句是出自崔湜《唐都尉山池》？",
-    "id": 21829
-  },
-  {
-    "answer": "世人多学吹",
-    "indexes": "xlnjsczwwjftq",
-    "question": "下列哪句是出自王无竞《凤台曲》？",
-    "id": 21830
-  },
-  {
-    "answer": "栖栖一代中",
-    "indexes": "xlnjbsczzjlwyhy",
-    "question": "下列哪句不是出自张九龄《望月怀远》？",
-    "id": 21831
-  },
-  {
-    "answer": "春风吹又生",
-    "indexes": "xlnjbsczlyxjwdyyb",
-    "question": "下列哪句不是出自李益《喜见外弟又言别》？",
-    "id": 21832
-  },
-  {
-    "answer": "坎壈倦游秦",
-    "indexes": "xlnjsczlbwyhgyspsl",
-    "question": "下列哪句是出自骆宾王《咏怀古意上裴侍郎》？",
-    "id": 21833
-  },
-  {
-    "answer": "董仲舒献天人三策",
-    "indexes": "sgycmdbxxlnxbsybxzy",
-    "question": "三国有出名的“八献”，下列哪项不属于八献之一？",
-    "id": 21834
-  },
-  {
-    "answer": "风吹便坐桑",
-    "indexes": "xlnjsczgztxywctzsryzzz",
-    "question": "下列哪句是出自郭震《同徐员外除太子舍人寓直之作》？",
-    "id": 21835
-  },
-  {
-    "answer": "张伯伦",
-    "indexes": "dcdfzddqyss",
-    "question": "单场得分最多的球员是谁？",
-    "id": 21836
-  },
-  {
-    "answer": "曲溆丽珠光",
-    "indexes": "xlnjsczlbywsdhsjxy",
-    "question": "下列哪句是出自李百药《王师渡汉水经襄阳》？",
-    "id": 21837
-  },
-  {
-    "answer": "负羽远从戎",
-    "indexes": "xlnjsczlzljksncx",
-    "question": "下列哪句是出自卢照邻《结客少年场行》？",
-    "id": 21838
-  },
-  {
-    "answer": "弧圈球",
-    "indexes": "xlnyxbszqsy",
-    "question": "下列哪一项不是足球术语?",
-    "id": 21839
-  },
-  {
-    "answer": "年共晓光新",
-    "indexes": "xlnjsczlbwxjss",
-    "question": "下列哪句是出自骆宾王《西京守岁》？",
-    "id": 21840
-  },
-  {
-    "answer": "山居云作缨",
-    "indexes": "xlnjsczycglycsyyz",
-    "question": "下列哪句是出自姚崇《故洛阳城侍宴应制》？",
-    "id": 21841
-  },
-  {
-    "answer": "远慰风雨夕",
-    "indexes": "xlnjbsczzjlgysszs",
-    "question": "下列哪句不是出自张九龄《感遇四首之三》？",
-    "id": 21842
   },
   {
     "answer": "鹤语记春秋",
@@ -28110,130 +25188,10 @@
     "id": 21843
   },
   {
-    "answer": "鸣笳出望苑",
-    "indexes": "xlnjsczlbyfhcccyyl",
-    "question": "下列哪句是出自李百药《奉和初春出游应令》？",
-    "id": 21844
-  },
-  {
-    "answer": "半作障泥半作帆",
-    "indexes": "xlnjsczlsysg",
-    "question": "下列哪句是出自李商隐《隋宫》？",
-    "id": 21845
-  },
-  {
-    "answer": "涩路拥崩查",
-    "indexes": "xlnjsczlbwwqtj",
-    "question": "下列哪句是出自骆宾王《晚憩田家》？",
-    "id": 21846
-  },
-  {
-    "answer": "岁时伏腊走村翁",
-    "indexes": "xlnjbscdfyhgjwszw",
-    "question": "下列哪句不是出杜甫《咏怀古迹五首之五》？",
-    "id": 21847
-  },
-  {
-    "answer": "春潮带雨晚来急",
-    "indexes": "xlnjsczwywczxj",
-    "question": "下列哪句是出自韦应物《滁州西涧》？",
-    "id": 21848
-  },
-  {
-    "answer": "祭汾阴乐章",
-    "indexes": "wwstcymdsrxlnbbswwdzp",
-    "question": "王维是唐朝有名的诗人，下列哪部不是王维的作品？",
-    "id": 21849
-  },
-  {
-    "answer": "威武大将军",
-    "indexes": "xlnxbshcddjjjz",
-    "question": "下列哪项不是汉朝的大将军军职？",
-    "id": 21850
-  },
-  {
-    "answer": "日夕凉风至",
-    "indexes": "xlnjbsczwwgxjs",
-    "question": "下列哪句不是出自王维《过香积寺》？",
-    "id": 21851
-  },
-  {
-    "answer": "人面并如春",
-    "indexes": "xlnjsczgjsyyxxyt",
-    "question": "下列哪句是出自高瑾《上元夜效小庾体》？",
-    "id": 21852
-  },
-  {
-    "answer": "水滴铜龙昼漏长",
-    "indexes": "xlnjbscsqqgycbqqzz",
-    "question": "下列哪句不是出沈全期《古意呈补阙乔知之》？",
-    "id": 21853
-  },
-  {
-    "answer": "十四",
-    "indexes": "qcdwyhywlcdwybyyesflhdddjqwqcdwyfljgdj",
-    "question": "清朝的王爷和以往历朝的王爷不一样，而是分了很多的等级，请问清朝的王爷分了几个等级？",
-    "id": 21854
-  },
-  {
-    "answer": "烟花跳水",
-    "indexes": "xlnxbstsyddzl",
-    "question": "下列哪项不是跳水运动的种类？",
-    "id": 21855
-  },
-  {
-    "answer": "南陌轩车别",
-    "indexes": "xlnjsczcsslqwlzsdfdc",
-    "question": "下列哪句是出自崔湜《送梁卿王郎中使东蕃吊册》？",
-    "id": 21856
-  },
-  {
-    "answer": "登总持寺阁",
-    "indexes": "xlnbbsmhrdzp",
-    "question": "下列哪部不是孟浩然的作品？",
-    "id": 21857
-  },
-  {
-    "answer": "崩云洒芳牒",
-    "indexes": "xlnjsczwbcrylyyfydjz",
-    "question": "下列哪句是出自王勃《春日宴乐游园赋韵得接字》？",
-    "id": 21858
-  },
-  {
-    "answer": "因风想玉珂",
-    "indexes": "xlnjbsczmhryzzdxs",
-    "question": "下列哪句不是出自孟浩然《与诸子登岘山》？",
-    "id": 21859
-  },
-  {
-    "answer": "贪合鱼龙构强名",
-    "indexes": "xlnjsczlybqtssb",
-    "question": "下列哪句是出自李煜《病起题山舍壁》？",
-    "id": 21860
-  },
-  {
     "answer": "泰格·伍兹",
     "indexes": "xlnwbsslkzmxs",
     "question": "下列哪位不是斯洛克著名选手？",
     "id": 21861
-  },
-  {
-    "answer": "六次",
-    "indexes": "tcyalbrjdsygjcjf",
-    "question": "唐朝与阿拉伯人（即大食）有过几次交锋？",
-    "id": 21862
-  },
-  {
-    "answer": "宋朝",
-    "indexes": "sjsdycsyzbhyxxyszwgngcd",
-    "question": "世界上第一次使用纸币和银行信用是在我国哪个朝代？",
-    "id": 21863
-  },
-  {
-    "answer": "三国",
-    "indexes": "sgsqdzygzdddqwwglssdddzdyync",
-    "question": "三国时期的周瑜官至大都督，请问我国历史上的都督制度源于哪朝？",
-    "id": 21864
   },
   {
     "answer": "针线犹存未忍开",
@@ -28242,70 +25200,10 @@
     "id": 21865
   },
   {
-    "answer": "武丁",
-    "indexes": "sdmjfhsxlnwsdjwdqz",
-    "question": "商代名将妇好是下列哪位商代君王的妻子？",
-    "id": 21866
-  },
-  {
-    "answer": "雍布拉康",
-    "indexes": "xlngbszglssdhg",
-    "question": "下列哪个不是中国历史上的皇宫？",
-    "id": 21867
-  },
-  {
     "answer": "唐代宗",
     "indexes": "lssnwhdbtfbdlkza",
     "question": "历史上哪位皇帝被吐蕃逼得离开长安？",
     "id": 21868
-  },
-  {
-    "answer": "能声寄侯伯",
-    "indexes": "xlnjsczstjyzlsj",
-    "question": "下列哪句是出自苏颋《饯郢州李使君》？",
-    "id": 21869
-  },
-  {
-    "answer": "敷诚归上帝",
-    "indexes": "xlnjsczlzlzlrds",
-    "question": "下列哪句是出自卢照邻《赠李荣道士》？",
-    "id": 21870
-  },
-  {
-    "answer": "出拳",
-    "indexes": "xlnxbswstlydddz",
-    "question": "下列哪项不是武术套路运动的动作?",
-    "id": 21871
-  },
-  {
-    "answer": "御史大夫",
-    "indexes": "xlnggzbsyqcdjqzl",
-    "question": "下列哪个官职不属于秦朝的九卿之列？",
-    "id": 21872
-  },
-  {
-    "answer": "凤楼通夜敞",
-    "indexes": "xlnjsczywqfhcrct",
-    "question": "下列哪句是出自元万顷《奉和春日池台》？",
-    "id": 21873
-  },
-  {
-    "answer": "客心悲暮序",
-    "indexes": "xlnjsczlbyychg",
-    "question": "下列哪句是出自李百药《郢城怀古》？",
-    "id": 21874
-  },
-  {
-    "answer": "莲衣承玉钏",
-    "indexes": "xlnjsczycycln",
-    "question": "下列哪句是出自阎朝隐《采莲女》？",
-    "id": 21875
-  },
-  {
-    "answer": "黄志红",
-    "indexes": "zgdygtjsjgjss",
-    "question": "中国第一个田径世界冠军是谁？",
-    "id": 21876
   },
   {
     "answer": "大夫四命",
@@ -28314,88 +25212,10 @@
     "id": 21877
   },
   {
-    "answer": "半夜军行戈相拨",
-    "indexes": "xlnjbsczyjsyhszgbx",
-    "question": "下列哪句不是出自元结《石鱼湖上醉歌并序》？",
-    "id": 21878
-  },
-  {
-    "answer": "三峡星河影动摇",
-    "indexes": "xlnjbscdfyhgjwszy",
-    "question": "下列哪句不是出杜甫《咏怀古迹五首之一》？",
-    "id": 21879
-  },
-  {
     "answer": "淮阴侯韩信",
     "indexes": "xlnwbsyxhsbh",
     "question": "下列哪位不属于西汉十八侯？",
     "id": 21880
-  },
-  {
-    "answer": "葡萄牙",
-    "indexes": "xlnggjmyhdgozbgj",
-    "question": "下列哪个国家没有获得过欧洲杯冠军？",
-    "id": 21881
-  },
-  {
-    "answer": "葡萄牙",
-    "indexes": "xlnggjmyhdgozbgj",
-    "question": "下列哪个国家没有获得过欧洲杯冠军？",
-    "id": 21882
-  },
-  {
-    "answer": "云疑作赋客",
-    "indexes": "xlnjsczlzlxrqt",
-    "question": "下列哪句是出自卢照邻《相如琴台》？",
-    "id": 21883
-  },
-  {
-    "answer": "月影扇中新",
-    "indexes": "xlnjsczlbyxzpxcmylxf",
-    "question": "下列哪句是出自李百药《戏赠潘徐城门迎两新妇》？",
-    "id": 21884
-  },
-  {
-    "answer": "青山孕宝符",
-    "indexes": "xlnjsczlbwxrydzzgs",
-    "question": "下列哪句是出自骆宾王《夏日游德州赠高四》？",
-    "id": 21885
-  },
-  {
-    "answer": "昨夜裙带解",
-    "indexes": "xlnjsczqdyytt",
-    "question": "下列哪句是出自权德舆《玉台体》？",
-    "id": 21886
-  },
-  {
-    "answer": "风飘素影寒",
-    "indexes": "xlnjsczdsyhkwtzwyyh",
-    "question": "下列哪句是出自杜审言《和康五庭芝望月有怀》？",
-    "id": 21887
-  },
-  {
-    "answer": "夜梵前山空",
-    "indexes": "xlnjsczszwsyms",
-    "question": "下列哪句是出自宋之问《宿云门寺》？",
-    "id": 21888
-  },
-  {
-    "answer": "东京",
-    "indexes": "yzdygsbayhdcssng",
-    "question": "亚洲第一个申办奥运会的城市是哪个？",
-    "id": 21889
-  },
-  {
-    "answer": "绿竹缘溪涧",
-    "indexes": "xlnjsczszwzxyztzhsx",
-    "question": "下列哪句是出自宋之问《自湘源至潭州衡山县》？",
-    "id": 21890
-  },
-  {
-    "answer": "言师采药去",
-    "indexes": "xlnjsczjdxyzby",
-    "question": "下列哪句是出自贾岛《寻隐者不遇》？",
-    "id": 21891
   },
   {
     "answer": "严畯",
@@ -28404,106 +25224,10 @@
     "id": 21892
   },
   {
-    "answer": "石矶西畔问渔船",
-    "indexes": "xlnjsczzxthx",
-    "question": "下列哪句是出自张旭《桃花溪》？",
-    "id": 21893
-  },
-  {
-    "answer": "孤舟事沿越",
-    "indexes": "xlnjsczlsdssyykwdjz",
-    "question": "下列哪句是出自李適《答宋十一崖口五渡见赠》？",
-    "id": 21894
-  },
-  {
-    "answer": "晚次乐乡县",
-    "indexes": "xlnjsczczawclxx",
-    "question": "下列哪句是出自陈子昂《晚次乐乡县》？",
-    "id": 21895
-  },
-  {
-    "answer": "终是圣明天子事",
-    "indexes": "xlnjsczztmwp",
-    "question": "下列哪句是出自郑畋《马嵬坡》？",
-    "id": 21896
-  },
-  {
-    "answer": "周信芳",
-    "indexes": "zgessjysdmdhsxmdqwxlnwbsmdzy",
-    "question": "中国二十世纪有“四大名旦”和“四小名旦”，请问下列哪位不是名旦之一？",
-    "id": 21897
-  },
-  {
     "answer": "青山朝别暮还见",
     "indexes": "lqtdddhjsjjynfjsmyxlnyj",
     "question": "李颀《听董大弹胡笳声兼寄语弄房给事》没有下列哪一句？",
     "id": 21898
-  },
-  {
-    "answer": "季孙（伯颜）",
-    "indexes": "kzdxszzzmddssezxlbsysez",
-    "question": "孔子的学生中最著名的当属十二哲，下列不属于十二哲？",
-    "id": 21899
-  },
-  {
-    "answer": "晓发",
-    "indexes": "xlnbbswcldzp",
-    "question": "下列哪部不是王昌龄的作品？",
-    "id": 21900
-  },
-  {
-    "answer": "皎皎映层台",
-    "indexes": "xlnjsczljqswyclqc",
-    "question": "下列哪句是出自李峤《秋山望月酬李骑曹》？",
-    "id": 21901
-  },
-  {
-    "answer": "斜拔玉钗灯影畔",
-    "indexes": "xlnjsczzhznr",
-    "question": "下列哪句是出自张祜《赠内人》？",
-    "id": 21902
-  },
-  {
-    "answer": "烧刀子",
-    "indexes": "xlnzjbsygdzgmj",
-    "question": "下列哪种酒不属于古代中国名酒？",
-    "id": 21903
-  },
-  {
-    "answer": "世情恶衰歇",
-    "indexes": "xlnjsbsczdfdwy",
-    "question": "下列哪句诗不是出自杜甫的《望岳》？",
-    "id": 21904
-  },
-  {
-    "answer": "世界警察运动会",
-    "indexes": "xlngydhmjtrsxlrbsxm",
-    "question": "下列哪个运动会没将铁人三项列入比赛项目？",
-    "id": 21905
-  },
-  {
-    "answer": "芳心向春尽",
-    "indexes": "xlnjbsczbjyfdgycsb",
-    "question": "下列哪句不是出自白居易《赋得古原草送别》？",
-    "id": 21906
-  },
-  {
-    "answer": "夫子何为者",
-    "indexes": "xlnjbsczwbsdsfzrsz",
-    "question": "下列哪句不是出自王勃《送杜少府之任蜀州》？",
-    "id": 21907
-  },
-  {
-    "answer": "豹扑",
-    "indexes": "xlngjdbszgsqdslwzy",
-    "question": "下列哪个军队不是贞观时期的十六卫之一？",
-    "id": 21908
-  },
-  {
-    "answer": "荷笠带斜阳",
-    "indexes": "xlnjsczlzqslc",
-    "question": "下列哪句是出自刘长卿《送灵澈》？",
-    "id": 21909
   },
   {
     "answer": "海日生残夜",
@@ -28512,22 +25236,10 @@
     "id": 21910
   },
   {
-    "answer": "溥德翊飞龙",
-    "indexes": "xlnjsczcygsx",
-    "question": "下列哪句是出自陈元光《示珦》？",
-    "id": 21911
-  },
-  {
     "answer": "陈",
     "indexes": "zgqxbbkxlnggj",
     "question": "战国七雄不包括下列哪个国家？",
     "id": 21912
-  },
-  {
-    "answer": "今日花开又一年",
-    "indexes": "xlnjbschhttxyg",
-    "question": "下列哪句不是出韩翃《同题仙游观》？",
-    "id": 21913
   },
   {
     "answer": "后羿",
@@ -28536,46 +25248,10 @@
     "id": 21914
   },
   {
-    "answer": "过温汤",
-    "indexes": "ttzlsmclzgptxdbswhsygyxdsrxlnbbslsmdzp",
-    "question": "唐太宗李世民除了治国平天下的本事外，还是一个优秀的诗人，下列哪部不是李世民的作品？",
-    "id": 21915
-  },
-  {
     "answer": "史达祖",
     "indexes": "mxcsxlnwcrdzp",
     "question": "《梅溪词》是下列哪位词人的作品？",
     "id": 21916
-  },
-  {
-    "answer": "鸡斗始开笼",
-    "indexes": "xlnjsczwcqhsyz",
-    "question": "下列哪句是出自韦承庆《寒食应制》？",
-    "id": 21917
-  },
-  {
-    "answer": "暮雨相呼失",
-    "indexes": "xlnjbsczwwsjqm",
-    "question": "下列哪句不是出自王维《山居秋暝》？",
-    "id": 21918
-  },
-  {
-    "answer": "礼致一牢祠",
-    "indexes": "xlnjsczzjlfhszjkzjz",
-    "question": "下列哪句是出自张九龄《奉和圣制经孔子旧宅》？",
-    "id": 21919
-  },
-  {
-    "answer": "摊丁入亩",
-    "indexes": "xlnxzmdtdzcbsczqcyq",
-    "question": "下列哪项著名的土地政策不是出自清朝以前？",
-    "id": 21920
-  },
-  {
-    "answer": "欧阳修",
-    "indexes": "xlnwbsyzgxzdewbsm",
-    "question": "下列哪位不是“永贞革新”中的“二王八司马”？",
-    "id": 21921
   },
   {
     "answer": "“等幂等积”",
@@ -28584,46 +25260,10 @@
     "id": 21922
   },
   {
-    "answer": "《西北有高楼》",
-    "indexes": "xlnxbsycsfzdzp",
-    "question": "下列哪些不属于曹氏父子的作品？",
-    "id": 21923
-  },
-  {
     "answer": "《北魏律考》",
     "indexes": "wmdjclkbbkxlnx",
     "question": "闻名的《九朝律考》不包括下列哪项？",
     "id": 21924
-  },
-  {
-    "answer": "《江边别》",
-    "indexes": "xmnbzpbsydf",
-    "question": "下面哪部作品不属于杜甫？",
-    "id": 21925
-  },
-  {
-    "answer": "《从军行》",
-    "indexes": "xlnxbsylfjt",
-    "question": "下列哪项不属于乐府旧题？",
-    "id": 21926
-  },
-  {
-    "answer": "《吕览》",
-    "indexes": "xlnxbsyhf",
-    "question": "下列哪项不属于汉赋？",
-    "id": 21927
-  },
-  {
-    "answer": "《上林赋》",
-    "indexes": "xlngbsyjawxdzp",
-    "question": "下列哪个不属于建安文学的作品？",
-    "id": 21928
-  },
-  {
-    "answer": "《湘夫人》",
-    "indexes": "xlnxbssjzdzj",
-    "question": "下列哪些不是《诗经》中的章节？",
-    "id": 21929
   },
   {
     "answer": "《答客难》",
@@ -28632,178 +25272,10 @@
     "id": 21930
   },
   {
-    "answer": "《泊秦淮》",
-    "indexes": "xlnxbsyxss",
-    "question": "下列哪项不属于叙事诗？",
-    "id": 21931
-  },
-  {
-    "answer": "《三国志平话》",
-    "indexes": "xlnbbsmqdzhxs",
-    "question": "下列哪部不是明清的章回小说？",
-    "id": 21932
-  },
-  {
-    "answer": "《西塞山怀古》",
-    "indexes": "xlnxbsyqyjj",
-    "question": "下列哪项不属于七言绝句？",
-    "id": 21933
-  },
-  {
-    "answer": "《水经注》",
-    "indexes": "zyzjsjdcyqzycwdcxlnxbsydczl",
-    "question": "《周易》中解释经的传有七种，也称为大传。下列哪项不属于大传之列？",
-    "id": 21934
-  },
-  {
-    "answer": "《陌上桑》",
-    "indexes": "xlnxbsytys",
-    "question": "下列哪项不属于田园诗？",
-    "id": 21935
-  },
-  {
-    "answer": "305",
-    "indexes": "sjycwssbnmsjsldsggydsp",
-    "question": "《诗经》又称为《诗三百》那么《诗经》收录的诗歌共有多少篇？",
-    "id": 21936
-  },
-  {
-    "answer": "789",
-    "indexes": "jgdldxyzxtzgydstw",
-    "question": "金国的律典《咸雍重修条制》共有多少条文？",
-    "id": 21937
-  },
-  {
-    "answer": "战争俱乐部",
-    "indexes": "cjgjhjghyclyglzzdjlbbbkxlng",
-    "question": "参加共济会酒馆会议成立英格兰足总的俱乐部不包括下列哪个?",
-    "id": 21938
-  },
-  {
-    "answer": "提婆",
-    "indexes": "xlnwbsxzhjlx",
-    "question": "下列哪位不是西藏黄教领袖？",
-    "id": 21939
-  },
-  {
-    "answer": "苏州",
-    "indexes": "xlngcsbsldgdzy",
-    "question": "下列哪个城市不是六大古都之一？",
-    "id": 21940
-  },
-  {
-    "answer": "铁帽子王",
-    "indexes": "xlnxbsyqcwydch",
-    "question": "下列哪项不属于清朝王爷的称号？",
-    "id": 21941
-  },
-  {
-    "answer": "槛外长江空自流",
-    "indexes": "xlnjsczwbtwg",
-    "question": "下列哪句是出自王勃《滕王阁》？",
-    "id": 21942
-  },
-  {
-    "answer": "髡钳为台隶",
-    "indexes": "xlnjsczlzlysss",
-    "question": "下列哪句是出自卢照邻《咏史四首》？",
-    "id": 21943
-  },
-  {
-    "answer": "胯下之辱",
-    "indexes": "xlngsjbsfszsgsq",
-    "question": "下列哪个事件不是发生在三国时期？",
-    "id": 21944
-  },
-  {
-    "answer": "酌饮四座以散愁",
-    "indexes": "xlnjbsczwwlynex",
-    "question": "下列哪句不是出自王维《洛阳女儿行》？",
-    "id": 21945
-  },
-  {
-    "answer": "丹青画松石",
-    "indexes": "xlnjsczszwczyk",
-    "question": "下列哪句是出自宋之问《初至崖口》？",
-    "id": 21946
-  },
-  {
-    "answer": "旧经备阙文",
-    "indexes": "xlnjsczlsfyhtcz",
-    "question": "下列哪句是出自李適《汾阴后土祠作》？",
-    "id": 21947
-  },
-  {
     "answer": "李密",
     "indexes": "xlnwbsytclygessgc",
     "question": "下列哪位不属于唐朝凌烟阁二十四功臣？",
     "id": 21948
-  },
-  {
-    "answer": "不据山河据平地",
-    "indexes": "xlnjbsczlbjjj",
-    "question": "下列哪句不是出自李白《将进酒》？",
-    "id": 21949
-  },
-  {
-    "answer": "步出东斋读",
-    "indexes": "xlnjbsczwclssq",
-    "question": "下列哪句不是出自王昌龄《塞上曲》？",
-    "id": 21950
-  },
-  {
-    "answer": "望望下章台",
-    "indexes": "xlnjsczczadjmwc",
-    "question": "下列哪句是出自陈子昂《度荆门望楚》？",
-    "id": 21951
-  },
-  {
-    "answer": "无端嫁得金龟婿",
-    "indexes": "xlnjsczlsywy",
-    "question": "下列哪句是出自李商隐《为有》？",
-    "id": 21952
-  },
-  {
-    "answer": "夏日游德州赠高四",
-    "indexes": "xlnbbsczadzp",
-    "question": "下列哪部不是陈子昂的作品？",
-    "id": 21953
-  },
-  {
-    "answer": "已似长沙傅",
-    "indexes": "xlnjbsczmhrlbwsyw",
-    "question": "下列哪句不是出自孟浩然《留别王侍御维》？",
-    "id": 21954
-  },
-  {
-    "answer": "过晋阳宫",
-    "indexes": "xlnbbslzdzp",
-    "question": "下列哪部不是李治的作品？",
-    "id": 21955
-  },
-  {
-    "answer": "幸秦始皇陵",
-    "indexes": "xlnbbslsmdzp",
-    "question": "下列哪部不是李世民的作品？",
-    "id": 21956
-  },
-  {
-    "answer": "十五夜观灯",
-    "indexes": "xlnbbszjldzp",
-    "question": "下列哪部不是张九龄的作品？",
-    "id": 21957
-  },
-  {
-    "answer": "情渭日边临",
-    "indexes": "xlnjsczzjlfhszcqyy",
-    "question": "下列哪句是出自张九龄《奉和圣制次琼岳韵》？",
-    "id": 21958
-  },
-  {
-    "answer": "闲园即事寄韦侍郎",
-    "indexes": "xlnbbslbwdzp",
-    "question": "下列哪部不是骆宾王的作品？",
-    "id": 21959
   },
   {
     "answer": "李陵",
@@ -28818,88 +25290,10 @@
     "id": 21961
   },
   {
-    "answer": "建筑吉祥",
-    "indexes": "xlnxbsyzgbdjxwh",
-    "question": "下列哪项不属于中国八大吉祥文化？",
-    "id": 21962
-  },
-  {
-    "answer": "二十须臾为一整天",
-    "indexes": "wcydzyhjysnmgysjdcwshs",
-    "question": "文常有“弹指一挥间”一说，那么关于时间的错误说话是？",
-    "id": 21963
-  },
-  {
     "answer": "很多",
     "indexes": "yzbgygyjgr",
     "question": "扬州八怪一共有几个人？",
     "id": 21964
-  },
-  {
-    "answer": "刘向",
-    "indexes": "xlnwbsqgsqdrw",
-    "question": "下列哪位不是秦国时期的人物？",
-    "id": 21965
-  },
-  {
-    "answer": "托塔天王李靖",
-    "indexes": "xlngbssgms",
-    "question": "下列哪个不是上古魔神？",
-    "id": 21966
-  },
-  {
-    "answer": "浏亮如笙碎在缑",
-    "indexes": "xlnjsczlyqy",
-    "question": "下列哪句是出自李煜《秋莺》？",
-    "id": 21967
-  },
-  {
-    "answer": "汤",
-    "indexes": "xlngbsxcdrw",
-    "question": "下列哪个不是夏朝的人物？",
-    "id": 21968
-  },
-  {
-    "answer": "光华早著名",
-    "indexes": "xlnjsczlbyjyg",
-    "question": "下列哪句是出自李百药《寄杨公》？",
-    "id": 21969
-  },
-  {
-    "answer": "夏侯审",
-    "indexes": "mzsczszydmpsrzdjcdbxlsbsymzscz",
-    "question": "闽中十才子是指元代闽派诗人中的杰出代表，下列谁不属于闽中十才子？",
-    "id": 21970
-  },
-  {
-    "answer": "望蓟门",
-    "indexes": "xlnbzpbsdfd",
-    "question": "下列哪部作品不是杜甫的？",
-    "id": 21971
-  },
-  {
-    "answer": "是妾断肠时",
-    "indexes": "xlnjsbsczydfdmlb",
-    "question": "下列哪句诗不是出自于杜甫的《梦李白》？",
-    "id": 21972
-  },
-  {
-    "answer": "日暮乡关何处是",
-    "indexes": "xlnjbsclqswwzj",
-    "question": "下列哪句不是出李颀《送魏万之京》？",
-    "id": 21973
-  },
-  {
-    "answer": "以我独沉久",
-    "indexes": "xlnjbsczctgy",
-    "question": "下列哪句不是出自崔涂《孤雁》？",
-    "id": 21974
-  },
-  {
-    "answer": "春游曲二首",
-    "indexes": "xmnbzpbslzyd",
-    "question": "下面哪部作品不是柳宗元的？",
-    "id": 21975
   },
   {
     "answer": "阿史那思摩",
@@ -28908,58 +25302,10 @@
     "id": 21976
   },
   {
-    "answer": "慈溪窑",
-    "indexes": "xlngbswglsshnsnymdcqyk",
-    "question": "下列哪个不是我国历史上河南省内有名的瓷器窑口？",
-    "id": 21977
-  },
-  {
-    "answer": "黄帝战蚩尤",
-    "indexes": "xlbsysgsh",
-    "question": "下列不属于上古神话？",
-    "id": 21978
-  },
-  {
-    "answer": "徐州云龙山庙会",
-    "indexes": "wljnsgmjyhdsgmshdxlnghdbssgmshd",
-    "question": "为了纪念三国，民间有很多三国民俗活动，下列哪个活动不是三国民俗活动？",
-    "id": 21979
-  },
-  {
-    "answer": "深恩雨露垂",
-    "indexes": "xlnjsczwcqzzss",
-    "question": "下列哪句是出自韦承庆《直中书省》？",
-    "id": 21980
-  },
-  {
-    "answer": "都护使",
-    "indexes": "xlnggzbstcdwz",
-    "question": "下列哪个官职不是唐朝的武职？",
-    "id": 21981
-  },
-  {
-    "answer": "虬须虎眉仍大颡",
-    "indexes": "xlnjbsczlqtawscblg",
-    "question": "下列哪句不是出自李颀《听安万善吹筚篥歌》？",
-    "id": 21982
-  },
-  {
     "answer": "赵云神枪",
     "indexes": "xlnxdysgsqdsmscwd",
     "question": "下列哪项对于三国时期的“神”描述错误的？",
     "id": 21983
-  },
-  {
-    "answer": "基冈",
-    "indexes": "xlnwmyhdgozbjsjdzjssdch",
-    "question": "下列哪位没有获得过欧洲杯决赛阶段最佳射手的称号？",
-    "id": 21984
-  },
-  {
-    "answer": "基冈",
-    "indexes": "xlnwmyhdgozbjsjdzjssdch",
-    "question": "下列哪位没有获得过欧洲杯决赛阶段最佳射手的称号？",
-    "id": 21985
   },
   {
     "answer": "藏霸",
@@ -28968,28 +25314,10 @@
     "id": 21986
   },
   {
-    "answer": "白云无尽时",
-    "indexes": "xlnjsbsczwwdxsy",
-    "question": "下列哪句诗不是出自王维的《西施咏》？",
-    "id": 21987
-  },
-  {
     "answer": "飞虎营",
     "indexes": "xlnxbsyfkjsbyss",
     "question": "下列哪项不是岳飞抗金十八营所属？",
     "id": 21988
-  },
-  {
-    "answer": "夕阳无限好",
-    "indexes": "xlnjsczlsydlyy",
-    "question": "下列哪句是出自李商隐《登乐游原》？",
-    "id": 21989
-  },
-  {
-    "answer": "赠王八衢",
-    "indexes": "xlnbbsdfdzp",
-    "question": "下列哪部不是杜甫的作品？",
-    "id": 21990
   },
   {
     "answer": "西夏",
@@ -28998,88 +25326,10 @@
     "id": 21991
   },
   {
-    "answer": "十",
-    "indexes": "hjjswgzzdybcjhjjgyjb",
-    "question": "《花间集》是我国最早的一部词集，《花间集》共有几部？",
-    "id": 21992
-  },
-  {
-    "answer": "皇历",
-    "indexes": "xlnxbsxldbc",
-    "question": "下列哪项不是夏历的别称？",
-    "id": 21993
-  },
-  {
     "answer": "枸杞",
     "indexes": "swccsjnjzclacz",
     "question": "所谓“吃茶”是将哪几种材料熬成粥？",
     "id": 21994
-  },
-  {
-    "answer": "八尺龙须方锦褥",
-    "indexes": "xlnjsczhhyl",
-    "question": "下列哪句是出自韩翃《已凉》？",
-    "id": 21995
-  },
-  {
-    "answer": "罗纳尔多",
-    "indexes": "sjbjqzdqyss",
-    "question": "世界杯进球最多球员是谁？",
-    "id": 21996
-  },
-  {
-    "answer": "淡扫荆门烟",
-    "indexes": "xlnjbsczwcldbsxj",
-    "question": "下列哪句不是出自王昌龄的《灞上闲居》？",
-    "id": 21997
-  },
-  {
-    "answer": "扣杀",
-    "indexes": "xlnxjsbsysqydybbdzxjs",
-    "question": "下列哪项技术不属于水球运动员必备的专项技术？",
-    "id": 21998
-  },
-  {
-    "answer": "方远御慈留",
-    "indexes": "xlnjsczcsfhsjcgzsxfyz",
-    "question": "下列哪句是出自崔湜《奉和送金城公主适西蕃应制》？",
-    "id": 21999
-  },
-  {
-    "answer": "李贤",
-    "indexes": "tcddwzybsdsyscgfqwxlnwtcdhdbssr",
-    "question": "唐朝的帝王中有不少都善于诗词歌赋，请问下列哪位唐朝的皇帝不是诗人？",
-    "id": 22000
-  },
-  {
-    "answer": "欧阳修号醉仙",
-    "indexes": "xlgygdsrdbhbscwds",
-    "question": "下列关于古代诗人的别号表述错误的是？",
-    "id": 22001
-  },
-  {
-    "answer": "俯听闻惊风",
-    "indexes": "xlnjbsczwywdjqjszds",
-    "question": "下列哪句不是出自韦应物的《寄全椒山中道士》？",
-    "id": 22002
-  },
-  {
-    "answer": "山居秋暝",
-    "indexes": "xlnbzpbslsyd",
-    "question": "下列哪部作品不是李商隐的？",
-    "id": 22003
-  },
-  {
-    "answer": "清辉玉臂寒",
-    "indexes": "xlnjbsczwwwcxjzpxcd",
-    "question": "下列哪句不是出自王维《辋川闲居赠裴秀才迪》？",
-    "id": 22004
-  },
-  {
-    "answer": "太原王濬",
-    "indexes": "xlnwbsnbcdcmsz",
-    "question": "下列哪位不是南北朝的出名世族？",
-    "id": 22005
   },
   {
     "answer": "千刀万剐",
@@ -29088,256 +25338,16 @@
     "id": 22006
   },
   {
-    "answer": "司马昭",
-    "indexes": "xlnwbswjnbcsqdrw",
-    "question": "下列哪位不是魏晋南北朝时期的人物？",
-    "id": 22007
-  },
-  {
-    "answer": "左丘明",
-    "indexes": "ccsllyqywsjwsrdzpxlnwsrdzpwslzccz",
-    "question": "《楚辞》收录了以屈原为首几位诗人的作品，下列哪位诗人的作品未收录在《楚辞》中？",
-    "id": 22008
-  },
-  {
-    "answer": "邹元标",
-    "indexes": "mcwqddldsyjnsdfwzdzzjtqzzzmddsdlbczxlnwsydlbcz",
-    "question": "明朝晚期的东林党是以江南士大夫为主的政治集团，其中最著名的当属“东林八才子”，下列哪位属于东林八才子？",
-    "id": 22009
-  },
-  {
-    "answer": "云阴送晚雷",
-    "indexes": "xlnjsczdsyxrgzqsz",
-    "question": "下列哪句是出自杜审言《夏日过郑七山斋》？",
-    "id": 22010
-  },
-  {
-    "answer": "辛弃疾",
-    "indexes": "xlnwcrsyhfpcr",
-    "question": "下列哪位词人属于豪放派词人？",
-    "id": 22011
-  },
-  {
-    "answer": "连洲拥夕涨",
-    "indexes": "xlnjsczlbwzjnzswzw",
-    "question": "下列哪句是出自骆宾王《在江南赠宋五之问》？",
-    "id": 22012
-  },
-  {
-    "answer": "吕布字奉阳",
-    "indexes": "xlgysgrwxmbzcwdsnx",
-    "question": "下列关于三国人物姓名表字错误的是哪项？",
-    "id": 22013
-  },
-  {
     "answer": "万里浮云阴且晴",
     "indexes": "mhryglmsgmyxlnj",
     "question": "孟浩然《夜归鹿门山歌》没有下列哪句？",
     "id": 22014
   },
   {
-    "answer": "桑兰",
-    "indexes": "xlnxydydmzbgjtclhhylmmjsdz",
-    "question": "下列哪些运动员的名字被国际体操联合会用来命名技术动作？",
-    "id": 22015
-  },
-  {
-    "answer": "章华即旧台",
-    "indexes": "xlnjsczdsydxyc",
-    "question": "下列哪句是出自杜审言《登襄阳城》？",
-    "id": 22016
-  },
-  {
-    "answer": "奥斯卡·罗伯逊",
-    "indexes": "NBAdfzddhwss",
-    "question": "NBA得分最多的后卫是谁？",
-    "id": 22017
-  },
-  {
-    "answer": "登临出世界",
-    "indexes": "xlnjsbsczwwdswclyj",
-    "question": "下列哪句诗不是出自王维的《宿王昌龄隐居》？",
-    "id": 22018
-  },
-  {
-    "answer": "王昌龄《塞上曲》",
-    "indexes": "xlnssbswygs",
-    "question": "下列哪首诗不是五言古诗？",
-    "id": 22019
-  },
-  {
-    "answer": "李颀《古意》",
-    "indexes": "xlnssbswylf",
-    "question": "下列哪首诗不是五言乐府？",
-    "id": 22020
-  },
-  {
-    "answer": "印度",
-    "indexes": "xlnggjbszglssdfsg",
-    "question": "下列那个国家不是中国历史上的附属国？",
-    "id": 22021
-  },
-  {
-    "answer": "王孙归不归",
-    "indexes": "xlnjsczwwsb",
-    "question": "下列哪句是出自王维《送别》？",
-    "id": 22022
-  },
-  {
-    "answer": "延首晞云路",
-    "indexes": "xlnjsczrxghlgqx",
-    "question": "下列哪句是出自任希古《和李公七夕》？",
-    "id": 22023
-  },
-  {
-    "answer": "发匣先来瑞有虞",
-    "indexes": "xlnjsczcryfhszlcp",
-    "question": "下列哪句是出自崔日用《奉和圣制龙池篇》？",
-    "id": 22024
-  },
-  {
-    "answer": "步步春芳绿",
-    "indexes": "xlnjsczlxycs",
-    "question": "下列哪句是出自刘希夷《采桑》？",
-    "id": 22025
-  },
-  {
-    "answer": "旧好隔良缘",
-    "indexes": "xlnjbsczctgy",
-    "question": "下列哪句不是出自崔涂《孤雁》？",
-    "id": 22026
-  },
-  {
-    "answer": "啼时惊妾梦",
-    "indexes": "xlnjsczjcxcy",
-    "question": "下列哪句是出自金昌绪《春怨》？",
-    "id": 22027
-  },
-  {
-    "answer": "从壁上观",
-    "indexes": "xlngcybsczcqb",
-    "question": "下列那个成语不是出自《陈情表》？",
-    "id": 22028
-  },
-  {
-    "answer": "野老与人争席罢",
-    "indexes": "xlnjbscwwcgjs",
-    "question": "下列哪句不是出王维《酬郭给事》？",
-    "id": 22029
-  },
-  {
-    "answer": "今人多不弹",
-    "indexes": "xlnjsczlzqdq",
-    "question": "下列哪句是出自刘长卿《弹琴》？",
-    "id": 22030
-  },
-  {
-    "answer": "欲把一麾江海去",
-    "indexes": "xlnjsczdmjfwxdlyy",
-    "question": "下列哪句是出自杜牧《将赴吴兴登乐游原》？",
-    "id": 22031
-  },
-  {
-    "answer": "忽念山中客",
-    "indexes": "xlnjbsczzjldhkwlspbq",
-    "question": "下列哪句不是出自张九龄的《湖口望庐山瀑布泉》？",
-    "id": 22032
-  },
-  {
-    "answer": "大食",
-    "indexes": "xlngmzbsgdzgdmz",
-    "question": "下列哪个名族不是古代中国的民族？",
-    "id": 22033
-  },
-  {
-    "answer": "孙谋梁国珍",
-    "indexes": "xlnjsczdsysyalgzmysyyz",
-    "question": "下列哪句是出自杜审言《岁夜安乐公主满月侍宴应制》？",
-    "id": 22034
-  },
-  {
-    "answer": "白骨相撑委",
-    "indexes": "xlnjsczwwjbszc",
-    "question": "下列哪句是出自王无竞《北使长城》？",
-    "id": 22035
-  },
-  {
-    "answer": "由来征战地",
-    "indexes": "xlnjbsczlqgy",
-    "question": "下列哪句不是出自李颀《古意》？",
-    "id": 22036
-  },
-  {
-    "answer": "沧海月明珠有泪",
-    "indexes": "xlnjbsclsywt",
-    "question": "下列哪句不是出李商隐《无题》？",
-    "id": 22037
-  },
-  {
-    "answer": "御林军",
-    "indexes": "gzjswtyqbzwgcswcycjjycjjfwwgxtxlnxbsyycjjd",
-    "question": "高祖将三万太原亲兵作为宫城宿卫，称元从禁军。元从禁军分为五个系统，下列哪项不属于元从禁军的？",
-    "id": 22038
-  },
-  {
-    "answer": "使臣将王命",
-    "indexes": "xlnjbsczqwqdcfryx",
-    "question": "下列哪句不是出自綦毋潜的《春泛若耶溪》？",
-    "id": 22039
-  },
-  {
-    "answer": "离离早鸿度",
-    "indexes": "xlnjsczlbywdjj",
-    "question": "下列哪句是出自李百药《晚渡江津》？",
-    "id": 22040
-  },
-  {
-    "answer": "旋转",
-    "indexes": "xlnxdzbshbddznr",
-    "question": "下列哪项动作不是滑板的动作内容？",
-    "id": 22041
-  },
-  {
-    "answer": "淫",
-    "indexes": "fjzszrsdjpbbkxlnx",
-    "question": "佛教中所指人生的九品不包括下列哪项？",
-    "id": 22042
-  },
-  {
-    "answer": "道学",
-    "indexes": "gddetjyhtzkdfzcsjdyxdjzjxlxzbbkxlnx",
-    "question": "古代对儿童教育和童子科的发展产生较大影响的几种教学类型中不包括下列哪项？",
-    "id": 22043
-  },
-  {
-    "answer": "迥眺穷原泽",
-    "indexes": "xlnjsczljfjzfjcgtzkh",
-    "question": "下列哪句是出自李峤《奉教追赴九成宫途中口号》？",
-    "id": 22044
-  },
-  {
     "answer": "唐太宗",
     "indexes": "gdyhddwxfdjqwxlnwhdxd",
     "question": "古代有很多帝王信奉道教，请问下列哪位皇帝信道？",
     "id": 22045
-  },
-  {
-    "answer": "韶女峰",
-    "indexes": "slszgwdgdlzysdzyjysxlngdmbsjysfjdjd",
-    "question": "舜陵是中国五大古帝陵之一，舜帝葬于九嶷山，下列哪个地名不是九嶷山附近的景点？",
-    "id": 22046
-  },
-  {
-    "answer": "江南逢李龟年",
-    "indexes": "xlnbbstczjldzp",
-    "question": "下列哪部不是唐朝张九龄的作品？",
-    "id": 22047
-  },
-  {
-    "answer": "哈密",
-    "indexes": "dsczlyxbjddjgdfqzbbkxlnx",
-    "question": "对丝绸之路影响比较大的几个地方其中不包括下列哪项？",
-    "id": 22048
   },
   {
     "answer": "饱卿",
@@ -29352,46 +25362,10 @@
     "id": 22050
   },
   {
-    "answer": "儿童相见不相识",
-    "indexes": "xlnjsczhzzhxos",
-    "question": "下列哪句是出自贺知章《回乡偶书》？",
-    "id": 22051
-  },
-  {
-    "answer": "零露湿罗襦",
-    "indexes": "xlnjsczqzzxsfgf",
-    "question": "下列哪句是出自乔知之《下山逢故夫》？",
-    "id": 22052
-  },
-  {
-    "answer": "隐隐香台夜",
-    "indexes": "xlnjsczlzlsjs",
-    "question": "下列哪句是出自卢照邻《石镜寺》？",
-    "id": 22053
-  },
-  {
-    "answer": "顾影无如白发何",
-    "indexes": "xlnjbsclzqzsgjyz",
-    "question": "下列哪句不是出刘长卿《长沙过贾谊宅》？",
-    "id": 22054
-  },
-  {
-    "answer": "未谙姑食性",
-    "indexes": "xlnjsczwjxjn",
-    "question": "下列哪句是出自王建《新嫁娘》？",
-    "id": 22055
-  },
-  {
     "answer": "朱右",
     "indexes": "xlnwzghlybx",
     "question": "下列哪位做过翰林院编修？",
     "id": 22056
-  },
-  {
-    "answer": "陆游",
-    "indexes": "fwsxlsdwh",
-    "question": "“放翁”是下列谁的晚号？",
-    "id": 22057
   },
   {
     "answer": "王重阳",
@@ -29400,64 +25374,16 @@
     "id": 22058
   },
   {
-    "answer": "仲康",
-    "indexes": "xlnwbsscdgw",
-    "question": "下列哪位不是商朝的国王？",
-    "id": 22059
-  },
-  {
     "answer": "横扫六合",
     "indexes": "xlbsyzgsqdsssnx",
     "question": "下列不属于战国时期的史事是哪项？",
     "id": 22060
   },
   {
-    "answer": "杂曲歌词",
-    "indexes": "xlnzstbsyqts",
-    "question": "下列哪种诗体不属于全唐诗？",
-    "id": 22061
-  },
-  {
-    "answer": "月下飞天镜",
-    "indexes": "xlnjbsczdfyy",
-    "question": "下列哪句不是出自杜甫《月夜》？",
-    "id": 22062
-  },
-  {
     "answer": "刘海蟾",
     "indexes": "xlnwsybsyjysqdnqz",
     "question": "下列哪位属于不属于金元时期的“南七真？",
     "id": 22063
-  },
-  {
-    "answer": "太尉",
-    "indexes": "hcsxsgjqzxlnxbsyjq",
-    "question": "汉朝实行三公九卿制，下列哪项不属于九卿？",
-    "id": 22064
-  },
-  {
-    "answer": "三千太乙军",
-    "indexes": "xlnjsczyjcs",
-    "question": "下列哪句是出自杨炯《出塞》？",
-    "id": 22065
-  },
-  {
-    "answer": "东拒复西敌",
-    "indexes": "xlnjsczcssyx",
-    "question": "下列哪句是出自崔湜《塞垣行》？",
-    "id": 22066
-  },
-  {
-    "answer": "芳好空所惜",
-    "indexes": "xlnjsczsthdzbcryss",
-    "question": "下列哪句是出自苏颋《和杜主簿春日有所思》？",
-    "id": 22067
-  },
-  {
-    "answer": "蝶恋花（花褪残红青杏小）",
-    "indexes": "xlnscbsscncrlqzdzp",
-    "question": "下列哪首词不是宋朝女词人李清照的作品？",
-    "id": 22068
   },
   {
     "answer": "终南阴岭秀",
@@ -29472,58 +25398,16 @@
     "id": 22070
   },
   {
-    "answer": "自卖自夸",
-    "indexes": "xlnjxhyhsgwg",
-    "question": "下列哪句歇后语和三国无关？",
-    "id": 22071
-  },
-  {
-    "answer": "左千骑",
-    "indexes": "tzdjjzbyqyyfwqbxlnxbsybyqyzl",
-    "question": "太宗的禁军中，北衙七营又分为七部，下列哪项不属于北衙七营之列？",
-    "id": 22072
-  },
-  {
-    "answer": "独敲初夜磬",
-    "indexes": "xlnjbsczzjmfgr",
-    "question": "下列哪句不是出自张籍《没蕃故人》？",
-    "id": 22073
-  },
-  {
-    "answer": "莫学游侠儿",
-    "indexes": "xlnjbsczmjlnc",
-    "question": "下列哪句不是出自孟郊《烈女操》？",
-    "id": 22074
-  },
-  {
     "answer": "三峡楼台淹日月",
     "indexes": "dfyhgjwszemyxlnyj",
     "question": "杜甫《咏怀古迹五首之二》没有下列哪一句？",
     "id": 22075
   },
   {
-    "answer": "尘起洛阳风",
-    "indexes": "xlnjsczlbwqrjldscwl",
-    "question": "下列哪句是出自骆宾王《秋日饯陆道士陈文林》？",
-    "id": 22076
-  },
-  {
-    "answer": "欧大任",
-    "indexes": "qjqnjdbwczbsrcwjqbczxlsbsbczzl",
-    "question": "清嘉庆年间的八位才子被世人称为“嘉庆八才子”，下列谁不是八才子之列？",
-    "id": 22077
-  },
-  {
     "answer": "风泉满清听",
     "indexes": "lzydcycsydsjmyxlnyj",
     "question": "柳宗元的《晨诣超师院读禅经》没有下列哪一句？",
     "id": 22078
-  },
-  {
-    "answer": "荷翻北潭影",
-    "indexes": "xlnjsczwbstyy",
-    "question": "下列哪句是出自王勃《山亭夜宴》？",
-    "id": 22079
   },
   {
     "answer": "中俄尼布楚条约",
@@ -29536,24 +25420,6 @@
     "indexes": "ygsqdlqzmyxlnx",
     "question": "远古时期的乐器中没有下列哪项？",
     "id": 22081
-  },
-  {
-    "answer": "送客",
-    "indexes": "xlnxbsyhsdjl",
-    "question": "下列哪项不属于后世的酒礼？",
-    "id": 22082
-  },
-  {
-    "answer": "估客昼眠知浪静",
-    "indexes": "xlnjbscyzqbhsszy",
-    "question": "下列哪句不是出元稹《遣悲怀三首之一》？",
-    "id": 22083
-  },
-  {
-    "answer": "中立",
-    "indexes": "lssddyfzqsfmdwljsclclzqsserjsslddmdywzqzbbkxlnxwz",
-    "question": "历史上的第一份足球“首发名单”《武林旧事》曾列出了“筑球三十二人”竞赛时两队的名单与位置,其中不包括下列哪项位置?",
-    "id": 22084
   },
   {
     "answer": "关羽",
@@ -29688,12 +25554,6 @@
     "id": 22106
   },
   {
-    "answer": "斩",
-    "indexes": "xlnxbssysqdzyhddflzdzdxf",
-    "question": "下列哪项不是宋元时期对中原汉地的法律制度中的刑罚？",
-    "id": 22107
-  },
-  {
     "answer": "汝阳王",
     "indexes": "zgxjstzjtnbls16n291306zjdzlscbwzlxlnwbsybwzl",
     "question": "中国西晋时统治集团内部历时16年（291～306）之久的战乱，史称“八王之乱”，下列哪位不属于八王之列？",
@@ -29716,12 +25576,6 @@
     "indexes": "xlnxbsyzgnpdwlgsr",
     "question": "下列哪项不属于中国女排的“五连冠”殊荣？",
     "id": 22111
-  },
-  {
-    "answer": "1980年第八届世界锦标赛",
-    "indexes": "xlnxbsyzgnpdwlgsr",
-    "question": "下列哪项不属于中国女排的“五连冠”殊荣？",
-    "id": 22112
   },
   {
     "answer": "霍尔岑贝",
@@ -29748,54 +25602,6 @@
     "id": 22116
   },
   {
-    "answer": "1894",
-    "indexes": "gjawhsnyncld",
-    "question": "国际奥委会是哪一年成立的？",
-    "id": 22117
-  },
-  {
-    "answer": "36",
-    "indexes": "sjlddlsqyzlsssyjzddsqsx108hhssfsjjzsjdsxzydswhh",
-    "question": "宋江领导的梁山起义在历史上是有记载的，但是其手下108好汉所述非实，据记载宋江的手下只有多少位好汉？",
-    "id": 22118
-  },
-  {
-    "answer": "切尔西",
-    "indexes": "1998nozgdlshmjlbwqzozlUEFAgyozgjlsggzytnzblsblsemmzklhyycmwG14dxzzdsxlngjlbbsG14cy",
-    "question": "1998年欧洲各大联赛豪门俱乐部，为牵制欧足联（UEFA）关于欧洲冠军联赛改革制，于同年在比利时布鲁塞尔秘密召开了会议！由此名为「G14」的新组织诞生。下列哪个俱乐部不是G14成员？",
-    "id": 22119
-  },
-  {
-    "answer": "舒马赫",
-    "indexes": "hdzgjzddF1xsss",
-    "question": "获得总冠军最多的F1选手是谁?",
-    "id": 22120
-  },
-  {
-    "answer": "1957年",
-    "indexes": "wgzqjjlssynyn",
-    "question": "我国足球甲级联赛始于哪一年?",
-    "id": 22121
-  },
-  {
-    "answer": "1000米长跑",
-    "indexes": "xlnxbsxdtyzdqxqnzdxm",
-    "question": "下列哪项不是现代体育中的“七项全能”中的项目？",
-    "id": 22122
-  },
-  {
-    "answer": "1986墨西哥",
-    "indexes": "xlgydgsjmszqds",
-    "question": "下列关于夺冠时间描述正确的是？",
-    "id": 22123
-  },
-  {
-    "answer": "霍尔岑贝",
-    "indexes": "xlnwmyrx1974nsjbzjzr",
-    "question": "下列哪位没有入选1974年世界杯最佳阵容？",
-    "id": 22124
-  },
-  {
     "answer": "小养由基庞万春",
     "indexes": "xlnxbssh108j",
     "question": "下列哪项不是水浒108将？",
@@ -29806,18 +25612,6 @@
     "indexes": "xlnxgyzqcdsjscwd",
     "question": "下列哪项关于足球场的数据是错误的?",
     "id": 22126
-  },
-  {
-    "answer": "110米栏冠军（刘翔）",
-    "indexes": "xlnxd27jayhsqddgj",
-    "question": "下列哪项第27届奥运会上取得的冠军？",
-    "id": 22127
-  },
-  {
-    "answer": "张羽",
-    "indexes": "dlsczstdzdlnj10wsrsdbdygsglpxlnwbsydlscz",
-    "question": "大历十才子是唐代宗大历年间10位诗人所代表的一个诗歌流派，下列哪位不属于大历十才子？",
-    "id": 22128
   },
   {
     "answer": "H",
@@ -29932,12 +25726,6 @@
     "indexes": "yxhzbsysxjgds",
     "question": "以下汉字不属于上下结构的是:",
     "id": 22147
-  },
-  {
-    "answer": "国",
-    "indexes": "yxhzbsysxjgds",
-    "question": "以下汉字不属于上下结构的是:",
-    "id": 22148
   },
   {
     "answer": "是",
@@ -30768,12 +26556,6 @@
     "id": 22287
   },
   {
-    "answer": "肥料",
-    "indexes": "zftxycywp",
-    "question": "增肥特效药(猜一物品)",
-    "id": 22288
-  },
-  {
     "answer": "歧路亡羊",
     "indexes": "yzymllcycy",
     "question": "一只羊迷路了(猜一成语)",
@@ -30816,52 +26598,10 @@
     "id": 22295
   },
   {
-    "answer": "突",
-    "indexes": "yzxgszdkcyz",
-    "question": "一只小狗守在洞口(猜一字)",
-    "id": 22296
-  },
-  {
-    "answer": "风筝",
-    "indexes": "ggfstqkfythdmqkxcywp",
-    "question": "高高飞上天,全靠风,要它回地面,全靠线(猜一物品)",
-    "id": 22297
-  },
-  {
-    "answer": "约翰屈伏塔",
-    "indexes": "bsxtdlsqfcyrm",
-    "question": "比萨斜塔倒了谁去扶(猜一人名)",
-    "id": 22298
-  },
-  {
-    "answer": "甘蔗",
-    "indexes": "tlqsjycjdkdbtlzcwxdchqbgtmddcysg",
-    "question": "脱落青杉就要愁,尖刀快得不停留,榨出我血当茶喝,却把骨头满地丢(猜一水果)",
-    "id": 22299
-  },
-  {
-    "answer": "蛋",
-    "indexes": "szghbnzlnxscyhybcysp",
-    "question": "身子光滑,不能站立,内心深处,有黄有白(猜一食品)",
-    "id": 22300
-  },
-  {
     "answer": "二和三",
     "indexes": "twds1qsbs1cyz",
     "question": "头尾都是1,其实不是1(猜一字)",
     "id": 22301
-  },
-  {
-    "answer": "蕾",
-    "indexes": "rmdyshckcyz",
-    "question": "如苗得雨,似花初开(猜一字)",
-    "id": 22302
-  },
-  {
-    "answer": "雨",
-    "indexes": "ytxejtdydqbdjdjbdldblycyzrxx",
-    "question": "一条线儿接田地,用刀切不断,剪刀剪不断,落地变了样(猜一自然现象)",
-    "id": 22303
   },
   {
     "answer": "保",
@@ -31084,12 +26824,6 @@
     "indexes": "yxngsyyxzdwdx",
     "question": "以下哪个属于银行中的“五大行”?",
     "id": 22343
-  },
-  {
-    "answer": "中国农业银行",
-    "indexes": "yxngsyyxzdwdx",
-    "question": "以下哪个属于银行中的“五大行”?",
-    "id": 22344
   },
   {
     "answer": "中国银行",
@@ -31980,18 +27714,6 @@
     "id": 22492
   },
   {
-    "answer": "8",
-    "indexes": "17",
-    "question": "1+7=?",
-    "id": 22493
-  },
-  {
-    "answer": "10",
-    "indexes": "37",
-    "question": "3+7=?",
-    "id": 22494
-  },
-  {
     "answer": "14",
     "indexes": "122",
     "question": "12+2=?",
@@ -32044,12 +27766,6 @@
     "indexes": "763",
     "question": "7+63=?",
     "id": 22503
-  },
-  {
-    "answer": "57",
-    "indexes": "1245",
-    "question": "12+45=?",
-    "id": 22504
   },
   {
     "answer": "140",
@@ -32262,12 +27978,6 @@
     "id": 22540
   },
   {
-    "answer": "中华鲟",
-    "indexes": "nzyshzdsl",
-    "question": "哪种鱼生活在淡水里?",
-    "id": 22541
-  },
-  {
     "answer": "企鹅",
     "indexes": "nznbhf",
     "question": "哪种鸟不会飞?",
@@ -32406,12 +28116,6 @@
     "id": 22564
   },
   {
-    "answer": "杭州",
-    "indexes": "xlngszjsddm",
-    "question": "下列哪个是浙江省的地名?",
-    "id": 22565
-  },
-  {
     "answer": "景德镇",
     "indexes": "xlngsjxsddm",
     "question": "下列哪个是江西省的地名?",
@@ -32424,46 +28128,16 @@
     "id": 22567
   },
   {
-    "answer": "桂林",
-    "indexes": "xlngsgxsddm",
-    "question": "下列哪个是广西省的地名?",
-    "id": 22568
-  },
-  {
-    "answer": "洛阳",
-    "indexes": "xlngshnsddm",
-    "question": "下列哪个是河南省的地名?",
-    "id": 22569
-  },
-  {
-    "answer": "成都",
-    "indexes": "xlngsscsddm",
-    "question": "下列哪个是四川省的地名?",
-    "id": 22570
-  },
-  {
     "answer": "大理",
     "indexes": "xlngsynsddm",
     "question": "下列哪个是云南省的地名?",
     "id": 22571
   },
   {
-    "answer": "西安",
-    "indexes": "xlngssxsddm",
-    "question": "下列哪个是陕西省的地名?",
-    "id": 22573
-  },
-  {
     "answer": "天水",
     "indexes": "xlngsgssddm",
     "question": "下列哪个是甘肃省的地名?",
     "id": 22574
-  },
-  {
-    "answer": "银川",
-    "indexes": "xlngsnxhzzzqddm",
-    "question": "下列哪个是宁夏回族自治区的地名?",
-    "id": 22575
   },
   {
     "answer": "高雄",
@@ -32658,30 +28332,6 @@
     "id": 22608
   },
   {
-    "answer": "三国",
-    "indexes": "QQsgsyksmtcdyx",
-    "question": "QQ三国是一款什么题材的游戏?",
-    "id": 22609
-  },
-  {
-    "answer": "中国",
-    "indexes": "zglsnggjd",
-    "question": "诸葛亮是哪个国家的?",
-    "id": 22610
-  },
-  {
-    "answer": "美国",
-    "indexes": "yxnggjbsyQQsg",
-    "question": "以下哪个国家不属于QQ三国?",
-    "id": 22611
-  },
-  {
-    "answer": "QQ号码",
-    "indexes": "ysmzhjkyzjdlQQsg",
-    "question": "用什么帐号就可以直接登陆QQ三国?",
-    "id": 22612
-  },
-  {
     "answer": "状态界面",
     "indexes": "F1ssmjmdkjj",
     "question": "F1是什么界面的快捷键?",
@@ -32700,586 +28350,10 @@
     "id": 22615
   },
   {
-    "answer": "G",
-    "indexes": "yzjdNPCdhdkjjssm",
-    "question": "与最近的NPC对话的快捷键是什么?",
-    "id": 22616
-  },
-  {
-    "answer": "C",
-    "indexes": "sqlzdsddjdkjjssm",
-    "question": "拾取落在地上的道具的快捷键是什么?",
-    "id": 22617
-  },
-  {
-    "answer": "~",
-    "indexes": "ksdxsbwjjsdkjjssm",
-    "question": "快速点选身边玩家角色的快捷键是什么?",
-    "id": 22618
-  },
-  {
-    "answer": "Tab",
-    "indexes": "ksdxsbgwdkjjssm",
-    "question": "快速点选身边怪物的快捷键是什么?",
-    "id": 22619
-  },
-  {
-    "answer": "M",
-    "indexes": "dkdtdkjjssm",
-    "question": "打开地图的快捷键是什么?",
-    "id": 22620
-  },
-  {
-    "answer": "寄管小妖",
-    "indexes": "ssdwpyjzmlygzngNPC",
-    "question": "身上的物品已经装满了,应该找哪个NPC?",
-    "id": 22621
-  },
-  {
-    "answer": "马车夫",
-    "indexes": "xksddlwdccygzngNPC",
-    "question": "想快速到达另外的城池,应该找哪个NPC?",
-    "id": 22622
-  },
-  {
-    "answer": "奋威中郎将",
-    "indexes": "xxlzjygzngNPC",
-    "question": "想修炼自己,应该找哪个NPC?",
-    "id": 22623
-  },
-  {
-    "answer": "物品界面",
-    "indexes": "xzyxzbgtwygtgngjmcz",
-    "question": "想在游戏中摆个摊位,应该通过哪个界面操作?",
-    "id": 22624
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "yxngzyssyQQsgd",
-    "question": "以下哪个职业是属于QQ三国的?",
-    "id": 22625
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "yxngzyssyQQsgd",
-    "question": "以下哪个职业是属于QQ三国的?",
-    "id": 22626
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "yxngzyssyQQsgd",
-    "question": "以下哪个职业是属于QQ三国的?",
-    "id": 22627
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "yxngzyssyQQsgd",
-    "question": "以下哪个职业是属于QQ三国的?",
-    "id": 22628
-  },
-  {
-    "answer": "骑士",
-    "indexes": "yxngzysbsyQQsgd",
-    "question": "以下哪个职业是不属于QQ三国的?",
-    "id": 22629
-  },
-  {
-    "answer": "五",
-    "indexes": "QQsgdrwzgyjljbsx",
-    "question": "QQ三国的人物总共有几类基本属性?",
-    "id": 22630
-  },
-  {
-    "answer": "平均型",
-    "indexes": "jsssmlxdzy",
-    "question": "剑侍是什么类型的职业?",
-    "id": 22631
-  },
-  {
-    "answer": "高防型",
-    "indexes": "hjssmlxdzy",
-    "question": "豪杰是什么类型的职业?",
-    "id": 22632
-  },
-  {
-    "answer": "高攻型",
-    "indexes": "yysssmlxdzy",
-    "question": "阴阳士是什么类型的职业?",
-    "id": 22633
-  },
-  {
-    "answer": "恢复型",
-    "indexes": "xssssmlxdzy",
-    "question": "仙术士是什么类型的职业?",
-    "id": 22634
-  },
-  {
-    "answer": "剑",
-    "indexes": "jszbsmlxdwq",
-    "question": "剑侍装备什么类型的武器?",
-    "id": 22635
-  },
-  {
-    "answer": "斧头",
-    "indexes": "hjzbsmlxdwq",
-    "question": "豪杰装备什么类型的武器?",
-    "id": 22636
-  },
-  {
-    "answer": "杖",
-    "indexes": "yyszbsmlxdwq",
-    "question": "阴阳士装备什么类型的武器?",
-    "id": 22637
-  },
-  {
-    "answer": "扇子",
-    "indexes": "xsszbsmlxdwq",
-    "question": "仙术士装备什么类型的武器?",
-    "id": 22638
-  },
-  {
-    "answer": "三",
-    "indexes": "mgzytsjyyjlxf",
-    "question": "每个职业天生就拥有几类心法?",
-    "id": 22639
-  },
-  {
-    "answer": "10个",
-    "indexes": "1QbngdhdsQd",
-    "question": "1Q币能够兑换多少Q点?",
-    "id": 22640
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "hjjsngzydjn",
-    "question": "横剑击是哪个职业的技能?",
-    "id": 22641
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "yxjwsngzydjn",
-    "question": "饮血剑舞是哪个职业的技能?",
-    "id": 22642
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "hfflsngzydjn",
-    "question": "回风拂柳是哪个职业的技能?",
-    "id": 22643
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "jrsxsngzydjn",
-    "question": "剑刃噬心是哪个职业的技能?",
-    "id": 22644
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "fgzysngzydjn",
-    "question": "分光斩影是哪个职业的技能?",
-    "id": 22645
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "klqxjsngzydjn",
-    "question": "狂雷七星剑是哪个职业的技能?",
-    "id": 22646
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "shyssngzydjn",
-    "question": "慑魂一式是哪个职业的技能?",
-    "id": 22647
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "jdbhsngzydjn",
-    "question": "剑荡八荒是哪个职业的技能?",
-    "id": 22648
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "cysxjsngzydjn",
-    "question": "残影蚀心剑是哪个职业的技能?",
-    "id": 22649
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "adcqsngzydjn",
-    "question": "傲断苍穹是哪个职业的技能?",
-    "id": 22650
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "jhhjsngzydjn",
-    "question": "惊鸿幻剑是哪个职业的技能?",
-    "id": 22651
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "cyhxjsngzydjn",
-    "question": "出云幻星剑是哪个职业的技能?",
-    "id": 22652
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "jqcjxsngzydjn",
-    "question": "剑气冲九霄是哪个职业的技能?",
-    "id": 22653
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "bwfsngzydjn",
-    "question": "霸王斧是哪个职业的技能?",
-    "id": 22654
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "qxfsngzydjn",
-    "question": "泣血斧是哪个职业的技能?",
-    "id": 22655
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "jxlhfsngzydjn",
-    "question": "祭血连环斧是哪个职业的技能?",
-    "id": 22656
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "nhktsngzydjn",
-    "question": "怒海狂涛是哪个职业的技能?",
-    "id": 22657
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "sggfsngzydjn",
-    "question": "神工鬼斧是哪个职业的技能?",
-    "id": 22658
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "lzqjsngzydjn",
-    "question": "力斩千钧是哪个职业的技能?",
-    "id": 22659
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "jlldsngzydjn",
-    "question": "惊雷裂地是哪个职业的技能?",
-    "id": 22660
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "slthsngzydjn",
-    "question": "神龙探海是哪个职业的技能?",
-    "id": 22661
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "jzfldsngzydjn",
-    "question": "九州风雷动是哪个职业的技能?",
-    "id": 22662
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "kfcxsngzydjn",
-    "question": "狂斧冲霄是哪个职业的技能?",
-    "id": 22663
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "ksbzsngzydjn",
-    "question": "狂沙百战是哪个职业的技能?",
-    "id": 22664
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "sxptsngzydjn",
-    "question": "嗜血破天是哪个职业的技能?",
-    "id": 22665
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "tnrysngzydjn",
-    "question": "天怒人怨是哪个职业的技能?",
-    "id": 22666
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "hysngzydjn",
-    "question": "火炎是哪个职业的技能?",
-    "id": 22667
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "cyxsngzydjn",
-    "question": "炽炎袭是哪个职业的技能?",
-    "id": 22668
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "kyysngzydjn",
-    "question": "狂炎涌是哪个职业的技能?",
-    "id": 22669
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "cyzsngzydjn",
-    "question": "残阳炙是哪个职业的技能?",
-    "id": 22670
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "xhzsngzydjn",
-    "question": "星火坠是哪个职业的技能?",
-    "id": 22671
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "yhfxsngzydjn",
-    "question": "业火焚心是哪个职业的技能?",
-    "id": 22672
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "hjlhsngzydjn",
-    "question": "幻剑离火是哪个职业的技能?",
-    "id": 22673
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "jskwsngzydjn",
-    "question": "金蛇狂舞是哪个职业的技能?",
-    "id": 22674
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "xjmysngzydjn",
-    "question": "卸甲冥焰是哪个职业的技能?",
-    "id": 22675
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "yhlysngzydjn",
-    "question": "野火燎原是哪个职业的技能?",
-    "id": 22676
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "aydcxsngzydjn",
-    "question": "暗炎凋残星是哪个职业的技能?",
-    "id": 22677
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "lyymzsngzydjn",
-    "question": "炼狱阴魔咒是哪个职业的技能?",
-    "id": 22678
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "xllhzsngzydjn",
-    "question": "炫灵流火咒是哪个职业的技能?",
-    "id": 22679
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "jsfhxsngzydjn",
-    "question": "江山烽火啸是哪个职业的技能?",
-    "id": 22680
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "spsngzydjn",
-    "question": "水瀑是哪个职业的技能?",
-    "id": 22681
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "hcssngzydjn",
-    "question": "回春术是哪个职业的技能?",
-    "id": 22682
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "xbhdsngzydjn",
-    "question": "玄冰护盾是哪个职业的技能?",
-    "id": 22683
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "zyrtsngzydjn",
-    "question": "真元入体是哪个职业的技能?",
-    "id": 22684
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "yxssngzydjn",
-    "question": "燕行术是哪个职业的技能?",
-    "id": 22685
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "hbcsngzydjn",
-    "question": "寒冰刺是哪个职业的技能?",
-    "id": 22686
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "nsjxsngzydjn",
-    "question": "凝神静心是哪个职业的技能?",
-    "id": 22687
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "xmjsngzydjn",
-    "question": "续命诀是哪个职业的技能?",
-    "id": 22688
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "tjqlssngzydjn",
-    "question": "太极清灵术是哪个职业的技能?",
-    "id": 22689
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "ylgxssngzydjn",
-    "question": "元灵归心术是哪个职业的技能?",
-    "id": 22690
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "chncsngzydjn",
-    "question": "沧海怒潮是哪个职业的技能?",
-    "id": 22691
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "cfftsngzydjn",
-    "question": "春风拂体是哪个职业的技能?",
-    "id": 22692
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "jfssngzydjn",
-    "question": "疾风术是哪个职业的技能?",
-    "id": 22693
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "bhcssngzydjn",
-    "question": "碧海潮生是哪个职业的技能?",
-    "id": 22694
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "lhcsssngzydjn",
-    "question": "莲华出水术是哪个职业的技能?",
-    "id": 22695
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "jtcyssngzydjn",
-    "question": "惊涛穿云术是哪个职业的技能?",
-    "id": 22696
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "qlssngzydjn",
-    "question": "轻灵术是哪个职业的技能?",
-    "id": 22697
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "jjjsngzydjn",
-    "question": "激将计是哪个职业的技能?",
-    "id": 22698
-  },
-  {
-    "answer": "剑侍",
-    "indexes": "ysjfsngzydjn",
-    "question": "玉石俱焚是哪个职业的技能?",
-    "id": 22699
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "bmjssngzydjn",
-    "question": "不灭金身是哪个职业的技能?",
-    "id": 22700
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "bbzysngzydjn",
-    "question": "磅礴战意是哪个职业的技能?",
-    "id": 22701
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "txsfsngzydjn",
-    "question": "挑衅四方是哪个职业的技能?",
-    "id": 22702
-  },
-  {
-    "answer": "豪杰",
-    "indexes": "ksfsngzydjn",
-    "question": "开山斧是哪个职业的技能?",
-    "id": 22703
-  },
-  {
-    "answer": "是",
-    "indexes": "zQQsgzygQQhxmsyjsdcksgydm",
-    "question": "在QQ三国中,一个QQ号下面所有角色的仓库是共用的吗?",
-    "id": 22704
-  },
-  {
-    "answer": "12",
-    "indexes": "zQQsgzjjkyjfzydjzrw",
-    "question": "在QQ三国中,几级可以接副职业的就职任务?",
-    "id": 22705
-  },
-  {
-    "answer": "5",
-    "indexes": "zQQsgzydsgfzy",
-    "question": "在QQ三国中,有多少个副职业?",
-    "id": 22706
-  },
-  {
     "answer": "千货商",
     "indexes": "zxscdngNPCkyjfzydjzrw",
     "question": "在新手城的哪个NPC可以接副职业的就职任务?",
     "id": 22707
-  },
-  {
-    "answer": "即能做蓝药也能做红药",
-    "indexes": "zQQsgzfzypddzyssm",
-    "question": "在QQ三国中,副职业庖丁的作用是什么?",
-    "id": 22708
-  },
-  {
-    "answer": "回体力的蓝药",
-    "indexes": "nehss",
-    "question": "男儿黑是啥?",
-    "id": 22709
-  },
-  {
-    "answer": "一段时间内回复生命的",
-    "indexes": "clhhrysy",
-    "question": "吃了红红肉有啥用?",
-    "id": 22710
-  },
-  {
-    "answer": "即时回复500生命",
-    "indexes": "cljzhhfssmsq",
-    "question": "吃了饺子后会发生什么事情?",
-    "id": 22711
-  },
-  {
-    "answer": "即时回复200体力",
-    "indexes": "hlmrwjhfssmsq",
-    "question": "喝了美髯温酒会发生什么事情?",
-    "id": 22712
   },
   {
     "answer": "幸运合成或者使用初级锅",
@@ -33294,30 +28368,6 @@
     "id": 22714
   },
   {
-    "answer": "牙签滑鱼和闪避之石",
-    "indexes": "yxnxwpsyhhzjhb",
-    "question": "以下哪些物品使用后会增加回避?",
-    "id": 22715
-  },
-  {
-    "answer": "其他答案都是",
-    "indexes": "yxnxwpsyhkyzydsjntgtldhfsd",
-    "question": "以下哪些物品使用后可以在一段时间内提高体力的恢复速度?",
-    "id": 22716
-  },
-  {
-    "answer": "其他答案都是",
-    "indexes": "yxnxwpsyhkyzydsjntgsmdhfsd",
-    "question": "以下哪些物品使用后可以在一段时间内提高生命的恢复速度?",
-    "id": 22717
-  },
-  {
-    "answer": "可乐鸡翅和一飞冲天",
-    "indexes": "yxnxwpsyhkyzydsjnzjyddsd",
-    "question": "以下哪些物品使用后可以在一段时间内增加移动的速度?",
-    "id": 22718
-  },
-  {
     "answer": "金创药和双黄蛋都可以",
     "indexes": "yxffnzkykshfsm",
     "question": "以下方法哪种可以快速回复生命?",
@@ -33328,18 +28378,6 @@
     "indexes": "yxffnzkykshftl",
     "question": "以下方法哪种可以快速回复体力?",
     "id": 22720
-  },
-  {
-    "answer": "给20级以前的装备打孔的",
-    "indexes": "ejqqzs",
-    "question": "二级嵌器之石",
-    "id": 22721
-  },
-  {
-    "answer": "提高最大生命的",
-    "indexes": "zjxqzyysy",
-    "question": "中级血气之玉有啥用?",
-    "id": 22722
   },
   {
     "answer": "弱效化伤为体玉",
@@ -33354,22 +28392,10 @@
     "id": 22724
   },
   {
-    "answer": "辅助批量生产男儿黑的",
-    "indexes": "cjjhysy",
-    "question": "初级酒壶有啥用?",
-    "id": 22725
-  },
-  {
     "answer": "其他答案都是",
     "indexes": "yxnxwpkytghbl",
     "question": "以下哪些物品可以提供回避率?",
     "id": 22726
-  },
-  {
-    "answer": "镶工",
-    "indexes": "cjjhsngfzyscd",
-    "question": "初级酒壶是哪个副职业生产的?",
-    "id": 22727
   },
   {
     "answer": "次级血气之玉",
@@ -33390,18 +28416,6 @@
     "id": 22730
   },
   {
-    "answer": "将0~3级别装备强化",
-    "indexes": "xpqhsysy",
-    "question": "下品强化石有啥用?",
-    "id": 22731
-  },
-  {
-    "answer": "辅助批量生产煮鸡蛋的",
-    "indexes": "cjgysy",
-    "question": "初级锅有啥用?",
-    "id": 22732
-  },
-  {
     "answer": "风行石",
     "indexes": "zQQsgzrgxzxqsyxngstydsdhkyx",
     "question": "在QQ三国中,如果鞋子镶嵌上以下哪个石头,移动速度会快一些?",
@@ -33414,70 +28428,16 @@
     "id": 22734
   },
   {
-    "answer": "工匠",
-    "indexes": "cjxlbssngfzyscd",
-    "question": "初级修理宝石是哪个副职业生产的?",
-    "id": 22735
-  },
-  {
     "answer": "其他答案都是",
     "indexes": "zbqhysmxg",
     "question": "装备强化有什么效果?",
     "id": 22736
   },
   {
-    "answer": "工匠",
-    "indexes": "cjgsngfzyscd",
-    "question": "初级锅是哪个副职业生产的?",
-    "id": 22737
-  },
-  {
-    "answer": "其他答案都是",
-    "indexes": "hjfbtgngNPCkyj",
-    "question": "黄巾副本通过哪个NPC可以进?",
-    "id": 22738
-  },
-  {
-    "answer": "何曼",
-    "indexes": "hjfbdygdBOSSjsmz",
-    "question": "黄巾副本第一关的BOSS叫啥名字?",
-    "id": 22739
-  },
-  {
-    "answer": "其他答案都是",
-    "indexes": "nqhjfbswls",
-    "question": "你去黄巾副本是为了啥?",
-    "id": 22740
-  },
-  {
     "answer": "15",
     "indexes": "hjfbdsjyskyj",
     "question": "黄巾副本多少级以上可以进?",
     "id": 22741
-  },
-  {
-    "answer": "20",
-    "indexes": "dsjbyskystd",
-    "question": "多少级别以上可以收徒弟?",
-    "id": 22742
-  },
-  {
-    "answer": "15",
-    "indexes": "dsjbyxcnbs",
-    "question": "多少级别以下才能拜师?",
-    "id": 22743
-  },
-  {
-    "answer": "其他答案都是",
-    "indexes": "styqzdljyshc",
-    "question": "师徒一起组队练级,有啥好处?",
-    "id": 22744
-  },
-  {
-    "answer": "15",
-    "indexes": "tddsjbcs",
-    "question": "徒弟多少级别出师?",
-    "id": 22745
   },
   {
     "answer": "其他答案都是",
@@ -33504,12 +28464,6 @@
     "id": 22749
   },
   {
-    "answer": "5",
-    "indexes": "ygdwlzdkyydsr",
-    "question": "一个队伍里最多可以有多少人?",
-    "id": 22750
-  },
-  {
     "answer": "可以",
     "indexes": "zdhdzkygbm",
     "question": "组队后队长可以改变吗?",
@@ -33528,28 +28482,10 @@
     "id": 22753
   },
   {
-    "answer": "可以",
-    "indexes": "kytsjdgrwm",
-    "question": "可以同时接多个任务吗?",
-    "id": 22754
-  },
-  {
-    "answer": "可以",
-    "indexes": "gjrwkydczfzm",
-    "question": "国家任务可以多次重复做吗?",
-    "id": 22755
-  },
-  {
     "answer": "BOSS来的,刷新时间有点长",
     "indexes": "sgxscpbdgwxmzwsmjczbd",
     "question": "蜀国新手城旁边的怪物小蛮猪为什么经常找不到?",
     "id": 22756
-  },
-  {
-    "answer": "金钱和副职业材料",
-    "indexes": "zgjrwknhddsmjl",
-    "question": "做国家任务可能会得到什么奖励?",
-    "id": 22757
   },
   {
     "answer": "中书丞",
@@ -33588,40 +28524,10 @@
     "id": 22763
   },
   {
-    "answer": "头上有黄色的感叹号在闪烁的",
-    "indexes": "znxNPCkyjxrw",
-    "question": "找哪些NPC可以接新任务?",
-    "id": 22764
-  },
-  {
     "answer": "你有任务没做完,需要和他对话",
     "indexes": "NPCdtsdzygwhssysy",
     "question": "NPC的头上顶着一个问号是啥意思呀?",
     "id": 22765
-  },
-  {
-    "answer": "我再升级就可以接新任务了",
-    "indexes": "NPCdtsdzyghsdgthssysy",
-    "question": "NPC的头上顶着一个灰色的感叹号是啥意思呀?",
-    "id": 22766
-  },
-  {
-    "answer": "30",
-    "indexes": "dsjbkycjjt",
-    "question": "多少级别可以创建军团?",
-    "id": 22767
-  },
-  {
-    "answer": "15",
-    "indexes": "dsjbkyjrjt",
-    "question": "多少级别可以加入军团?",
-    "id": 22768
-  },
-  {
-    "answer": "军团管理专员",
-    "indexes": "zngNPCkycjjt",
-    "question": "找哪个NPC可以创建军团?",
-    "id": 22769
   },
   {
     "answer": "一样吧",
@@ -33636,40 +28542,10 @@
     "id": 22771
   },
   {
-    "answer": "经常在国家频道说话",
-    "indexes": "yxrdtsdzyggsxfdchzmldy",
-    "question": "有些人的头上顶着一个'灌水先锋'的称号,怎么来的呀?",
-    "id": 22772
-  },
-  {
-    "answer": "他经常生产补蓝/红的药",
-    "indexes": "yxrdtsdzygzhssdchzmldy",
-    "question": "有些人的头上顶着一个'中华食神'的称号,怎么来的呀?",
-    "id": 22773
-  },
-  {
-    "answer": "工匠做多了",
-    "indexes": "yxrdtsdzygzzdsdchzmldy",
-    "question": "有些人的头上顶着一个'铸造大师'的称号,怎么来的呀?",
-    "id": 22774
-  },
-  {
-    "answer": "镶嵌做多了",
-    "indexes": "yxrdtsdzygzqdsdchzmldy",
-    "question": "有些人的头上顶着一个'制器大师'的称号,怎么来的呀?",
-    "id": 22775
-  },
-  {
     "answer": "其他答案都是",
     "indexes": "zyhNPCdh",
     "question": "怎样和NPC对话?",
     "id": 22776
-  },
-  {
-    "answer": "副职业材料和高级合成书",
-    "indexes": "xtbdshhdsmwp",
-    "question": "小偷被打死后,会掉什么物品?",
-    "id": 22777
   },
   {
     "answer": "江陵附近的小偷",
@@ -33682,12 +28558,6 @@
     "indexes": "zykndzjxgsdgws",
     "question": "最有可能掉中级镶工书的怪物是?",
     "id": 22779
-  },
-  {
-    "answer": "其他答案都是",
-    "indexes": "wsmyxfzydszgssrnlmbd",
-    "question": "为什么有些副职业的书在古书商人那里买不到?",
-    "id": 22780
   },
   {
     "answer": "私聊",
@@ -34098,12 +28968,6 @@
     "id": 22849
   },
   {
-    "answer": "53",
-    "indexes": "2528",
-    "question": "25+28=?",
-    "id": 22850
-  },
-  {
     "answer": "55",
     "indexes": "2530",
     "question": "25+30=?",
@@ -34198,12 +29062,6 @@
     "indexes": "4939",
     "question": "49+39=?",
     "id": 22866
-  },
-  {
-    "answer": "11",
-    "indexes": "29",
-    "question": "2+9=?",
-    "id": 22867
   },
   {
     "answer": "王扶林",
@@ -34366,12 +29224,6 @@
     "indexes": "nygbszgdssmz",
     "question": "哪一个不是中国的少数民族?",
     "id": 22894
-  },
-  {
-    "answer": "日尔曼",
-    "indexes": "nygbszgdssmz",
-    "question": "哪一个不是中国的少数民族?",
-    "id": 22895
   },
   {
     "answer": "盎格鲁-撒克逊族",
@@ -35562,96 +30414,6 @@
     "id": 23094
   },
   {
-    "answer": "阴阳士",
-    "indexes": "zqhtsngzydjn",
-    "question": "真气护体是哪个职业的技能?",
-    "id": 23095
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "hfftsngzydjn",
-    "question": "火凤附体是哪个职业的技能?",
-    "id": 23096
-  },
-  {
-    "answer": "阴阳士",
-    "indexes": "wstxsngzydjn",
-    "question": "威慑天下是哪个职业的技能?",
-    "id": 23097
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "zmssngzydjn",
-    "question": "智谋术是哪个职业的技能?",
-    "id": 23098
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "njzysngzydjn",
-    "question": "宁静致远是哪个职业的技能?",
-    "id": 23099
-  },
-  {
-    "answer": "仙术士",
-    "indexes": "hbzjsngzydjn",
-    "question": "缓兵之计是哪个职业的技能?",
-    "id": 23100
-  },
-  {
-    "answer": "奋迅",
-    "indexes": "xtgzjdwlgjshygxlnyx",
-    "question": "想提高自己的物理攻击伤害,应该修炼哪一项?",
-    "id": 23101
-  },
-  {
-    "answer": "妖法",
-    "indexes": "xtgzjdmfgjshygxlnyx",
-    "question": "想提高自己的魔法攻击伤害,应该修炼哪一项?",
-    "id": 23102
-  },
-  {
-    "answer": "禁卫",
-    "indexes": "xjszjsddwlgjshygxlnyx",
-    "question": "想减少自己受到的物理攻击伤害,应该修炼哪一项?",
-    "id": 23103
-  },
-  {
-    "answer": "仙法",
-    "indexes": "xjszjsddmfgjshygxlnyx",
-    "question": "想减少自己受到的魔法攻击伤害,应该修炼哪一项?",
-    "id": 23104
-  },
-  {
-    "answer": "经验",
-    "indexes": "yxnyxnzxlzswfgbd",
-    "question": "以下哪一项,你在'修炼'中是无法改变的?",
-    "id": 23105
-  },
-  {
-    "answer": "本国书丞",
-    "indexes": "xyyzhdjqrwkyzngNPCjsrw",
-    "question": "想要一直获得金钱任务,可以找哪个NPC接受任务?",
-    "id": 23106
-  },
-  {
-    "answer": "五",
-    "indexes": "QQsgyjzfzy",
-    "question": "QQ三国有几种副职业?",
-    "id": 23107
-  },
-  {
-    "answer": "工匠",
-    "indexes": "yxnlfzsyQQsg",
-    "question": "以下哪类副职属于QQ三国?",
-    "id": 23108
-  },
-  {
-    "answer": "庖丁",
-    "indexes": "kyschftlhsmdfzs",
-    "question": "可以生产回复体力和生命的副职是?",
-    "id": 23109
-  },
-  {
     "answer": "工匠",
     "indexes": "zzzssngfzsydhcsj",
     "question": "重铸之书是哪个副职使用的合成书籍?",
@@ -35676,82 +30438,10 @@
     "id": 23113
   },
   {
-    "answer": "活力丸",
-    "indexes": "yxngdjzqhscsgmbdd",
-    "question": "以下哪个道具,在千货商处是购买不到的?",
-    "id": 23114
-  },
-  {
-    "answer": "活力丸",
-    "indexes": "yxngdjskyzscngmdd",
-    "question": "以下哪个道具,是可以在商城内购买到的?",
-    "id": 23115
-  },
-  {
-    "answer": "千货商",
-    "indexes": "fzsxydclybdkyznlgmd",
-    "question": "副职所需要的材料,一般都可以在哪里购买到?",
-    "id": 23116
-  },
-  {
-    "answer": "神行之卷",
-    "indexes": "kysjtgzjdydhtyddjs",
-    "question": "可以瞬间提高自己的移动和跳跃的道具是?",
-    "id": 23117
-  },
-  {
-    "answer": "小强丸",
-    "indexes": "kymcswcfddjs",
-    "question": "可以免除死亡惩罚的道具是?",
-    "id": 23118
-  },
-  {
-    "answer": "活力丸",
-    "indexes": "kysjtgzjydhlddjs",
-    "question": "可以瞬间提高自己一定活力的道具是?",
-    "id": 23119
-  },
-  {
-    "answer": "双倍经验丸",
-    "indexes": "kyszjhdsbjyddjs",
-    "question": "可以使自己获得双倍经验的道具是?",
-    "id": 23120
-  },
-  {
-    "answer": "麒麟区",
-    "indexes": "xlngqybsdjzzxyzddqy",
-    "question": "下列哪个区域不是夺荆州中需要争夺的区域",
-    "id": 23121
-  },
-  {
-    "answer": "自动补给",
-    "indexes": "zbyxngdjjkyzdjzjjx",
-    "question": "装备以下哪个道具就可以自动给自己加血?",
-    "id": 23122
-  },
-  {
-    "answer": "装备'自动补给'后设置默认使用的药物",
-    "indexes": "gmlzdbjrhcnzdjzjdjsbj",
-    "question": "购买了'自动补给'如何才能自动给自己的角色补给?",
-    "id": 23123
-  },
-  {
-    "answer": "小喇叭",
-    "indexes": "syyxngdjkyrsydrdkjnsdh",
-    "question": "使用以下哪个道具,可以让所有的人都看见你说的话?",
-    "id": 23124
-  },
-  {
     "answer": "随等级次数改变",
     "indexes": "sygjpdfyxydssgb",
     "question": "使用国家频道发言,需要多少三国币?",
     "id": 23125
-  },
-  {
-    "answer": "三锅头",
-    "indexes": "yxngdjsQQsgnd",
-    "question": "以下哪个道具是QQ三国内的?",
-    "id": 23126
   },
   {
     "answer": "贩卖商城道具",
@@ -35760,64 +30450,10 @@
     "id": 23127
   },
   {
-    "answer": "物攻",
-    "indexes": "zgrztznyxdbwqdwlgjl",
-    "question": "在个人状态中,哪一项代表武器的物理攻击力?",
-    "id": 23128
-  },
-  {
-    "answer": "灵活",
-    "indexes": "zgrztznyxyxjsdhbnl",
-    "question": "在个人状态中,哪一项影响角色的回避能力?",
-    "id": 23129
-  },
-  {
-    "answer": "F1",
-    "indexes": "xszzjdgxqmygsyngkjjhjztjm",
-    "question": "想设置自己的个性签名,应该使用哪个快捷键呼叫状态界面?",
-    "id": 23130
-  },
-  {
     "answer": "十二个",
     "indexes": "yzjbznsydsgsbjyw",
     "question": "一周基本只能使用多少个'双倍经验丸'?",
     "id": 23131
-  },
-  {
-    "answer": "怪物名为灰色",
-    "indexes": "bwjrhddgw",
-    "question": "比玩家弱很多的怪物:",
-    "id": 23132
-  },
-  {
-    "answer": "怪物名为绿色",
-    "indexes": "bwjsrdgw",
-    "question": "比玩家稍弱的怪物:",
-    "id": 23133
-  },
-  {
-    "answer": "怪物名为黄色",
-    "indexes": "hwjcbddgw",
-    "question": "和玩家差不多的怪物:",
-    "id": 23134
-  },
-  {
-    "answer": "怪物名为橙色",
-    "indexes": "bwjsqdgw",
-    "question": "比玩家稍强的怪物:",
-    "id": 23135
-  },
-  {
-    "answer": "怪物名为红色",
-    "indexes": "bwjqhddgw",
-    "question": "比玩家强很多的怪物:",
-    "id": 23136
-  },
-  {
-    "answer": "sg.qq.com",
-    "indexes": "QQsggfwzdwzs",
-    "question": "QQ三国官方网站的网址是:",
-    "id": 23137
   },
   {
     "answer": "Z",
@@ -35830,36 +30466,6 @@
     "indexes": "yxngkjjkyhfzdykjjz",
     "question": "以下哪个快捷键可以后翻'自定义快捷键组'?",
     "id": 23139
-  },
-  {
-    "answer": "数字键1至5",
-    "indexes": "yxngkjjkyksxzzjddy",
-    "question": "以下哪个快捷键可以快速选择自己的队友?",
-    "id": 23140
-  },
-  {
-    "answer": "邮件",
-    "indexes": "rgndhybzxnkytgsmfsjtly",
-    "question": "如果你的好友不在线,你可以通过什么方式给他留言?",
-    "id": 23141
-  },
-  {
-    "answer": "私聊",
-    "indexes": "yyxnzfskyydddckhbrjl",
-    "question": "用以下哪种方式可以用单独的窗口和别人交流?",
-    "id": 23142
-  },
-  {
-    "answer": "国家频道",
-    "indexes": "yxcwdhwnxyznldlfy",
-    "question": "要想成为大话王,你需要在哪里大量发言?",
-    "id": 23143
-  },
-  {
-    "answer": "四方巡查使",
-    "indexes": "cxgzyzdjpxbnxyznwNPC",
-    "question": "查询各职业主等级排行榜,你需要找哪位NPC?",
-    "id": 23144
   },
   {
     "answer": "8",
@@ -39186,22 +33792,10 @@
     "id": 23698
   },
   {
-    "answer": "苏步青",
-    "indexes": "xlnywshrsxj",
-    "question": "下列哪一位是华人数学家?",
-    "id": 23701
-  },
-  {
     "answer": "克",
     "indexes": "xlnygdwsyzldw",
     "question": "下列哪一个单位属于质量单位？",
     "id": 23702
-  },
-  {
-    "answer": "闪米特族",
-    "indexes": "nygbszgdssmz",
-    "question": "哪一个不是中国的少数民族?",
-    "id": 23703
   },
   {
     "answer": "钊",
@@ -39234,18 +33828,6 @@
     "id": 23708
   },
   {
-    "answer": "倚天屠龙记",
-    "indexes": "qzcjyzpdsnyg",
-    "question": "请指出金庸作品的是哪一个?",
-    "id": 23709
-  },
-  {
-    "answer": "景德镇",
-    "indexes": "xlngsjxsddm",
-    "question": "下列哪个是江西省的地名?",
-    "id": 23710
-  },
-  {
     "answer": "厦门",
     "indexes": "xlngstwddm",
     "question": "下列哪个是台湾的地名?",
@@ -39256,12 +33838,6 @@
     "indexes": "yxnwsmhj",
     "question": "以下哪位是漫画家？",
     "id": 23712
-  },
-  {
-    "answer": "青岛",
-    "indexes": "xlngssdsddm",
-    "question": "下列哪个是山东省的地名?",
-    "id": 23713
   },
   {
     "answer": "4",
@@ -39282,12 +33858,6 @@
     "id": 23716
   },
   {
-    "answer": "14",
-    "indexes": "59",
-    "question": "5+9=?",
-    "id": 23717
-  },
-  {
     "answer": "摩托罗拉",
     "indexes": "yxsysjppds",
     "question": "以下属于手机品牌的是：",
@@ -39304,12 +33874,6 @@
     "indexes": "yxhzbsysxjgds",
     "question": "以下汉字不属于上下结构的是：",
     "id": 23720
-  },
-  {
-    "answer": "高雄",
-    "indexes": "xlngstwddm",
-    "question": "下列哪个是台湾的地名?",
-    "id": 23721
   },
   {
     "answer": "燕子",
@@ -39360,12 +33924,6 @@
     "id": 23729
   },
   {
-    "answer": "邵佳一",
-    "indexes": "sszgddyccjsjbjsjddqy",
-    "question": "谁是中国队第一次参加世界杯决赛阶段的球员",
-    "id": 23730
-  },
-  {
     "answer": "邋遢",
     "indexes": "ngsbyc",
     "question": "哪个是贬义词？",
@@ -39388,12 +33946,6 @@
     "indexes": "yxngcsbyc",
     "question": "以下哪个词是褒义词？",
     "id": 23734
-  },
-  {
-    "answer": "燕子",
-    "indexes": "xlnygsykyfdn",
-    "question": "下列哪一个属于可以飞的鸟？",
-    "id": 23736
   },
   {
     "answer": "六",

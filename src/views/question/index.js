@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import './index.less';
 import { Card, Input, Table } from 'antd';
 
-import questions from '@/constants/questions';
+import questions from '@/constants/questions.json';
 import { render } from 'less';
 
 const PAGE_SIZE = 10;

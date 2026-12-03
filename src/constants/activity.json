@@ -1,117 +1,233 @@
 [
   {
-    "activityName": "勇闯北邙",
-    "point": { "90": 40 },
-    "difficulty": 1,
-    "period": [1, 2, 3, 4, 5]
+    "activityName": "垓下学艺",
+    "point": {
+      "90": 5,
+      "100": 5
+    },
+    "difficulty": 0
   },
   {
     "activityName": "推举孝廉",
-    "point": { "90": 5 },
-    "difficulty": 1
+    "point": {
+      "90": 5,
+      "100": 5
+    },
+    "difficulty": 10
   },
   {
     "activityName": "运送物资",
-    "point": { "90": 10 },
-    "difficulty": 1,
+    "point": {
+      "90": 10,
+      "100": 10
+    },
+    "difficulty": 20,
     "times": 2
   },
   {
-    "activityName": "垓下学艺",
-    "point": { "90": 5 },
-    "difficulty": 1
-  },
-  {
-    "activityName": "七旗阵",
-    "point": { "90": 40 },
-    "difficulty": 1
-  },
-  {
     "activityName": "灭鼠靖仓",
-    "point": { "90": 10 },
-    "difficulty": 1
-  },
-  {
-    "activityName": "谋士大赛",
-    "point": { "90": 20 },
-    "difficulty": 1,
-    "period": [6]
-  },
-  {
-    "activityName": "于吉幻境",
-    "point": { "90": 40 },
-    "difficulty": 2,
-    "period": [2, 4, 6]
-  },
-  {
-    "activityName": "夜探西凉",
-    "point": { "90": 80 },
-    "difficulty": 2,
-    "period": [0, 1, 3, 5],
-    "times": 4
-  },
-  {
-    "activityName": "苍龙的试炼",
-    "point": { "90": 20 },
-    "difficulty": 2,
-    "period": [0, 2, 4, 6]
-  },
-  {
-    "activityName": "击败野外BOSS",
-    "point": { "90": 40 },
-    "difficulty": 3
-  },
-  {
-    "activityName": "击败野外怪物",
-    "point": { "90": 20 },
-    "difficulty": 3
+    "point": {
+      "90": 10,
+      "100": 10
+    },
+    "difficulty": 30
   },
   {
     "activityName": "“画容道”拼图",
-    "point": { "90": 10 },
-    "difficulty": 3
+    "point": {
+      "90": 10,
+      "100": 10
+    },
+    "difficulty": 40
+  },
+  {
+    "activityName": "军团任务",
+    "point": {
+      "90": 25,
+      "100": 25
+    },
+    "difficulty": 50,
+    "times": 5
+  },
+  {
+    "activityName": "七旗阵",
+    "point": {
+      "90": 40,
+      "100": 20
+    },
+    "difficulty": 60
+  },
+  {
+    "activityName": "苍龙的试炼",
+    "point": {
+      "90": 20,
+      "100": 20
+    },
+    "difficulty": 70,
+    "period": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "activityName": "谋士大赛",
+    "point": {
+      "90": 20,
+      "100": 20
+    },
+    "difficulty": 80,
+    "period": [
+      6
+    ]
+  },
+  {
+    "activityName": "击败野外怪物",
+    "point": {
+      "90": 20,
+      "100": 20
+    },
+    "difficulty": 90
   },
   {
     "activityName": "火烧连营",
-    "point": { "90": 15 },
-    "difficulty": 4,
+    "point": {
+      "90": 15
+    },
+    "difficulty": 100,
     "times": 3
   },
   {
+    "activityName": "勇闯北邙",
+    "point": {
+      "90": 40,
+      "100": 20
+    },
+    "difficulty": 110,
+    "period": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "activityName": "击败野外BOSS",
+    "point": {
+      "90": 40,
+      "100": 40
+    },
+    "difficulty": 120,
+    "times": 5
+  },
+  {
+    "activityName": "于吉幻境",
+    "point": {
+      "90": 40,
+      "100": 20
+    },
+    "difficulty": 130,
+    "period": [
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "activityName": "夜探西凉",
+    "point": {
+      "90": 80,
+      "100": 40
+    },
+    "difficulty": 140,
+    "period": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "times": 4
+  },
+  {
     "activityName": "七擒七纵",
-    "point": { "90": 40 },
-    "difficulty": 4,
+    "point": {
+      "90": 40,
+      "100": 40
+    },
+    "difficulty": 150,
+    "times": 4
+  },
+  {
+    "activityName": "过关斩将",
+    "point": {
+      "90": 40,
+      "100": 40
+    },
+    "difficulty": 160,
     "times": 4
   },
   {
     "activityName": "军团战备收集",
-    "point": { "90": 24 },
-    "difficulty": 5,
-    "times": 2
-  },
-  {
-    "activityName": "军团任务",
-    "point": { "90": 20 },
-    "difficulty": 5,
-    "times": 5
-  },
-  {
-    "activityName": "过关斩将",
-    "point": { "90": 40 },
-    "difficulty": 6,
-    "times": 4
+    "point": {
+      "90": 20,
+      "100": 20
+    },
+    "difficulty": 170,
+    "times": 1
   },
   {
     "activityName": "重镇龙华塔",
-    "point": { "90": 60 },
-    "difficulty": 7,
-    "period": [0, 6],
+    "point": {
+      "90": 60,
+      "100": 60
+    },
+    "difficulty": 180,
+    "period": [
+      0,
+      6
+    ],
     "times": 2
   },
   {
     "activityName": "国令募贤",
-    "point": { "90": 60 },
-    "difficulty": 100,
+    "point": {
+      "90": 60,
+      "100": 60
+    },
+    "difficulty": 190,
     "times": 2
+  },
+  {
+    "activityName": "离线成长",
+    "point": {
+      "90": 56,
+      "100": 56
+    },
+    "difficulty": 200,
+    "times": 14
+  },
+  {
+    "activityName": "皇榜征兵",
+    "point": {
+      "90": 150,
+      "100": 150
+    },
+    "difficulty": 210,
+    "times": 10
+  },
+  {
+    "activityName": "轮回 · 历练",
+    "point": {
+      "90": 40,
+      "100": 40
+    },
+    "difficulty": 220,
+    "period": [
+      1,
+      3,
+      5
+    ]
   }
 ]

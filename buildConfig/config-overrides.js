@@ -20,3 +20,18 @@ module.exports = override(
     '@': path.resolve(__dirname, '../src')
   })
 );
+
+module.exports.devServer = (createConfig) => (proxy, allowedHost) => {
+  const config = createConfig(proxy, allowedHost);
+
+  // Webpack runs this filter in the browser, so it cannot use values from this module.
+  config.client.overlay.runtimeErrors = (error) =>
+    !(
+      error.message === 'Failed to connect to MetaMask' &&
+      error.stack?.includes(
+        'chrome-extension://nkbihfbeogaeaoehlefnkodbefgpgknn/scripts/inpage.js:'
+      )
+    );
+
+  return config;
+};

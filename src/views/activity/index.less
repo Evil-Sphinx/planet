@@ -67,8 +67,28 @@
     }
   }
 
-  .section-title {
+  .list-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
     margin-bottom: 20px;
+
+    .section-title {
+      margin: 0;
+    }
+  }
+
+  .list-actions {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+  }
+
+  .section-title {
     display: flex;
     align-items: center;
 
@@ -210,6 +230,27 @@
         margin-left: 6px;
         font-size: 13px;
       }
+    }
+  }
+}
+
+@media (max-width: 560px) {
+  .wrapper.activity-layout.ant-layout-has-sider {
+    flex-direction: column;
+
+    > .ant-layout-sider {
+      flex: 0 0 auto !important;
+      max-width: none !important;
+      width: 100% !important;
+    }
+
+    > .main {
+      width: auto;
+      padding: 12px;
+    }
+
+    .activity-container {
+      padding: 12px;
     }
   }
 }
